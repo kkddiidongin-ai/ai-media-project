@@ -6,7 +6,7 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 66 | 120 | 0 | 0 | 0 | 1 | 101 | 18 | 0 |
+| 72 | 126 | 0 | 0 | 0 | 1 | 103 | 22 | 0 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
@@ -20,8 +20,12 @@
 - 검증: 확인 필요 없음
 - 원고: 없음 — Shadow Mode — 원고를 만들지 않음 · 📮 뉴스레터 후보
 
-## 보류 (101)
+## 보류 (103)
 
+- 아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증 (AI타임스, 2026-11-29) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING·REGULATION)
+- 미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대 (AI타임스, 2026-11-29) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)
+- 알제리, 태양광 760MWp 가동…내년 2.44GWp 규모 발전소 추가 가동 추진 (AI타임스, 2026-11-29) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
+- 정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽 (AI타임스, 2026-11-28) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)
 - 유발 하라리 "AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것" (AI타임스, 2026-11-28) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
 - 샤오펑 "휴머노이드 가격 전기차 수준"...자동차 기술로 양산·수익화 (AI타임스, 2026-11-28) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·PRICING)
 - 앤트로픽, 주가 11% 급등해 공모가 회복…12월 보호예수 해제가 변수 (AI타임스, 2026-11-28) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)
@@ -38,15 +42,11 @@
 - 태양광 패널, 새 배설물로 성능 최대 11.4% 저하…빗물 세척에도 한계 (AI타임스, 2026-11-28) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
 - 미국·유럽 잇단 사이버 공격…AI 시대 디지털 인프라 취약성 드러나 (AI타임스, 2026-11-28) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·SECURITY)
 - "막을 테면 막아봐!"...AI 안경 부정행위 차단, 해커톤서 역부족 확인 (AI타임스, 2026-11-27) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP)
-- 무디스 "젠슨 황 복귀로 엔비디아 불확실성 완화"…신용등급 유지 (AI타임스, 2026-11-27) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
-- 구글도 AI 수학 연구 경쟁 가세…소인수분해 34년 기록 경신 주장 (AI타임스, 2026-11-27) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)
-- AI 기반 해킹 확산에 올해 개인정보유출 신고 전년 2배 훌쩍 (AI타임스, 2026-11-27) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 API_PLATFORM·PRODUCT_LAUNCH·REGULATION·SECURITY)
-- 서로 다른 AI 로봇도 학습데이터 공유…정부, 국가표준 제정 추진 (AI타임스, 2026-11-27) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·MODEL_MENTION)
-- … 외 81건 (run.json)
+- … 외 83건 (run.json)
 
-## 제외 (18)
+## 제외 (22)
 
-- 가치 낮음 18건: Taking Trainium3 to the Track: Generating Videos w · Building on Nemotron 3.5 Parse: Open Data, Fine-Tu · Swarms, Flocks, Gangs: How to build, train, and ev · Google Workspace Weekly Recap - November 27, 2026 · [AI카툰] Bob, Senior IT guy - 밥, 휴먼러닝하기 · 텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과 · [11월27일] 16세 고등학생도 AI로 수학 난제 해결 주장…이제는 검증이 문제 · 뉴럴링크, 미 최초 BCI 핵심 임상시험 승인…상용화 검증 돌입 …
+- 가치 낮음 22건: Taking Trainium3 to the Track: Generating Videos w · Building on Nemotron 3.5 Parse: Open Data, Fine-Tu · Swarms, Flocks, Gangs: How to build, train, and ev · Google Workspace Weekly Recap - November 27, 2026 · 앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정 · 독일 태양광·배터리 대기업도 경영난…에너파크·바르타 매각 추진 · [AI카툰] Bob, Senior IT guy - 밥, 휴먼러닝하기 · 텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과 …
 
 ## 소스 상태 (정상 18, 그중 기간 안 새 글 0건 13 · 경고 9 · 저하 4 · 실패 0 · 비활성 9)
 
@@ -70,28 +70,28 @@
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 1건 · 원고 작성 0건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 0건 · 원고 작성 0건
 - 지난 실행에서 넘어온 일: 근거 확인 54건 · 원고 작성 0건
 - 남은 일 (다음 실행으로 이월): 근거 확인 대기 **54**건 · 원고 작성 대기 **107**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
   - 원고 작성 대기: 발행 추천은 났지만 원고 생성 수단이 없거나(무료 생성 미설정·Shadow) 배치를 넘은 항목입니다. 근거는 후보 파일에 보존했고, 빈 원고나 허위 원고는 만들지 않습니다.
 - 수집 범위가 기간 전체를 덮지 못한 소스 3곳 (놓쳤을 수 있음):
   - AI타임스: 피드의 가장 오래된 항목(2026-11-27)이 시작일(2026-11-26)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - 지디넷코리아: 피드의 가장 오래된 항목(2026-11-27)이 시작일(2026-11-26)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - 전자신문: 피드의 가장 오래된 항목(2026-11-27)이 시작일(2026-11-25)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - 지디넷코리아: 피드의 가장 오래된 항목(2026-11-28)이 시작일(2026-11-26)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - 전자신문: 피드의 가장 오래된 항목(2026-11-28)이 시작일(2026-11-26)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
 
 ## 선정 진단 (Selection Diagnostics)
 
 **메타데이터 상위 10** (원문을 열기 전 점수 · 유형 · 사건 신호 → 결과)
 - 12 · 소식 · API_PLATFORM·PRODUCT_LAUNCH·REGULATION·SECURITY — AI 기반 해킹 확산에 올해 개인정보유출 신고 전년 2배 훌쩍 → **HOLD**
 - 11 · 소식 · MODEL·PRODUCT_LAUNCH·RESEARCH_RESULT — Introducing the llama.cpp benchmark dashboard for AMD Ryzen… → **PUBLISH**
-- 11 · 소식 · PRICING·REGULATION·INFRA — 中암시장서 엔비디아 'B300' 서버값 5배 폭등…대당 40억원 돌파 → **HOLD**
 - 10 · 소식 · PRODUCT_LAUNCH·PRICING — 샤오펑 "휴머노이드 가격 전기차 수준"...자동차 기술로 양산·수익화 → **HOLD**
 - 10 · 소식 · PRODUCT_LAUNCH·PRICING — 주택용 태양광, 폭염 사망 위험도 낮출 수 있다…일본 44개 지역 분석 → **HOLD**
+- 9 · 소식 · PRICING·REGULATION — 아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증 → **HOLD**
+- 9 · 소식 · PRODUCT_LAUNCH·REGULATION — 알제리, 태양광 760MWp 가동…내년 2.44GWp 규모 발전소 추가 가동 추진 → **HOLD**
 - 9 · 소식 · INFRA·PRODUCT_LAUNCH·MODEL_MENTION — 바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감 → **HOLD**
 - 9 · 소식 · PRODUCT_LAUNCH·ACQ_INVEST — 구글도 AI 수학 연구 경쟁 가세…소인수분해 34년 기록 경신 주장 → **HOLD**
 - 9 · 소식 · PRODUCT_LAUNCH·REGULATION — "피클 AI전화 거부 사태"...'모두의 AI' 전화 대행은 어디까지 → **HOLD**
 - 9 · 소식 · PRODUCT_LAUNCH·REGULATION — 스위스 정부 "AI 에이전트 활용 사이버 공격 5건 확인…4건 침해 성공" → **HOLD**
-- 9 · 소식 · PRODUCT_LAUNCH·REGULATION — 실험 실패하면 가설 다시 세운다…ETRI, 스스로 연구하고 논문 쓰는 AI 개발 → **HOLD**
 
 **근거 확인 명단 1건** (원문 요청 상한 40, 최종 추천 상한 0)
 - Introducing the llama.cpp benchmark dashboard for AMD Ryzen… — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
@@ -104,10 +104,10 @@
 **DEEP 판단**
 - Introducing the llama.cpp benchmark dashboard for AMD Ryzen… → STANDARD (DEEP 아님: 사용자 영향, 배경 설명 필요, STANDARD로는 맥락 누락)
 
-**보류 이유 (101건)**: N-N-N DAILY에서 이미 추천함 54 · 언론 보도 47
+**보류 이유 (103건)**: N-N-N DAILY에서 이미 추천함 54 · 언론 보도 49
 
 ## 비용
 
 원고 생성 none · 호출 0/6 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-11-28T18:11:53.551Z → 2026-11-28T18:12:53.005Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-11-29T03:00:00.437Z → 2026-11-29T03:01:09.907Z · 상세: run.json, candidates/*.json</sub>
