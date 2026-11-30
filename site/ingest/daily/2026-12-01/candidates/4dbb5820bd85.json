@@ -1,0 +1,225 @@
+{
+  "id": "4dbb5820bd85",
+  "date": "2026-12-01",
+  "proposedSlug": "introducing-olmicro-small-efficient-hybrid-models-built",
+  "title": null,
+  "sourceTitle": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "depth": null,
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 12,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Hugging Face",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "name": "Hugging Face Blog",
+      "type": "official",
+      "publishedAt": "2026-11-30T16:17:39.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "4dbb5820bd85",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "canonicalUrl": "https://huggingface.co/blog/allenai/olmicro",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "excerpt": "",
+    "publishedAt": "2026-11-30T16:17:39.000Z",
+    "sourceId": "huggingface",
+    "sourceName": "Hugging Face Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://huggingface.co/blog/feed.xml",
+    "fetchedAt": "2026-11-30T23:20:44.767Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 10452,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Today we’re releasing Olmicro , a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Our largest model, Olmicro 2.7B, matches strong open base models of similar size while training on substantially fewer tokens than most of its peers.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "All five models support context lengths of up to 64K tokens, and their hybrid architecture reduces the memory required to work with long inputs.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "All Olmicro models share a hybrid architecture that combines 80% recurrent Gated DeltaNet layers with 20% full-attention layers, building on our Olmo Hybrid architecture.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "We evaluated Olmicro alongside 37 other open base models on OlmoBaseEval , the benchmark suite we introduced with Olmo 3 that covers multiple-choice questions, reading comprehension, math, and coding.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "A trend line fitted to the results of the four smaller Olmicro models predicts the score of Olmicro 2.7B on OlmoBaseEval to within 0.3 points.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "At 32,768 tokens, the longest context length supported by all models in our comparison, Olmicro outperforms most similarly sized base models on HELMET, which evaluates realistic long-context tasks, and RULER, which tests capabilities such as retrieving information from long in…",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Olmicro builds on our Olmo Hybrid architecture, increasing the ratio of recurrent Gated DeltaNet layers to full-attention layers from 3:1 to 4:1.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "At 32,768 tokens, newer hybrid or sliding-window models such as Qwen3.5, Gemma 4, and Granite 4.0 H achieve higher aggregate long-context scores at similar or lower memory costs.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "However, Olmicro 2.7B outperforms Qwen3.5 4B and Gemma 4 E4B on long-document question answering and in-context learning, which measures how well models learn from examples provided in a prompt.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Larger Olmicro models consistently achieved higher MATH-500 scores following RL, as the chart below shows.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "checkedAt": "2026-11-30T23:21:50.015Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 3,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 2,
+    "signals": [
+      "MODEL",
+      "PRODUCT_LAUNCH"
+    ],
+    "strongSignal": true,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 9,
+    "total": 9
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+    "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "none",
+    "model": null,
+    "status": "skipped",
+    "error": "Shadow Mode — 원고를 만들지 않음",
+    "promptVersion": "draft-v2",
+    "at": "2026-11-30T23:21:52.239Z",
+    "evidenceHash": "c49a8d3b7fcf"
+  },
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": null,
+  "newsletterCandidate": true,
+  "capStage": null,
+  "draftPending": true,
+  "approval": {
+    "status": "pending"
+  }
+}
