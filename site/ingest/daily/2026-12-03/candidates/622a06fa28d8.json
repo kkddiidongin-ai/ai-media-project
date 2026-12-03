@@ -1,0 +1,212 @@
+{
+  "id": "622a06fa28d8",
+  "date": "2026-12-03",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "depth": null,
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 11,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Hugging Face",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "name": "Hugging Face Blog",
+      "type": "official",
+      "publishedAt": "2026-12-02T15:59:23.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "622a06fa28d8",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "canonicalUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "excerpt": "",
+    "publishedAt": "2026-12-02T15:59:23.000Z",
+    "sourceId": "huggingface",
+    "sourceName": "Hugging Face Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://huggingface.co/blog/feed.xml",
+    "fetchedAt": "2026-12-03T12:32:13.903Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 8288,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Today, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "With MolmoWeb 2, we show how reinforcement learning (RL), combined with more challenging training examples and safety training, can substantially improve agent performance.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "In our evaluations, MolmoWeb 2 27B outperforms prior web agents with open training recipes and scores higher than some proprietary models on individual benchmarks.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "MolmoWeb 2 27B also refuses 95.5% of harmful requests on WebTailBench-Refusals, a measure of how well agents recognize requests they shouldn't carry out, such as facilitating fraud or spreading misinformation.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "With MolmoWeb , we set out to make the development of visual web agents more open, showing how they can learn from demonstrations.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "MolmoWeb 2 extends that work with an open recipe for how agents can continue to improve through their own experience.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Across two stages of SFT, we taught MolmoWeb 2 fundamental browsing skills before introducing more challenging tasks, multi-website workflows, and refusal examples.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Together, our improvements to supervised training and RL make MolmoWeb 2 competitive with some of the most capable web agents available today.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "MolmoWeb 2 27B outperforms prior web agents with open training recipes in our evaluations, and on several measures, it outperforms some proprietary models.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Of the web agents with open training recipes in our evaluation, MolmoWeb 2 27B had the highest rate of perfect task completion on Odysseys.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "With MolmoWeb 2, we hope to not only give users a strong agent that can help them with complex web browsing tasks out of the box, but also give researchers and developers a starting point for building even more capable agents, specialized to their specific domains.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "checkedAt": "2026-12-02T17:25:27.923Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 2,
+    "signals": [
+      "PRODUCT_LAUNCH"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 5,
+    "total": 5
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 PRODUCT_LAUNCH (우선순위 5)",
+    "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
