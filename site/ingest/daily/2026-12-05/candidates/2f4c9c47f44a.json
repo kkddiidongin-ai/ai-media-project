@@ -1,0 +1,221 @@
+{
+  "id": "2f4c9c47f44a",
+  "date": "2026-12-05",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Commitment tuning: Training reasoning models without annotated rationales",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 6,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Google",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "name": "Google Research Blog",
+      "type": "official",
+      "publishedAt": "2026-12-04T16:05:12.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "2f4c9c47f44a",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "canonicalUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "excerpt": "General Science",
+    "publishedAt": "2026-12-04T16:05:12.000Z",
+    "sourceId": "google-research",
+    "sourceName": "Google Research Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://research.google/blog/rss/",
+    "fetchedAt": "2026-12-05T03:35:01.054Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 10365,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "General Science",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Commitment tuning: Training reasoning models without annotated rationales",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "We introduce a family of post-training losses J Q , a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood, the objective behind supervised fine-tuning.",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "By dynamically amplifying training signals on difficult examples, commitment tuning enables models to escape cold start and learn complex reasoning from input-output pairs alone, without annotated rationales, and maintains resistance to noisy labels.",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "In our research , we answer all three questions with a single parameter that we call commitment , and show that setting it high enough during commitment tuning enables a model to learn to reason from question-answer pairs alone.",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "The loss family is indexed by the commitment q , a scalar parameter between 0 and 1.",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "At q = 1 : The objective is the log-likelihood of the correct answer with the reasoning trace marginalized out as a latent variable.",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "During training, commitment sets how strongly each training update is pulled toward supervisory signals the model does not yet produce, including signals that contradict its current predictions.",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "High commitment makes that pull strong, driving fast escape from cold start; low commitment makes it weak, making training robust to noisy supervision.",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Training in one stage, without rationales",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Test accuracy by majority vote over 16 samples for GARL trained without task prompts, as a function of commitment q.",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "We tested this on FinQA by corrupting the supervision directly: for 20% of training examples, we replaced the answer with the answer to a different training question.",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "We trained Qwen 3 0.6B on FinQA with cold-start GARL (no task prompt) at commitment q = 1 (log marginal likelihood) or q = 0.75, on clean labels (solid) or with 20% of training answers replaced by answers to other questions (hatched).",
+        "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google Research Blog",
+        "publishedAt": "2026-12-04T16:05:12.000Z",
+        "checkedAt": "2026-12-04T19:00:58.324Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 2,
+    "signals": [
+      "MODEL_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 MODEL_MENTION (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
