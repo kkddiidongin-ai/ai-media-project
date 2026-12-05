@@ -6,7 +6,7 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 538 | 590 | 0 | 1 | 1 | 15 | 327 | 250 | 0 |
+| 542 | 594 | 0 | 1 | 1 | 15 | 331 | 250 | 0 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
@@ -132,7 +132,7 @@
 - 검증: 확인 필요 없음
 - 원고: 없음 — Shadow Mode — 원고를 만들지 않음
 
-## 보류 (327)
+## 보류 (331)
 
 - **FastFrames: Video Generation at Interactive Latency** (Apple Machine Learning Research, 2026-12-03) — 사건 신호 PRODUCT_LAUNCH (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **The demand for frontier intelligence** (OpenAI, 2026-12-02) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
@@ -148,32 +148,32 @@
 - **실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기** (Kakao Tech, 2026-12-03) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - How GoDaddy brings OpenAI Daybreak into everyday security work (OpenAI, 2026-12-02) — 우선순위 3 — 근거 확인 기준(4) 미달
 - Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX (NVIDIA Technical Blog, 2026-12-02) — 중복 불확실: 기존 기사와 같은 제품(Groq 3 LPX) — 같은 사안인지 사람이 판단
+- 알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
+- 오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY·MODEL_MENTION)
+- EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY·MODEL_MENTION)
+- 트럼프, 초당적 추궁에도 젠슨 황 지지…"범죄 행위 발견 못 해" (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
+- 젠슨 황, 청문회로 사태 키웠다…회계·이사회·미 정부까지 조사 확대 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·INFRA)
+- SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)
+- 앤트로픽, 21일 나스닥100 지수 편입 확정 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)
+- 오픈AI 매출 부진에 글로벌 AI주 급락…반도체·네오클라우드 직격탄 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
+- 페루 태양광 설비 1.24GW 중 97% 남부 집중…장관 "북부행 송전망 포화" (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
+- 중국 태양에너지 발전설비 1.33TW…장쑤성, 태양광 입찰가격 하한 20% 인하 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)
+- 오픈AI, IPO 앞두고 경영 전략 전환…"사용자 수보다 매출" (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)
+- [12월4일] 알트먼이 예고한 2027년 'AI 르네상스'…누구나 '우주 최고의 지능' 활용 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
 - 클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - 네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
-- 미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH·REGULATION)
+- 미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH·REGULATION)
 - MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - 구글, AI 협업 게임 제작 도구 '필로우포트' 공개 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
 - 구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- "트랜스포머 대체 목표"...400만 토큰 추론 모델 '서브Q 서번트' 공개 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- 앤트로픽 "삶의 만족도, AI 사용량 아닌 사용 목적과 관련" (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)
-- 파도 에너지로 AI 데이터센터 가동...태평양서 실증 추진 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
-- 오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)
-- 중국, 인간과 로봇의 정서적 관계까지 규제 추진 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
-- 테슬라 이사회 "스페이스X와 합병 협상 진전...아직 합의 못 해" (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·ACQ_INVEST)
-- 머스크도 주목한 1인 개발 게임 '슬롯바운드'의 개발 노하우 공개 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 노타, 아마존 '에르고' 공개 사흘 만에 최적화…"필요 GPU 절반으로" (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH)
-- 딥노이드, '뉴립스'에 병리영상 생성 등 논문 3편 채택 (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)
-- 뤼튼, IPO 주관사에 모건스탠리 추가...범용 AI 서비스 존속 '미정' (AI타임스, 2026-12-04) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)
-- … 외 295건 (run.json)
+- … 외 299건 (run.json)
 
 ## 제외 (250)
 
 - 중복 1건: HyperTransport: Amortized Conditioning of T2I Gene
-- 가치 낮음 249건: Expanding AI access for California’s public servan · How we measure alignment · Pillsbury is rethinking access to its collective l · How Leave a Nest’s CIO caught an outdated slide wi · Joint statement on transition to post-quantum cryp · Momentic builds software tests that adapt as produ · Build Your Facebook Dating Profile With Instagram · NVIDIA’s Sam Stanwyck: Super Intelligence, Simulat …
+- 가치 낮음 249건: Expanding AI access for California’s public servan · Sierra completes 3 months of work in 2 days with C · How we measure alignment · Pillsbury is rethinking access to its collective l · How Leave a Nest’s CIO caught an outdated slide wi · Joint statement on transition to post-quantum cryp · Momentic builds software tests that adapt as produ · Build Your Facebook Dating Profile With Instagram …
 
-## 소스 상태 (정상 22, 그중 기간 안 새 글 0건 5 · 경고 4 · 저하 5 · 실패 0 · 비활성 9)
+## 소스 상태 (정상 21, 그중 기간 안 새 글 0건 4 · 경고 5 · 저하 5 · 실패 0 · 비활성 9)
 
 | 소스 | 상태 | HTTP | 글 주소(형식 일치/전체) | 기간 안 | 연속 0건 | 최근 정상 수집 | 이유 |
 |---|---|---|---|---|---|---|---|
@@ -182,21 +182,21 @@
 | xAI API Release Notes (docs.x.ai) | **DEGRADED** | 200 ↪ | 60/60 | 0 | 13 | 2026-12-05 | 리다이렉트 → https://docs.grok.com/developers/release-notes · 기간 안 새 글 0건 13회 연속 (마지막 수집 2026-11-22) |
 | Microsoft 365 Blog | **DEGRADED** | 200 ↪ | 10/10 | 0 | 36 | 2026-12-05 | 리다이렉트 → https://www.microsoft.com/en-us/copilot/blog/feed/ · 기간 안 새 글 0건 36회 연속 (마지막 수집 2026-10-30) |
 | Samsung Newsroom | **DEGRADED** | 200 | 50/50 | 0 | 20 | 2026-12-05 | 기간 안 새 글 0건 20회 연속 (마지막 수집 2026-11-15) |
-| Anthropic | **WARNING** | 200 | 283/606 | 0 | 2 | 2026-12-05 | 발행일을 확인하지 못한 글 8건 (후보에서 제외) |
+| Anthropic | **WARNING** | 200 | 283/607 | 0 | 2 | 2026-12-05 | 발행일을 확인하지 못한 글 8건 (후보에서 제외) |
+| Google (The Keyword · AI) | **WARNING** | 200 | 1694/11958 | 0 | 1 | 2026-12-05 | 발행일을 확인하지 못한 글 9건 (후보에서 제외) |
 | GitHub Blog | **WARNING** | 200 ↪ | 10/10 | 1 | 0 | 2026-12-05 | 리다이렉트 → https://blog.github.com/feed/ |
-| GitHub Changelog | **WARNING** | 200 ↪ | 30/30 | 4 | 0 | 2026-12-05 | 리다이렉트 → https://blog.github.com/changelog/feed/ |
+| GitHub Changelog | **WARNING** | 200 ↪ | 20/20 | 6 | 0 | 2026-12-05 | 리다이렉트 → https://blog.github.com/changelog/feed/ |
 | Kakao Tech | **WARNING** | 200 ↪ | 10/10 | 1 | 0 | 2026-12-05 | 리다이렉트 → https://tech.kakao.com/feed |
 
 발행일을 확인하지 못해 후보에서 뺀 글 (임의 날짜로 넣지 않음): Introducing Claude Opus 5.5 (Anthropic (모델 발표 페이지)) · Announcements (Anthropic) · Features (Anthropic) · Models (Anthropic) · Partnerships (Anthropic) · Policy (Anthropic)
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 27건 · 원고 작성 0건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 0건 · 원고 작성 0건
 - 지난 실행에서 넘어온 일: 근거 확인 54건 · 원고 작성 0건
 - 남은 일 (다음 실행으로 이월): 근거 확인 대기 **54**건 · 원고 작성 대기 **138**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
   - 원고 작성 대기: 발행 추천은 났지만 원고 생성 수단이 없거나(무료 생성 미설정·Shadow) 배치를 넘은 항목입니다. 근거는 후보 파일에 보존했고, 빈 원고나 허위 원고는 만들지 않습니다.
-- 수집 범위가 기간 전체를 덮지 못한 소스 5곳 (놓쳤을 수 있음):
-  - GitHub Changelog: 피드의 가장 오래된 항목(2026-12-02)이 시작일(2026-12-02)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+- 수집 범위가 기간 전체를 덮지 못한 소스 4곳 (놓쳤을 수 있음):
   - AI타임스: 피드의 가장 오래된 항목(2026-12-03)이 시작일(2026-12-02)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
   - 지디넷코리아: 피드의 가장 오래된 항목(2026-12-04)이 시작일(2026-12-02)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
   - 전자신문: 피드의 가장 오래된 항목(2026-12-04)이 시작일(2026-12-02)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
@@ -209,12 +209,12 @@
 - 12 · 소식 · MODEL·PRODUCT_LAUNCH·AVAILABILITY — GLM-5.4 is now available on Mistral Cloud, on day zero. → **PUBLISH**
 - 11 · 소식 · PRODUCT_LAUNCH·AVAILABILITY·PREVIEW·API_PLATFORM — GitHub Copilot server-to-server authentication is now gener… → **PUBLISH**
 - 11 · 소식 · PRODUCT_LAUNCH·PRICING·API_PLATFORM — Per-model token breakdown in the AI usage REST API → **PUBLISH**
-- 11 · 소식 · INFRA·PRODUCT_LAUNCH·REGULATION — 미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수 → **HOLD**
+- 11 · 소식 · PRODUCT_LAUNCH·REGULATION·INFRA — 젠슨 황, 청문회로 사태 키웠다…회계·이사회·미 정부까지 조사 확대 → **HOLD**
+- 11 · 소식 · INFRA·PRODUCT_LAUNCH·REGULATION — 미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개 → **HOLD**
 - 11 · 소식 · PRODUCT_LAUNCH·REGULATION·INFRA — 젠슨 황, 상원서 여야 집중 추궁..."수출 관리, 게임용 칩 기업 수준" → **HOLD**
 - 11 · 소식 · INFRA·PRICING·REGULATION — 엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배 → **HOLD**
 - 11 · 소식 · PRICING·AVAILABILITY — Benchmarking Deep and Foundation Models for Agricultural Cr… → **HOLD**
 - 11 · 소식 · MODEL·ACQ_INVEST·API_PLATFORM — Selective Transfer of RL Updates for Visual Reasoning → **HOLD**
-- 10 · 소식 · MODEL·MODEL_MENTION·ACQ_INVEST — EVA-Reason: Learning Adaptive Evidence Acquisition for Neur… → **HOLD**
 
 **근거 확인 명단 27건** (원문 요청 상한 40, 최종 추천 상한 0)
 - Bringing dots to more people in ChatGPT — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
@@ -248,7 +248,7 @@
 **상한·다양성으로 빠진 후보 0건**
 - 없음
 
-**글 유형 감점 36건**: Expanding AI access for California’s pu… (사용법, EXCLUDE) · How GoDaddy brings OpenAI Daybreak into… (고객 사례, HOLD) · Meet Muse Charm, the First Device Made … (업계 이야기, PUBLISH) · Build Your Facebook Dating Profile With… (사용법, EXCLUDE) · Monitor AWS Quick and Kiro usage and ad… (사용법, EXCLUDE) · How to Validate an AI Factory Software … (사용법, EXCLUDE) · MARPA: A Multi-Agent Large Language Mod… (논문, EXCLUDE) · GeoProblem Factory: A Visual Interactio… (논문, EXCLUDE) · How to Create a Benchmark: Benchmark Be… (사용법, EXCLUDE) · Garbage In, Verified Out When the Verif… (고객 사례, HOLD) · G2GTS: Role-Aware Multimodal Time-Serie… (논문, EXCLUDE) · VeilGRPO: Observation-Masked GRPO for R… (논문, EXCLUDE) …
+**글 유형 감점 37건**: Expanding AI access for California’s pu… (사용법, EXCLUDE) · How GoDaddy brings OpenAI Daybreak into… (고객 사례, HOLD) · Meet Muse Charm, the First Device Made … (업계 이야기, PUBLISH) · Build Your Facebook Dating Profile With… (사용법, EXCLUDE) · Monitor AWS Quick and Kiro usage and ad… (사용법, EXCLUDE) · Copilot usage metrics API adds user pul… (문서·소소한 갱신, EXCLUDE) · How to Validate an AI Factory Software … (사용법, EXCLUDE) · MARPA: A Multi-Agent Large Language Mod… (논문, EXCLUDE) · GeoProblem Factory: A Visual Interactio… (논문, EXCLUDE) · How to Create a Benchmark: Benchmark Be… (사용법, EXCLUDE) · Garbage In, Verified Out When the Verif… (고객 사례, HOLD) · G2GTS: Role-Aware Multimodal Time-Serie… (논문, EXCLUDE) …
 
 **DEEP 판단**
 - Bringing dots to more people in ChatGPT → STANDARD (DEEP 아님: 중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
@@ -260,10 +260,10 @@
 - Introducing MedGemma 2: Our most capable open model for hea… → STANDARD (DEEP 아님: 중요도 4+, 사용자 영향, 배경 설명 필요, STANDARD로는 맥락 누락)
 - NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs H… → STANDARD (DEEP 아님: 중요도 4+, 사용자 영향)
 
-**보류 이유 (327건)**: 언론 보도 257 · N-N-N DAILY에서 이미 추천함 54 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 12 · 우선순위 N 3 · 중복 불확실: 기존 기사와 같은 제품 1
+**보류 이유 (331건)**: 언론 보도 261 · N-N-N DAILY에서 이미 추천함 54 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 12 · 우선순위 N 3 · 중복 불확실: 기존 기사와 같은 제품 1
 
 ## 비용
 
 원고 생성 none · 호출 0/6 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-12-04T18:59:43.052Z → 2026-12-04T19:01:02.100Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-12-05T03:35:01.054Z → 2026-12-05T03:36:10.830Z · 상세: run.json, candidates/*.json</sub>
