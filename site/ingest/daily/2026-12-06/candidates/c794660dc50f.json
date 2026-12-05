@@ -1,0 +1,224 @@
+{
+  "id": "c794660dc50f",
+  "date": "2026-12-06",
+  "proposedSlug": "molmo-3-bringing-3d-understanding-grounding-open",
+  "title": null,
+  "sourceTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 12,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Hugging Face",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "name": "Hugging Face Blog",
+      "type": "official",
+      "publishedAt": "2026-12-03T15:55:32.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "c794660dc50f",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "canonicalUrl": "https://huggingface.co/blog/allenai/molmo3",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "excerpt": "",
+    "publishedAt": "2026-12-03T15:55:32.000Z",
+    "sourceId": "huggingface",
+    "sourceName": "Hugging Face Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://huggingface.co/blog/feed.xml",
+    "fetchedAt": "2026-12-05T18:46:07.759Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 13523,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "We're introducing Molmo 3 , a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning while retaining Molmo 2 's general image and video understanding capabilities.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Molmo 3 is the last of four releases as part of our Beyond the Model package, a week of open research releases to enable greater transparency and accountability in AI.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "A vision-language model can accurately describe an image but still struggle to understand its 3D geometry—how far away an object is, for example, or whether a point is visible from another angle.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "In our evaluations, Molmo 3 outperforms closed models including Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction, and leads the evaluated vision-language models on our 2D and 3D multi-view pointing benchmarks.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "We extended this architecture to support native segmentation, allowing Molmo 3 to identify and outline entire objects or regions in an image without relying on a separate segmentation model.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Another challenge is helping Molmo 3 apply its 3D understanding to a wider variety of images and descriptions than those found in existing 3D datasets.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "To do this, we developed a 2D-to-3D data augmentation method that enables Molmo 3 to learn from 2D grounding examples even in the absence of 3D annotations.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "We add placeholder 3D values to these examples but exclude them from the training loss, allowing the model to learn object localization from diverse 2D data and corresponding 3D properties from examples with real geometric annotations.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Molmo 3 8B compared with general-purpose and specialist models on 3D perception, visual grounding, and spatial reasoning tasks.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Molmo 3 brings geometric perception, visual grounding, and spatial and embodied reasoning together in a model with open weights, data, and code that researchers can inspect, adapt, and build on.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Looking ahead, we're interested in further improving Molmo 3’s pointing and segmentation architecture and exploring post-training to better integrate Molmo 3's 3D and grounding abilities with reasoning.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "checkedAt": "2026-12-05T18:47:16.509Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 2,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 2,
+    "signals": [
+      "MODEL"
+    ],
+    "strongSignal": true,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 6,
+    "total": 6
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 MODEL (우선순위 6)",
+    "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "none",
+    "model": null,
+    "status": "skipped",
+    "error": "Shadow Mode — 원고를 만들지 않음",
+    "promptVersion": "draft-v2",
+    "at": "2026-12-05T18:47:25.409Z",
+    "evidenceHash": "cc7d834498e7"
+  },
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "draftPending": true,
+  "approval": {
+    "status": "pending"
+  }
+}
