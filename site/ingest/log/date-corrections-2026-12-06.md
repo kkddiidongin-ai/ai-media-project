@@ -61,3 +61,27 @@
 - `claude-opus-5-5`: 발표일은 원문 게시일(9/24)로 정정. 본문 "9월 22일 나왔고(같은 날 GitHub Copilot 추가)"는 다른 출처의 출시일일 수 있어 그대로 둠
 - `nvidia-open-agent-safety-platform-anthropic`: 발표일은 원문 게시일(9/28)로 정정. 본문 "9월 27일 엔비디아가 …"는 엔비디아 발표일일 수 있어 그대로 둠
 - `pegasus-1-5-twelvelabs-available-amazon-bedrock`: 발표일을 AWS 원문 게시일(10/19)로 정정. 본문은 이미 "10월 9일 처음 알렸고, 10월 19일 사용 방법…"으로 두 날짜를 구분해 둠
+
+## 추가 정정: Google DeepMind 12건 (페이지 데이터의 게시일로 확인, 3건은 원문 화면 표기도 직접 확인)
+
+| 기사 | 이전 | 정정 | 원문 |
+|---|---|---|---|
+| alphaevolve-impact-across-fields | 2026-05-06 | 2026-05-07 | https://deepmind.google/blog/alphaevolve-impact/ |
+| alphago-10-years | 2026-03-09 | 2026-03-10 | https://deepmind.google/blog/10-years-of-alphago/ |
+| deepmind-ai-mouse-pointer | 2026-03-29 | 2026-05-12 | https://deepmind.google/blog/ai-pointer/ |
+| deepmind-co-scientist | 2026-05-12 | 2026-05-19 | https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/ |
+| deepmind-d4rt-4d-reconstruction | 2026-01-16 | 2026-01-22 | https://deepmind.google/blog/d4rt-teaching-ai-to-see-the-world-in-four-dimensions/ |
+| deepmind-decoupled-diloco | 2026-04-22 | 2026-04-23 | https://deepmind.google/blog/decoupled-diloco/ |
+| deepmind-harmful-manipulation-research | 2026-03-25 | 2026-03-26 | https://deepmind.google/blog/protecting-people-from-harmful-manipulation/ |
+| deepmind-multi-agent-safety-10m | 2026-06-10 | 2026-06-11 | https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/ |
+| deepmind-singapore-national-partnership | 2026-05-16 | 2026-05-20 | https://deepmind.google/blog/strengthening-singapores-ai-future-a-new-national-partnership/ |
+| gemini-robotics-2 | 2026-07-28 | 2026-07-30 | https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/ |
+| gemini-robotics-er-1-6 | 2026-04-13 | 2026-04-14 | https://deepmind.google/blog/gemini-robotics-er-1-6/ |
+| google-atl-saathi-india | 2026-07-13 | 2026-07-14 | https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi/ |
+
+- `deepmind-co-scientist`: 발표일은 원문 게시일(5/19)로 정정. 본문 "5월 12일 … Nature에 발표"는 논문 게재일일 수 있어 그대로 둠 (수동 확인 필요)
+
+## 자동 검수로 확인하지 못한 기사
+
+- OpenAI 191건: 페이지에 게시일 데이터가 없어 자동 대조 불가. 원문 8건을 직접 확인한 결과 모두 사이트 날짜와 일치
+- Samsung Newsroom 30건(응답 시간 초과), Google Workspace Updates 16건·xAI 문서 11건(게시일 표기 없음) 등 66건: 자동 확인 불가
