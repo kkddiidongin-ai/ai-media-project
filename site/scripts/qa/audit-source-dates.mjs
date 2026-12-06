@@ -9,6 +9,7 @@
  *   MATCH    : 발표일과 같은 날
  *   NEAR     : 하루 차이 (시간대 차이로 설명 가능)
  *   MISMATCH : 이틀 이상 차이 → 수정 후보
+ *   CHECK    : <time> 태그로만 찾은 날짜가 2일 이상 차이 — 관련 글 날짜일 수 있어 사람이 확인
  *   UNKNOWN  : 원문을 못 열었거나(403·404 등) 게시일 표기를 찾지 못함 — 우회하지 않는다
  * 원칙: 정직한 User-Agent, 403·robots·유료벽 우회 없음, 본문 저장 없음 (날짜만 기록).
  */
@@ -82,7 +83,10 @@ async function audit(s) {
     if (!res.ok) return { status: res.status, found: null, ...judge(s.eventDate, null), reason: `HTTP ${res.status}` };
     const html = (await res.text()).slice(0, 600_000);
     const found = extractPublished(html);
-    return { status: res.status, found, ...judge(s.eventDate, found?.iso ?? null), reason: found ? null : "게시일 표기 없음" };
+    const j = judge(s.eventDate, found?.iso ?? null);
+    // <time> 태그만으로 찾은 날짜는 '관련 글'·'업데이트' 날짜일 수 있어 (openai.com 실측) 불일치 대신 '확인 필요'로 둔다
+    if (found?.method === "time datetime" && j.verdict === "MISMATCH") return { status: res.status, found, ...j, verdict: "CHECK", reason: "<time> 태그 날짜 — 관련 글 날짜일 수 있음" };
+    return { status: res.status, found, ...j, reason: found ? null : "게시일 표기 없음" };
   } catch (e) {
     return { status: 0, found: null, ...judge(s.eventDate, null), reason: e.name === "AbortError" ? "시간 초과" : "연결 실패" };
   } finally {
@@ -119,10 +123,10 @@ async function main() {
   results.sort((a, b) => a.slug.localeCompare(b.slug));
 
   const count = (v) => results.filter((r) => r.verdict === v).length;
-  const summary = { checkedAt: new Date().toISOString(), total: results.length, MATCH: count("MATCH"), NEAR: count("NEAR"), MISMATCH: count("MISMATCH"), UNKNOWN: count("UNKNOWN") };
+  const summary = { checkedAt: new Date().toISOString(), total: results.length, MATCH: count("MATCH"), NEAR: count("NEAR"), MISMATCH: count("MISMATCH"), CHECK: count("CHECK"), UNKNOWN: count("UNKNOWN") };
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(`${out}.json`, JSON.stringify({ summary, results }, null, 1) + "\n");
-  const L = [`# 기사 날짜 검수 (${summary.checkedAt.slice(0, 16)} UTC)`, "", `전체 ${summary.total} · 일치 ${summary.MATCH} · 하루 차이 ${summary.NEAR} · **불일치 ${summary.MISMATCH}** · 확인 불가 ${summary.UNKNOWN}`, ""];
+  const L = [`# 기사 날짜 검수 (${summary.checkedAt.slice(0, 16)} UTC)`, "", `전체 ${summary.total} · 일치 ${summary.MATCH} · 하루 차이 ${summary.NEAR} · **불일치 ${summary.MISMATCH}** · 확인 필요(<time> 태그) ${summary.CHECK} · 확인 불가 ${summary.UNKNOWN}`, ""];
   const table = (v, title) => {
     const rows = results.filter((r) => r.verdict === v);
     if (!rows.length) return;
@@ -132,6 +136,7 @@ async function main() {
   };
   table("MISMATCH", "불일치 — 수정 후보");
   table("NEAR", "하루 차이 — 시간대 확인");
+  table("CHECK", "확인 필요 — <time> 태그로만 찾은 날짜");
   table("UNKNOWN", "확인 불가");
   fs.writeFileSync(`${out}.md`, L.join("\n") + "\n");
   console.log(JSON.stringify(summary));
