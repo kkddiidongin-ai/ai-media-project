@@ -314,7 +314,7 @@ export async function runDaily(opts) {
     const prev = prevQueue.get(r.item.id);
     const prevD = prevDrafts.get(r.item.id);
     const evHash = sha(JSON.stringify(r.evidence.ledger.map((e) => e.text)));
-    const gate = draftEligibility(r);
+    const gate = draftEligibility(r, { today: date, maxAgeDays: limits.draftMaxAgeDays });
     r.draftGate = gate;
     // 재사용: 같은 근거·같은 프롬프트로 이미 만든 초안은 다시 만들지 않는다 (draft는 같은 공급자·모델일 때, shadow는 보존만)
     const old = prev?.generation?.status === "ok" && prev.draft ? { generation: prev.generation, draft: prev.draft } : prevD?.draft && prevD.generation ? { generation: { ...prevD.generation, status: "ok", at: prevD.generation.generatedAt }, draft: prevD.draft } : null;

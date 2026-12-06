@@ -1530,6 +1530,18 @@ await t("실제 기사 데이터 변경 없음 (content/, ingest/ 추적 파일)
   eq(d.stdout.trim(), "");
 });
 
+await t("신선도 (2026-12-06): 원문 발표가 실행일로부터 2일 넘게 지난 후보는 자동 원고·자동 발행 안 함", async () => {
+  const base = { decision: "PUBLISH", dup: { result: "NEW" }, evidence: W_LEDGER, facts: 6, depth: "SHORT" };
+  const fresh = { ...base, item: { ...W_ITEM, publishedAt: "2026-12-05T15:00:00.000Z" } }; // KST 12-06
+  const stale = { ...base, item: { ...W_ITEM, publishedAt: "2026-11-09T15:00:00.000Z" } }; // KST 11-10
+  ok(dr.draftEligibility(fresh, { today: "2026-12-07", maxAgeDays: 2 }).ok, "1일 전 발표는 원고 대상");
+  const st = dr.draftEligibility(stale, { today: "2026-12-07", maxAgeDays: 2 });
+  ok(!st.ok && st.reasons.some((x) => /27일 전 발표/.test(x)), JSON.stringify(st.reasons));
+  const { autoSelect } = await import("./check-editorial-drafts.mjs");
+  const doc = { drafts: [{ verdict: "PUBLISHABLE", story: { slug: "old-news-item", eventDate: "2026-11-09" } }] };
+  eq(autoSelect(doc, { stories: [], editorialSlugs: [], topics: [] }, { today: "2026-12-07", maxAgeDays: 2 }), [], "오래된 원고는 자동 발행 대상 아님");
+});
+
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`${failed ? "FAIL" : "OK"} — DAILY 자동화 점검 ${passed}/${passed + failed} 통과`);
 process.exitCode = failed ? 1 : 0;

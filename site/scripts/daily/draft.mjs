@@ -21,8 +21,15 @@ import { mentionsProduct, titleSimilarity, validateDraft } from "./lib.mjs";
  * 모두 충족해야 LLM을 부른다: 최종 PUBLISH · 중복 NEW 또는 확인된 UPDATE_EXISTING · 원문 근거 OK ·
  * 확인 사실 2개 이상 · 원문 주소·발표일(일자) 확인 · 공식 출처 · DEEP 아님(사람 승인 없이 자동 작성 금지)
  */
-export function draftEligibility(r) {
+export function draftEligibility(r, { today = null, maxAgeDays = 2 } = {}) {
   const reasons = [];
+  // 신선도 (2026-12-06 운영자 결정): 원문 발표일이 실행일(한국 시간)로부터 maxAgeDays일보다 오래되면 자동 원고를 만들지 않는다.
+  // 며칠 지난 발표를 오늘 기사로 올리면 날짜가 어긋나 보이므로 — 편집자가 따로 판단한다 (Gemini 예산도 아낌)
+  if (today && r.item?.publishedAt && !Number.isNaN(Date.parse(r.item.publishedAt))) {
+    const ev = new Date(Date.parse(r.item.publishedAt) + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    const age = Math.round((Date.parse(`${today}T00:00:00Z`) - Date.parse(`${ev}T00:00:00Z`)) / 86400000);
+    if (age > maxAgeDays) reasons.push(`원문이 ${age}일 전 발표(${ev}) — 자동 원고는 ${maxAgeDays}일 이내 발표만 (편집자 판단)`);
+  }
   if (r.decision !== "PUBLISH") reasons.push(`판정 ${r.decision} — PUBLISH만 초안 생성`);
   const dup = r.dup?.result;
   if (!(dup === "NEW" || (dup === "UPDATE_EXISTING" && r.dup.matchSlug))) reasons.push(`중복 판정 ${dup} — NEW 또는 확인된 UPDATE_EXISTING만`);

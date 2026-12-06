@@ -18,7 +18,7 @@ export const metadata = pageMetadata({
 });
 
 /**
- * 홈 (2026-12 데일리 브리핑 개편): 오늘의 AI마중(날짜 → AI 모닝 한 줄 요약·목차 → 메일 구독 → 브리핑 전문 → MORE)
+ * 홈 (2026-12 데일리 브리핑 개편): 가장 최근 발표일의 AI마중 브리핑(날짜 → AI 모닝 한 줄 요약·목차 → 메일 구독 → 브리핑 전문 → MORE)
  * → AI차트 → 최근 AI 뉴스 → 지난 브리핑 → 주요 Topic.
  */
 export default function HomePage() {
@@ -41,7 +41,7 @@ export default function HomePage() {
 
   return (
     <>
-      <h1 className="sr-only">{siteConfig.name} — 오늘의 AI 데일리 브리핑</h1>
+      <h1 className="sr-only">{siteConfig.name} — AI 데일리 브리핑</h1>
 
       {/* 브랜드 소개 한 줄: 왜 '마중'인지 (헤더의 브랜드명·메시지 바로 아래) */}
       <Wrap className="pt-[22px]">
@@ -52,22 +52,22 @@ export default function HomePage() {
 
       {latest ? (
         <Wrap className="pt-[26px]">
-          {/* 오늘의 AI마중 — 하루 한 편 데일리 브리핑 (2026-12: AI순살식 홈. 목차 → 구독 → 브리핑 전문) */}
+          {/* AI마중 브리핑 — 가장 최근 발표일의 브리핑 (날짜는 원문 발표일. 목차 → 구독 → 브리핑 전문) */}
           <PaperCard>
             <header className="bg-ink px-6 py-7 text-paper sm:px-9">
-              <p className="text-[12px] font-extrabold tracking-[0.12em] text-night-accent">오늘의 AI마중 · DAILY BRIEFING</p>
+              <p className="text-[12px] font-extrabold tracking-[0.12em] text-night-accent">AI마중 브리핑 · 원문 발표일 기준</p>
               <h2 className="mt-1 text-[24px] font-bold tracking-[-0.02em] text-white sm:text-[28px]">
                 <time dateTime={latest.date}>{formatLongDate(latest.date)}</time>
               </h2>
               <p className="mt-2 text-[14px] leading-relaxed text-night-muted">
-                매일 아침 5분, 꼭 알아야 할 AI 소식만 공식 발표로 확인해 정리합니다 · 오늘 {latest.stories.length}건
+                이날 발표된 AI 소식을 공식 원문으로 확인해 정리했습니다 · {latest.stories.length}건
               </p>
             </header>
 
             {/* AI 모닝: 한 줄 요약 = 목차 (누르면 아래 본문으로) */}
             <nav aria-labelledby="home-morning" className="border-b border-line bg-surface px-6 py-5 sm:px-9">
               <h3 id="home-morning" className="mb-3 text-[11px] font-extrabold tracking-[0.1em] text-accent">
-                AI 모닝 · 오늘의 {main.length}꼭지
+                AI 모닝 · {main.length}꼭지
               </h3>
               <ol className="space-y-3">
                 {main.map((s, i) => (
