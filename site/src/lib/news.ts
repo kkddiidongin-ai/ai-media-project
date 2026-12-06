@@ -241,14 +241,12 @@ export function getStories(): Story[] {
 export const getStory = (slug: string) => getStories().find((s) => s.slug === slug);
 export const storiesForTopic = (slug: string) => getStories().filter((s) => s.topics.includes(slug));
 
-// ---------- newsletter issues (날짜별 브리핑 묶음) ----------
+// ---------- newsletter issues (원문 발표일 기준 묶음) ----------
 //
-// 2026-12-06부터 발행한 기사는 '발행일'(publishedAt, 한국 날짜) 호로 묶는다 — 매일 아침 "오늘의 AI마중"이 오늘 날짜로 나가게.
-// 그 전에 발행한 기사는 예전처럼 '발표일'(eventDate) 호에 둔다 — 이미 공개된 /newsletters/<날짜>/ 주소를 바꾸지 않기 위해.
+// 브리핑 날짜 = 기사 원문의 발표일(eventDate). 사이트에 올린 날짜로 묶지 않는다 —
+// 며칠 전 소식이 '오늘 브리핑'처럼 보이면 사이트 전체의 신뢰가 떨어진다 (2026-12-06 운영자 결정, #61의 발행일 기준을 되돌림).
 // scripts/newsletter/lib.mjs의 issueDateOf와 같은 규칙.
-export const ISSUE_BY_PUBLISH_FROM = "2026-12-06";
-export const issueDateOf = (s: Pick<Story, "eventDate" | "publishedAt">) =>
-  s.publishedAt && s.publishedAt >= ISSUE_BY_PUBLISH_FROM ? s.publishedAt.slice(0, 10) : s.eventDate;
+export const issueDateOf = (s: Pick<Story, "eventDate">) => s.eventDate;
 
 let issueCache: Issue[] | null = null;
 export function getIssues(): Issue[] {

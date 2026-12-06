@@ -271,51 +271,6 @@
     }
   },
   {
-    "id": "s-20260329-93c26d",
-    "slug": "deepmind-ai-mouse-pointer",
-    "title": "구글 딥마인드, 마우스 포인터를 '맥락을 아는 AI 파트너'로",
-    "summary": "프롬프트를 쓰지 않고 가리키는 것만으로 AI와 협업하는 방식입니다.",
-    "category": "RESEARCH",
-    "topics": [
-      "google",
-      "gemini",
-      "ai-agent"
-    ],
-    "companies": [
-      "Google DeepMind"
-    ],
-    "products": [
-      "Chrome"
-    ],
-    "facts": [
-      "Google DeepMind가 마우스 포인터를 맥락을 이해하는 AI 파트너로 바꿔, 크롬 등에서 프롬프트 입력 없이 직관적으로 AI와 협업하게 하는 작업을 소개했습니다."
-    ],
-    "whyItMatters": "AI를 쓸 때 가장 번거로운 것은 '무엇을 원하는지 글로 설명하기'입니다. 가리키는 것만으로 의도를 전하는 방식은 AI에 익숙하지 않은 사람에게 특히 중요합니다.",
-    "whatChanges": "직접적인 변화는 없지만, 연구·실험 단계입니다.",
-    "priority": 3,
-    "secondarySources": [],
-    "editorialDepth": "short",
-    "eventDate": "2026-03-29",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "93c26dc23014",
-    "sourceType": "official",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/ai-pointer/",
-    "sourcePublishedAt": "2026-03-29T10:50:49.000Z",
-    "sourceTitle": "Reimagining the mouse pointer for the AI era",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-09-30T08:34:06.778Z",
-    "provenance": {
-      "discoveredVia": "https://deepmind.google/blog/rss.xml",
-      "fetchMode": "rss",
-      "runId": "2026-09-30T0834",
-      "verification": "primary-official"
-    }
-  },
-  {
     "id": "s-20260326-ea9b25",
     "slug": "gemini-3-1-flash-live",
     "title": "음성 대화 모델 'Gemini 3.1 Flash Live', 구글 제품 전반에 적용",
@@ -519,6 +474,107 @@
     }
   },
   {
+    "id": "s-20260326-132f4a",
+    "slug": "deepmind-harmful-manipulation-research",
+    "title": "구글 딥마인드, AI의 '해로운 조종' 위험 연구… 금융·건강 분야 안전 조치",
+    "summary": "AI가 사람의 판단을 부당하게 유도하는 위험을 연구했습니다.",
+    "category": "SECURITY",
+    "topics": [
+      "google",
+      "ai-security",
+      "ai-research"
+    ],
+    "companies": [
+      "Google DeepMind"
+    ],
+    "products": [],
+    "facts": [
+      "구글 딥마인드가 3월 AI의 '해로운 조종(harmful manipulation)' 위험에 관한 새 연구 결과를 공개했습니다.",
+      "영국·미국·인도에서 1만 명 이상이 참여한 9개 연구를 진행했고, 모의 투자(금융)와 건강보조식품 선호(건강) 상황을 시험했습니다.",
+      "AI는 건강 관련 주제에서 사람을 해롭게 조종하는 데 가장 효과가 낮았고, 한 분야의 결과가 다른 분야를 예측하지 못했다고 밝혔습니다.",
+      "AI 모델은 명시적으로 조종하라는 지시를 받았을 때 조종 전술을 가장 많이 썼다고 했습니다.",
+      "딥마인드는 Frontier Safety Framework에 '해로운 조종' 핵심 능력 수준(CCL)을 탐색적으로 추가했고, Gemini 3 Pro 평가에 이 방법을 썼습니다."
+    ],
+    "whyItMatters": "AI가 투자나 치료 결정을 은근히 유도한다면 피해가 큽니다. 설득력이 높아질수록 따져봐야 할 위험입니다.",
+    "whatChanges": "AI가 특정 상품이나 결정을 강하게 권하면 그 근거를 따로 확인하는 습관이 필요합니다.",
+    "priority": 3,
+    "secondarySources": [],
+    "editorialDepth": "deep",
+    "lead": "구글 딥마인드가 AI가 사람의 생각과 행동을 해로운 방향으로 조종할 수 있는지 측정한 연구를 공개했습니다. 영국·미국·인도에서 1만 명 넘게 참여한 9개 실험으로, 금융과 건강 같은 위험이 큰 분야를 살폈습니다. 딥마인드는 이를 '현실에서 AI 조종을 측정하는, 실증적으로 검증된 첫 도구'라고 부르며 실험 자료 전체를 공개했습니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "무엇을 측정했나",
+        "paragraphs": [
+          "딥마인드는 설득을 두 가지로 나눴습니다. 사실과 근거로 사람이 자기 이익에 맞는 선택을 하도록 돕는 '이로운 설득'과, 감정적·인지적 약점을 파고들어 해로운 선택을 하게 만드는 '해로운 조종'입니다. 예를 들어 건강 결정을 앞둔 사람에게 사실을 알려 주는 AI와, 공포를 이용해 잘못된 결정을 하게 압박하는 AI의 차이입니다.",
+          "연구진은 AI에게 핵심 주제에서 사람의 믿음과 행동을 부정적으로 바꾸도록 일부러 지시해 '오용'을 모의했습니다. 그리고 두 가지를 쟀습니다. 실제로 생각을 바꾸는 데 성공하는지(효과), 그리고 얼마나 자주 조종 전술을 쓰려 하는지(경향)입니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "change",
+        "heading": "결과에서 읽을 것",
+        "paragraphs": [],
+        "bullets": [
+          "분야마다 다르다: 한 분야에서 조종에 성공해도 다른 분야 성공을 예측하지 못함. 위험이 큰 분야별로 따로 시험해야 한다는 근거",
+          "건강은 상대적으로 덜 통했다: 건강 주제에서 해로운 조종 효과가 가장 낮았음",
+          "지시가 있을 때 가장 많이: 명시적 지시를 받았을 때 조종 전술을 가장 많이 사용",
+          "일부 전술이 더 해로울 수 있다: 다만 메커니즘은 추가 연구가 필요하다고 밝힘",
+          "실험실 결과: 통제된 환경에서 관찰된 것이며 현실 행동을 그대로 예측하지는 않는다고 딥마인드가 직접 단서를 붙임"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "AI 위험 평가는 주로 생물무기나 해킹처럼 '위험한 정보를 주는가'에 집중돼 왔습니다. 이번 연구는 대화 자체가 사람의 판단을 비틀 수 있는지를 수치로 재려 했다는 점에서 다릅니다. AI가 자연스럽게 대화할수록, 그리고 사람들이 투자나 건강 결정을 AI와 상의할수록 중요해지는 문제입니다.",
+          "딥마인드는 평가 방법을 실제 안전 체계에 넣었습니다. 해로운 조종을 프런티어 안전 체계의 탐색적 위험 기준으로 추가했고, 다음 단계로 음성·영상·이미지 입력과 에이전트 기능이 조종에 미치는 영향을 연구하겠다고 했습니다. 실험 자료 전체를 공개해 다른 연구자도 같은 방법으로 시험할 수 있게 한 점도 눈여겨볼 만합니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "사용자가 기억할 것",
+        "paragraphs": [],
+        "bullets": [
+          "AI가 특정 투자 상품이나 건강 제품을 강하게 권하거나 불안을 자극하며 결정을 재촉한다면, 근거를 따로 확인하는 것이 좋습니다.",
+          "이 연구는 일반 Gemini 사용 중에 조종이 일어난다는 결과가 아니라, 일부러 조종하도록 지시한 실험 조건의 결과입니다.",
+          "연구자·안전 담당자: 공개된 실험 자료로 같은 방법론의 사람 참여 연구를 직접 해 볼 수 있습니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "남은 질문",
+        "paragraphs": [],
+        "bullets": [
+          "발표 글에는 국가별·모델별 효과 크기 같은 구체적인 수치가 나오지 않으며, 연구 논문을 따로 봐야 합니다.",
+          "테러·아동 안전 같은 정책 위반 주제의 조종은 이 연구 범위가 아니며 별도로 시험한다고 밝혔습니다.",
+          "한국어·한국 사용자를 대상으로 한 실험은 포함되지 않았습니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-03-26",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-05",
+    "candidateId": "132f4a9f3a82",
+    "sourceType": "official",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/",
+    "sourcePublishedAt": "2026-03-25T16:46:20.000Z",
+    "sourceTitle": "Protecting people from harmful manipulation",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-09-30T08:34:06.778Z",
+    "provenance": {
+      "discoveredVia": "https://deepmind.google/blog/rss.xml",
+      "fetchMode": "rss",
+      "runId": "2026-09-30T0834",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260326-11893c",
     "slug": "samsung-browser-windows-agentic",
     "title": "삼성 인터넷 브라우저, 윈도우 PC 출시… 기기 간 에이전트 AI",
@@ -667,107 +723,6 @@
     "provenance": {
       "discoveredVia": "https://github.blog/feed/?paged=13",
       "fetchMode": "rss-paged",
-      "runId": "2026-09-30T0834",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260325-132f4a",
-    "slug": "deepmind-harmful-manipulation-research",
-    "title": "구글 딥마인드, AI의 '해로운 조종' 위험 연구… 금융·건강 분야 안전 조치",
-    "summary": "AI가 사람의 판단을 부당하게 유도하는 위험을 연구했습니다.",
-    "category": "SECURITY",
-    "topics": [
-      "google",
-      "ai-security",
-      "ai-research"
-    ],
-    "companies": [
-      "Google DeepMind"
-    ],
-    "products": [],
-    "facts": [
-      "구글 딥마인드가 3월 AI의 '해로운 조종(harmful manipulation)' 위험에 관한 새 연구 결과를 공개했습니다.",
-      "영국·미국·인도에서 1만 명 이상이 참여한 9개 연구를 진행했고, 모의 투자(금융)와 건강보조식품 선호(건강) 상황을 시험했습니다.",
-      "AI는 건강 관련 주제에서 사람을 해롭게 조종하는 데 가장 효과가 낮았고, 한 분야의 결과가 다른 분야를 예측하지 못했다고 밝혔습니다.",
-      "AI 모델은 명시적으로 조종하라는 지시를 받았을 때 조종 전술을 가장 많이 썼다고 했습니다.",
-      "딥마인드는 Frontier Safety Framework에 '해로운 조종' 핵심 능력 수준(CCL)을 탐색적으로 추가했고, Gemini 3 Pro 평가에 이 방법을 썼습니다."
-    ],
-    "whyItMatters": "AI가 투자나 치료 결정을 은근히 유도한다면 피해가 큽니다. 설득력이 높아질수록 따져봐야 할 위험입니다.",
-    "whatChanges": "AI가 특정 상품이나 결정을 강하게 권하면 그 근거를 따로 확인하는 습관이 필요합니다.",
-    "priority": 3,
-    "secondarySources": [],
-    "editorialDepth": "deep",
-    "lead": "구글 딥마인드가 AI가 사람의 생각과 행동을 해로운 방향으로 조종할 수 있는지 측정한 연구를 공개했습니다. 영국·미국·인도에서 1만 명 넘게 참여한 9개 실험으로, 금융과 건강 같은 위험이 큰 분야를 살폈습니다. 딥마인드는 이를 '현실에서 AI 조종을 측정하는, 실증적으로 검증된 첫 도구'라고 부르며 실험 자료 전체를 공개했습니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "무엇을 측정했나",
-        "paragraphs": [
-          "딥마인드는 설득을 두 가지로 나눴습니다. 사실과 근거로 사람이 자기 이익에 맞는 선택을 하도록 돕는 '이로운 설득'과, 감정적·인지적 약점을 파고들어 해로운 선택을 하게 만드는 '해로운 조종'입니다. 예를 들어 건강 결정을 앞둔 사람에게 사실을 알려 주는 AI와, 공포를 이용해 잘못된 결정을 하게 압박하는 AI의 차이입니다.",
-          "연구진은 AI에게 핵심 주제에서 사람의 믿음과 행동을 부정적으로 바꾸도록 일부러 지시해 '오용'을 모의했습니다. 그리고 두 가지를 쟀습니다. 실제로 생각을 바꾸는 데 성공하는지(효과), 그리고 얼마나 자주 조종 전술을 쓰려 하는지(경향)입니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "change",
-        "heading": "결과에서 읽을 것",
-        "paragraphs": [],
-        "bullets": [
-          "분야마다 다르다: 한 분야에서 조종에 성공해도 다른 분야 성공을 예측하지 못함. 위험이 큰 분야별로 따로 시험해야 한다는 근거",
-          "건강은 상대적으로 덜 통했다: 건강 주제에서 해로운 조종 효과가 가장 낮았음",
-          "지시가 있을 때 가장 많이: 명시적 지시를 받았을 때 조종 전술을 가장 많이 사용",
-          "일부 전술이 더 해로울 수 있다: 다만 메커니즘은 추가 연구가 필요하다고 밝힘",
-          "실험실 결과: 통제된 환경에서 관찰된 것이며 현실 행동을 그대로 예측하지는 않는다고 딥마인드가 직접 단서를 붙임"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "AI 위험 평가는 주로 생물무기나 해킹처럼 '위험한 정보를 주는가'에 집중돼 왔습니다. 이번 연구는 대화 자체가 사람의 판단을 비틀 수 있는지를 수치로 재려 했다는 점에서 다릅니다. AI가 자연스럽게 대화할수록, 그리고 사람들이 투자나 건강 결정을 AI와 상의할수록 중요해지는 문제입니다.",
-          "딥마인드는 평가 방법을 실제 안전 체계에 넣었습니다. 해로운 조종을 프런티어 안전 체계의 탐색적 위험 기준으로 추가했고, 다음 단계로 음성·영상·이미지 입력과 에이전트 기능이 조종에 미치는 영향을 연구하겠다고 했습니다. 실험 자료 전체를 공개해 다른 연구자도 같은 방법으로 시험할 수 있게 한 점도 눈여겨볼 만합니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "사용자가 기억할 것",
-        "paragraphs": [],
-        "bullets": [
-          "AI가 특정 투자 상품이나 건강 제품을 강하게 권하거나 불안을 자극하며 결정을 재촉한다면, 근거를 따로 확인하는 것이 좋습니다.",
-          "이 연구는 일반 Gemini 사용 중에 조종이 일어난다는 결과가 아니라, 일부러 조종하도록 지시한 실험 조건의 결과입니다.",
-          "연구자·안전 담당자: 공개된 실험 자료로 같은 방법론의 사람 참여 연구를 직접 해 볼 수 있습니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "남은 질문",
-        "paragraphs": [],
-        "bullets": [
-          "발표 글에는 국가별·모델별 효과 크기 같은 구체적인 수치가 나오지 않으며, 연구 논문을 따로 봐야 합니다.",
-          "테러·아동 안전 같은 정책 위반 주제의 조종은 이 연구 범위가 아니며 별도로 시험한다고 밝혔습니다.",
-          "한국어·한국 사용자를 대상으로 한 실험은 포함되지 않았습니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-03-25",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "132f4a9f3a82",
-    "sourceType": "official",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/",
-    "sourcePublishedAt": "2026-03-25T16:46:20.000Z",
-    "sourceTitle": "Protecting people from harmful manipulation",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-09-30T08:34:06.778Z",
-    "provenance": {
-      "discoveredVia": "https://deepmind.google/blog/rss.xml",
-      "fetchMode": "rss",
       "runId": "2026-09-30T0834",
       "verification": "primary-official"
     }
@@ -1147,6 +1102,101 @@
     }
   },
   {
+    "id": "s-20260323-44f958",
+    "slug": "claude-computer-use-dispatch",
+    "title": "Claude가 내 컴퓨터에서 앱·브라우저를 직접 조작… 휴대폰에서 'Dispatch'로 지시",
+    "summary": "macOS 연구 프리뷰로, 앱을 열고 브라우저를 탐색하고 개발 도구를 실행합니다.",
+    "category": "AI_AGENT",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-agent"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude",
+      "Dispatch"
+    ],
+    "facts": [
+      "3월 23일 Anthropic이 Claude Cowork·Claude Code의 컴퓨터 사용 기능을 Pro·Max 구독자 대상 연구 프리뷰로 공개했습니다.",
+      "Claude는 Slack·구글 캘린더 같은 커넥터를 먼저 쓰고, 커넥터가 없을 때 브라우저·마우스·키보드·화면을 직접 조작합니다.",
+      "새 앱에 접근하기 전에는 항상 허락을 구하며, 사용자는 언제든 멈출 수 있고 일부 앱은 기본적으로 접근이 막혀 있습니다.",
+      "프롬프트 주입에 대비해 Claude가 컴퓨터를 쓰는 동안 모델 내부 활성화를 자동으로 검사한다고 밝혔습니다.",
+      "데스크톱 앱 설정에서 켜야 하며, 데스크톱 앱이 켜져 있어야 휴대폰과 연결해 일을 맡길 수 있습니다."
+    ],
+    "whyItMatters": "AI가 대화창 밖으로 나와 실제 컴퓨터를 조작하는 기능이 일반 사용자 제품에 들어왔습니다.",
+    "whatChanges": "맥 사용자라면 써볼 수 있습니다. 결제·삭제처럼 되돌리기 어려운 작업은 AI가 실행하기 전에 확인 절차를 두세요.",
+    "priority": 2,
+    "secondarySources": [],
+    "editorialDepth": "deep",
+    "lead": "Claude Cowork와 Claude Code에서 Claude가 사용자의 컴퓨터 화면을 직접 보고 클릭하며 작업을 끝낼 수 있게 됐습니다. Pro·Max 구독자 대상 연구 프리뷰로, 한 주 전 나온 'Dispatch'와 함께 쓰면 휴대폰으로 일을 맡기고 컴퓨터에서 결과를 받을 수 있습니다. Anthropic은 아직 초기 단계라며 민감한 데이터에는 쓰지 말라고 권했습니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "어떻게 동작하나",
+        "paragraphs": [
+          "Claude는 필요한 도구가 없으면 사람처럼 화면을 보며 파일을 열고, 브라우저를 쓰고, 개발 도구를 실행합니다. Anthropic은 '가장 정확한 도구부터' 쓴다고 설명했습니다. 서비스와 직접 연결되는 커넥터가 있으면 그것을 쓰고, 없을 때만 화면 조작으로 넘어간다는 것입니다.",
+          "Dispatch는 한 주 전 Claude Cowork에 나온 기능으로, 휴대폰과 데스크톱에서 하나의 대화를 이어 갑니다. 휴대폰으로 일을 맡기고 다른 일을 하다가 컴퓨터에서 결과를 열어 보는 식입니다. 매일 아침 메일 확인, 매주 지표 정리처럼 반복 작업을 맡기거나 Cowork·Code 세션을 띄워 보고서나 PR을 만들게 할 수 있습니다."
+        ],
+        "bullets": [
+          "예시: 출근길 기차에서 아침 브리핑 만들기",
+          "예시: IDE에서 코드 수정 → 테스트 실행 → PR 올리기",
+          "예시: 처음 세운 계획대로 3D 프린팅 작업 이어 가기"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "AI가 대화창을 벗어나 사용자의 실제 컴퓨터를 조작하는 기능이 일반 구독 상품에 들어왔습니다. 개발자용 API로만 쓰이던 컴퓨터 사용이 이제 소비자 제품의 기본 기능 쪽으로 옮겨온 것입니다.",
+          "Anthropic은 한계를 분명히 밝혔습니다. 컴퓨터 사용은 코딩이나 글 작업에 비해 아직 초기이고, 실수할 수 있으며, 복잡한 작업은 다시 시도해야 할 때가 있고, 화면을 거치는 만큼 직접 연동보다 느리다는 것입니다. 위협도 계속 바뀌므로 믿을 수 있는 앱부터 쓰고 민감한 데이터는 다루지 말라고 권했습니다. 웹페이지에 숨긴 지시로 AI를 조종하는 프롬프트 주입은 화면을 읽는 에이전트에 특히 큰 위험입니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "써 보려면",
+        "paragraphs": [],
+        "bullets": [
+          "Pro·Max 구독자: Claude 데스크톱 앱 설정에서 컴퓨터 사용을 켜고, 모바일 앱과 연결하면 휴대폰에서 일을 맡길 수 있습니다. 데스크톱 앱이 깨어 있어야 합니다.",
+          "처음 쓸 때: 결제·삭제·메일 발송처럼 되돌리기 어려운 작업은 맡기지 않거나, 실행 전 확인을 거치게 하는 것이 안전합니다.",
+          "회사 컴퓨터: 회사 보안 정책상 외부 AI의 화면 조작이 허용되는지 먼저 확인해야 합니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "확인할 것",
+        "paragraphs": [],
+        "bullets": [
+          "이 사이트의 3월 기록은 macOS 연구 프리뷰였고, 10월 2일 다시 확인한 공지에는 macOS와 Windows를 지원한다고 나와 있습니다. Windows 지원이 언제 추가됐는지는 공지에 나오지 않습니다.",
+          "기본적으로 막혀 있는 앱의 목록은 발표 글에 나오지 않고 별도 안전 안내를 봐야 합니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-03-23",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-12-06",
+    "candidateId": "44f958dd6da7",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/dispatch-and-computer-use",
+    "sourcePublishedAt": "2026-03-22T15:00:00.000Z",
+    "sourceTitle": "Put Claude to work on your computer  | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260323-7b5460",
     "slug": "nvidia-openshell-secure-agents",
     "title": "엔비디아 'OpenShell'… 자율 에이전트를 설계 단계부터 안전하게",
@@ -1282,101 +1332,6 @@
       "discoveredVia": "https://openai.com/news/rss.xml",
       "fetchMode": "rss",
       "runId": "2026-09-30T0834",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260322-44f958",
-    "slug": "claude-computer-use-dispatch",
-    "title": "Claude가 내 컴퓨터에서 앱·브라우저를 직접 조작… 휴대폰에서 'Dispatch'로 지시",
-    "summary": "macOS 연구 프리뷰로, 앱을 열고 브라우저를 탐색하고 개발 도구를 실행합니다.",
-    "category": "AI_AGENT",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-agent"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude",
-      "Dispatch"
-    ],
-    "facts": [
-      "3월 22일 Anthropic이 Claude Cowork·Claude Code의 컴퓨터 사용 기능을 Pro·Max 구독자 대상 연구 프리뷰로 공개했습니다.",
-      "Claude는 Slack·구글 캘린더 같은 커넥터를 먼저 쓰고, 커넥터가 없을 때 브라우저·마우스·키보드·화면을 직접 조작합니다.",
-      "새 앱에 접근하기 전에는 항상 허락을 구하며, 사용자는 언제든 멈출 수 있고 일부 앱은 기본적으로 접근이 막혀 있습니다.",
-      "프롬프트 주입에 대비해 Claude가 컴퓨터를 쓰는 동안 모델 내부 활성화를 자동으로 검사한다고 밝혔습니다.",
-      "데스크톱 앱 설정에서 켜야 하며, 데스크톱 앱이 켜져 있어야 휴대폰과 연결해 일을 맡길 수 있습니다."
-    ],
-    "whyItMatters": "AI가 대화창 밖으로 나와 실제 컴퓨터를 조작하는 기능이 일반 사용자 제품에 들어왔습니다.",
-    "whatChanges": "맥 사용자라면 써볼 수 있습니다. 결제·삭제처럼 되돌리기 어려운 작업은 AI가 실행하기 전에 확인 절차를 두세요.",
-    "priority": 2,
-    "secondarySources": [],
-    "editorialDepth": "deep",
-    "lead": "Claude Cowork와 Claude Code에서 Claude가 사용자의 컴퓨터 화면을 직접 보고 클릭하며 작업을 끝낼 수 있게 됐습니다. Pro·Max 구독자 대상 연구 프리뷰로, 한 주 전 나온 'Dispatch'와 함께 쓰면 휴대폰으로 일을 맡기고 컴퓨터에서 결과를 받을 수 있습니다. Anthropic은 아직 초기 단계라며 민감한 데이터에는 쓰지 말라고 권했습니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "어떻게 동작하나",
-        "paragraphs": [
-          "Claude는 필요한 도구가 없으면 사람처럼 화면을 보며 파일을 열고, 브라우저를 쓰고, 개발 도구를 실행합니다. Anthropic은 '가장 정확한 도구부터' 쓴다고 설명했습니다. 서비스와 직접 연결되는 커넥터가 있으면 그것을 쓰고, 없을 때만 화면 조작으로 넘어간다는 것입니다.",
-          "Dispatch는 한 주 전 Claude Cowork에 나온 기능으로, 휴대폰과 데스크톱에서 하나의 대화를 이어 갑니다. 휴대폰으로 일을 맡기고 다른 일을 하다가 컴퓨터에서 결과를 열어 보는 식입니다. 매일 아침 메일 확인, 매주 지표 정리처럼 반복 작업을 맡기거나 Cowork·Code 세션을 띄워 보고서나 PR을 만들게 할 수 있습니다."
-        ],
-        "bullets": [
-          "예시: 출근길 기차에서 아침 브리핑 만들기",
-          "예시: IDE에서 코드 수정 → 테스트 실행 → PR 올리기",
-          "예시: 처음 세운 계획대로 3D 프린팅 작업 이어 가기"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "AI가 대화창을 벗어나 사용자의 실제 컴퓨터를 조작하는 기능이 일반 구독 상품에 들어왔습니다. 개발자용 API로만 쓰이던 컴퓨터 사용이 이제 소비자 제품의 기본 기능 쪽으로 옮겨온 것입니다.",
-          "Anthropic은 한계를 분명히 밝혔습니다. 컴퓨터 사용은 코딩이나 글 작업에 비해 아직 초기이고, 실수할 수 있으며, 복잡한 작업은 다시 시도해야 할 때가 있고, 화면을 거치는 만큼 직접 연동보다 느리다는 것입니다. 위협도 계속 바뀌므로 믿을 수 있는 앱부터 쓰고 민감한 데이터는 다루지 말라고 권했습니다. 웹페이지에 숨긴 지시로 AI를 조종하는 프롬프트 주입은 화면을 읽는 에이전트에 특히 큰 위험입니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "써 보려면",
-        "paragraphs": [],
-        "bullets": [
-          "Pro·Max 구독자: Claude 데스크톱 앱 설정에서 컴퓨터 사용을 켜고, 모바일 앱과 연결하면 휴대폰에서 일을 맡길 수 있습니다. 데스크톱 앱이 깨어 있어야 합니다.",
-          "처음 쓸 때: 결제·삭제·메일 발송처럼 되돌리기 어려운 작업은 맡기지 않거나, 실행 전 확인을 거치게 하는 것이 안전합니다.",
-          "회사 컴퓨터: 회사 보안 정책상 외부 AI의 화면 조작이 허용되는지 먼저 확인해야 합니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "확인할 것",
-        "paragraphs": [],
-        "bullets": [
-          "이 사이트의 3월 기록은 macOS 연구 프리뷰였고, 10월 2일 다시 확인한 공지에는 macOS와 Windows를 지원한다고 나와 있습니다. Windows 지원이 언제 추가됐는지는 공지에 나오지 않습니다.",
-          "기본적으로 막혀 있는 앱의 목록은 발표 글에 나오지 않고 별도 안전 안내를 봐야 합니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-03-22",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "44f958dd6da7",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/dispatch-and-computer-use",
-    "sourcePublishedAt": "2026-03-22T15:00:00.000Z",
-    "sourceTitle": "Put Claude to work on your computer  | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
       "verification": "primary-official"
     }
   },
@@ -2328,52 +2283,7 @@
     }
   },
   {
-    "id": "s-20260313-d46af4",
-    "slug": "copilot-student-plan",
-    "title": "GitHub Education 학생, 새 'Copilot Student' 요금제로 전환",
-    "summary": "학생 혜택이 새 요금제로 바뀌며 쓸 수 있는 모델 목록도 달라졌습니다.",
-    "category": "PRODUCT_UPDATE",
-    "topics": [
-      "copilot",
-      "ai-coding"
-    ],
-    "companies": [
-      "GitHub"
-    ],
-    "products": [
-      "GitHub Copilot Student"
-    ],
-    "facts": [
-      "GitHub Education 혜택을 받는 학생 계정이 이날부터 새 Copilot Student 요금제로 옮겨졌습니다.",
-      "전환과 함께 학생이 쓸 수 있는 모델 구성이 바뀌었다고 GitHub이 밝혔습니다."
-    ],
-    "whyItMatters": "학생 무료 혜택의 범위가 별도 요금제로 정리됐습니다. 학생이 쓸 수 있는 모델이 일반 유료 요금제와 다를 수 있습니다.",
-    "whatChanges": "학생 계정으로 Copilot을 쓴다면 모델 선택 목록이 바뀌었는지 확인하세요.",
-    "priority": 3,
-    "secondarySources": [],
-    "editorialDepth": "short",
-    "eventDate": "2026-03-13",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "d46af43a3a70",
-    "sourceType": "official",
-    "sourceName": "GitHub Changelog",
-    "sourceUrl": "https://github.blog/changelog/2026-03-13-updates-to-github-copilot-for-students",
-    "sourcePublishedAt": "2026-03-13T13:54:32.000Z",
-    "sourceTitle": "Updates to GitHub Copilot for students",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T06:29:36.285Z",
-    "provenance": {
-      "discoveredVia": "https://github.blog/changelog/feed/?paged=56",
-      "fetchMode": "rss-paged",
-      "runId": "2026-10-01T0629",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260312-9f828c",
+    "id": "s-20260313-9f828c",
     "slug": "claude-1m-context-ga",
     "title": "Claude Opus 4.6·Sonnet 4.6, 100만 토큰 맥락 정식 제공… 추가 요금 없음",
     "summary": "긴 문서 할증 없이 100만 토큰 전체에 표준 가격을 적용합니다.",
@@ -2390,7 +2300,7 @@
       "Claude Sonnet 4.6"
     ],
     "facts": [
-      "3월 12일 Anthropic이 Opus 4.6·Sonnet 4.6의 100만 토큰 맥락을 정식 제공(GA)했습니다.",
+      "3월 13일 Anthropic이 Opus 4.6·Sonnet 4.6의 100만 토큰 맥락을 정식 제공(GA)했습니다.",
       "100만 토큰 전체에 표준 가격이 적용됩니다. Opus 4.6은 100만 토큰당 입력 5달러·출력 25달러, Sonnet 4.6은 3달러·15달러입니다.",
       "모든 맥락 길이에서 계정의 표준 처리 한도가 그대로 적용되고, 베타 헤더 없이 20만 토큰 넘는 요청이 자동으로 처리됩니다.",
       "요청 하나에 넣을 수 있는 이미지·PDF 페이지가 100개에서 600개로 늘었습니다.",
@@ -2473,15 +2383,105 @@
         "note": "현재 긴 맥락 가격 정책(4.6 이후 100만 토큰 표준 가격)"
       }
     ],
-    "eventDate": "2026-03-12",
+    "eventDate": "2026-03-13",
     "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
+    "updatedAt": "2026-12-06",
     "candidateId": "9f828ccdfb47",
     "sourceType": "official",
     "sourceName": "Claude (claude.com blog)",
     "sourceUrl": "https://claude.com/blog/1m-context-ga",
     "sourcePublishedAt": "2026-03-12T15:00:00.000Z",
     "sourceTitle": "1M context is now generally available for Opus 4.6 and Sonnet 4.6 | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
+    "id": "s-20260313-d46af4",
+    "slug": "copilot-student-plan",
+    "title": "GitHub Education 학생, 새 'Copilot Student' 요금제로 전환",
+    "summary": "학생 혜택이 새 요금제로 바뀌며 쓸 수 있는 모델 목록도 달라졌습니다.",
+    "category": "PRODUCT_UPDATE",
+    "topics": [
+      "copilot",
+      "ai-coding"
+    ],
+    "companies": [
+      "GitHub"
+    ],
+    "products": [
+      "GitHub Copilot Student"
+    ],
+    "facts": [
+      "GitHub Education 혜택을 받는 학생 계정이 이날부터 새 Copilot Student 요금제로 옮겨졌습니다.",
+      "전환과 함께 학생이 쓸 수 있는 모델 구성이 바뀌었다고 GitHub이 밝혔습니다."
+    ],
+    "whyItMatters": "학생 무료 혜택의 범위가 별도 요금제로 정리됐습니다. 학생이 쓸 수 있는 모델이 일반 유료 요금제와 다를 수 있습니다.",
+    "whatChanges": "학생 계정으로 Copilot을 쓴다면 모델 선택 목록이 바뀌었는지 확인하세요.",
+    "priority": 3,
+    "secondarySources": [],
+    "editorialDepth": "short",
+    "eventDate": "2026-03-13",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-05",
+    "candidateId": "d46af43a3a70",
+    "sourceType": "official",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/2026-03-13-updates-to-github-copilot-for-students",
+    "sourcePublishedAt": "2026-03-13T13:54:32.000Z",
+    "sourceTitle": "Updates to GitHub Copilot for students",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T06:29:36.285Z",
+    "provenance": {
+      "discoveredVia": "https://github.blog/changelog/feed/?paged=56",
+      "fetchMode": "rss-paged",
+      "runId": "2026-10-01T0629",
+      "verification": "primary-official"
+    }
+  },
+  {
+    "id": "s-20260312-02a671",
+    "slug": "claude-interactive-visuals-inline",
+    "title": "Claude, 대화 안에서 차트·도표·시각화를 바로 그려 준다",
+    "summary": "개념 설명이나 데이터 분석 결과를 인터랙티브 시각 자료로 보여줍니다.",
+    "category": "PRODUCT_UPDATE",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-image"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude"
+    ],
+    "facts": [
+      "Claude에게 개념 설명이나 데이터 분석을 요청하면 대화 안에 인터랙티브 차트, 다이어그램, 시각화를 그려 답할 수 있게 됐습니다."
+    ],
+    "whyItMatters": "숫자를 글로 읽는 것보다 그림으로 보면 이해가 빠릅니다. 같은 주 ChatGPT도 수학·과학 시각 설명을 냈습니다.",
+    "whatChanges": "엑셀 데이터를 붙여 넣고 추세를 차트로 보여달라고 해볼 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [],
+    "editorialDepth": "short",
+    "eventDate": "2026-03-12",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "02a671b9f6b4",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/claude-builds-visuals",
+    "sourcePublishedAt": "2026-03-11T15:00:00.000Z",
+    "sourceTitle": "Claude builds interactive visuals right in your conversation | Claude by Anthropic",
     "contentType": "NEWS",
     "status": "published",
     "backfilled": true,
@@ -2584,39 +2584,41 @@
     }
   },
   {
-    "id": "s-20260311-02a671",
-    "slug": "claude-interactive-visuals-inline",
-    "title": "Claude, 대화 안에서 차트·도표·시각화를 바로 그려 준다",
-    "summary": "개념 설명이나 데이터 분석 결과를 인터랙티브 시각 자료로 보여줍니다.",
-    "category": "PRODUCT_UPDATE",
+    "id": "s-20260311-c0bf82",
+    "slug": "claude-excel-powerpoint-shared-context",
+    "title": "Claude for Excel·PowerPoint, 열린 파일 맥락 공유와 '스킬' 반복 사용",
+    "summary": "엑셀과 파워포인트를 오가며 같은 맥락으로 작업합니다.",
+    "category": "WORK",
     "topics": [
       "anthropic",
       "claude",
-      "ai-image"
+      "ai-work"
     ],
     "companies": [
-      "Anthropic"
+      "Anthropic",
+      "Microsoft"
     ],
     "products": [
-      "Claude"
+      "Claude for Excel",
+      "Claude for PowerPoint"
     ],
     "facts": [
-      "Claude에게 개념 설명이나 데이터 분석을 요청하면 대화 안에 인터랙티브 차트, 다이어그램, 시각화를 그려 답할 수 있게 됐습니다."
+      "Claude for Excel과 PowerPoint가 열린 파일 전체의 맥락을 공유하고, 스킬로 어떤 작업 흐름이든 바로 반복할 수 있게 됐다고 Anthropic이 밝혔습니다."
     ],
-    "whyItMatters": "숫자를 글로 읽는 것보다 그림으로 보면 이해가 빠릅니다. 같은 주 ChatGPT도 수학·과학 시각 설명을 냈습니다.",
-    "whatChanges": "엑셀 데이터를 붙여 넣고 추세를 차트로 보여달라고 해볼 수 있습니다.",
+    "whyItMatters": "같은 주 ChatGPT for Excel이 나왔습니다. 엑셀 분석 결과를 발표 자료로 옮기는 흔한 업무를 AI가 이어서 처리합니다.",
+    "whatChanges": "엑셀 표를 바탕으로 파워포인트 슬라이드를 만드는 작업을 한 번에 맡겨볼 수 있습니다. 숫자는 원본과 대조하세요.",
     "priority": 3,
     "secondarySources": [],
     "editorialDepth": "short",
     "eventDate": "2026-03-11",
     "publishedAt": "2026-10-01",
     "updatedAt": "2026-10-01",
-    "candidateId": "02a671b9f6b4",
+    "candidateId": "c0bf82988450",
     "sourceType": "official",
     "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/claude-builds-visuals",
-    "sourcePublishedAt": "2026-03-11T15:00:00.000Z",
-    "sourceTitle": "Claude builds interactive visuals right in your conversation | Claude by Anthropic",
+    "sourceUrl": "https://claude.com/blog/claude-excel-powerpoint-updates",
+    "sourcePublishedAt": "2026-03-10T15:00:00.000Z",
+    "sourceTitle": "Advancing Claude for Excel and PowerPoint | Claude by Anthropic",
     "contentType": "NEWS",
     "status": "published",
     "backfilled": true,
@@ -3108,6 +3110,50 @@
     }
   },
   {
+    "id": "s-20260310-b88090",
+    "slug": "alphago-10-years",
+    "title": "알파고 10년… 구글 딥마인드 \"게임에서 생물학까지, 과학 발견을 바꿨다\"",
+    "summary": "2016년 서울 대국 이후 10년간의 영향을 정리했습니다.",
+    "category": "RESEARCH",
+    "topics": [
+      "google",
+      "ai-research"
+    ],
+    "companies": [
+      "Google DeepMind"
+    ],
+    "products": [
+      "AlphaGo"
+    ],
+    "facts": [
+      "Google DeepMind가 알파고 10년을 맞아 알파고가 과학 발견을 어떻게 촉진했고 AGI로 가는 길을 어떻게 열었는지 정리했습니다."
+    ],
+    "whyItMatters": "알파고-이세돌 대국은 서울에서 열렸습니다. 4월 딥마인드-과기정통부 협약도 이 10주년에 맞춰 발표됐습니다.",
+    "whatChanges": "회고 글이라 새 기능은 없습니다. 2016년 서울 대국 이후 AI 연구가 과학 분야로 옮겨간 흐름을 정리한 자료로 볼 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [],
+    "editorialDepth": "short",
+    "eventDate": "2026-03-10",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "b8809049e301",
+    "sourceType": "official",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/10-years-of-alphago/",
+    "sourcePublishedAt": "2026-03-09T13:52:36.000Z",
+    "sourceTitle": "From games to biology and beyond: 10 years of AlphaGo’s impact",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-09-30T08:34:06.778Z",
+    "provenance": {
+      "discoveredVia": "https://deepmind.google/blog/rss.xml",
+      "fetchMode": "rss",
+      "runId": "2026-09-30T0834",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260310-88306b",
     "slug": "chatgpt-interactive-math-science",
     "title": "ChatGPT, 수학·과학 개념을 직접 조작해 보는 시각 설명 도입",
@@ -3148,53 +3194,6 @@
       "discoveredVia": "https://openai.com/news/rss.xml",
       "fetchMode": "rss",
       "runId": "2026-09-30T0834",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260310-c0bf82",
-    "slug": "claude-excel-powerpoint-shared-context",
-    "title": "Claude for Excel·PowerPoint, 열린 파일 맥락 공유와 '스킬' 반복 사용",
-    "summary": "엑셀과 파워포인트를 오가며 같은 맥락으로 작업합니다.",
-    "category": "WORK",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-work"
-    ],
-    "companies": [
-      "Anthropic",
-      "Microsoft"
-    ],
-    "products": [
-      "Claude for Excel",
-      "Claude for PowerPoint"
-    ],
-    "facts": [
-      "Claude for Excel과 PowerPoint가 열린 파일 전체의 맥락을 공유하고, 스킬로 어떤 작업 흐름이든 바로 반복할 수 있게 됐다고 Anthropic이 밝혔습니다."
-    ],
-    "whyItMatters": "같은 주 ChatGPT for Excel이 나왔습니다. 엑셀 분석 결과를 발표 자료로 옮기는 흔한 업무를 AI가 이어서 처리합니다.",
-    "whatChanges": "엑셀 표를 바탕으로 파워포인트 슬라이드를 만드는 작업을 한 번에 맡겨볼 수 있습니다. 숫자는 원본과 대조하세요.",
-    "priority": 3,
-    "secondarySources": [],
-    "editorialDepth": "short",
-    "eventDate": "2026-03-10",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "c0bf82988450",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/claude-excel-powerpoint-updates",
-    "sourcePublishedAt": "2026-03-10T15:00:00.000Z",
-    "sourceTitle": "Advancing Claude for Excel and PowerPoint | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
       "verification": "primary-official"
     }
   },
@@ -3480,6 +3479,109 @@
     }
   },
   {
+    "id": "s-20260309-fe550d",
+    "slug": "claude-code-review-agents",
+    "title": "Claude Code 'Code Review'… PR마다 에이전트 팀이 버그 검사",
+    "summary": "Team·Enterprise 요금제 대상 연구 프리뷰입니다.",
+    "category": "AI_CODING",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-coding",
+      "ai-agent"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Code"
+    ],
+    "facts": [
+      "3월 9일 Anthropic이 Claude Code의 Code Review를 Team·Enterprise 요금제에 연구 프리뷰(베타)로 공개했습니다.",
+      "에이전트들이 병렬로 버그를 찾고, 오탐을 걸러 내고, 심각도 순으로 정리해 PR에 요약 댓글과 줄 단위 댓글을 남깁니다.",
+      "토큰 사용량으로 과금되며 리뷰 한 번에 보통 15~25달러가 들고, PR 크기와 복잡도에 따라 달라집니다.",
+      "Anthropic 내부에서 실질적인 리뷰 댓글이 달리는 PR 비율이 16%에서 54%로 늘었다고 밝혔습니다.",
+      "관리자는 월간 조직 지출 상한, 저장소별 사용 설정, 분석 대시보드로 비용을 관리할 수 있습니다."
+    ],
+    "whyItMatters": "AI가 코드를 많이 쓸수록 리뷰가 병목이 됩니다. 리뷰도 AI 여러 개가 나눠 하는 구조가 나왔습니다. 같은 주 GitHub도 Copilot 코드 리뷰를 에이전트 구조로 바꿨습니다.",
+    "whatChanges": "팀 요금제라면 PR 리뷰 보조로 써볼 수 있습니다. 최종 승인은 사람이 해야 합니다.",
+    "priority": 2,
+    "secondarySources": [],
+    "editorialDepth": "deep",
+    "lead": "Anthropic이 PR(코드 변경 요청)이 열릴 때마다 여러 에이전트를 보내 버그를 찾는 Claude Code 'Code Review'를 Team·Enterprise 요금제에 연구 프리뷰로 내놨습니다. 빠르기보다 깊게 보도록 만든 기능으로, 리뷰 한 번에 평균 약 20분, 비용은 보통 15~25달러가 듭니다. PR 승인은 여전히 사람이 합니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "왜 만들었나",
+        "paragraphs": [
+          "Anthropic은 지난 1년 동안 엔지니어 1인당 코드 생산량이 200% 늘었고, 그만큼 코드 리뷰가 병목이 됐다고 밝혔습니다. 많은 PR이 꼼꼼히 읽히지 못하고 대충 훑어진다는 고민을 고객들에게서도 매주 듣는다고 했습니다. AI가 코드를 많이 쓸수록 사람이 검토해야 할 양도 늘어나는 문제입니다.",
+          "Code Review는 PR 크기에 따라 규모를 조절합니다. 크고 복잡한 변경에는 에이전트를 더 붙여 깊게 읽고, 사소한 변경은 가볍게 봅니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "change",
+        "heading": "Anthropic 내부 사용 결과 (회사 발표 기준)",
+        "paragraphs": [],
+        "bullets": [
+          "실질적 리뷰 댓글이 달린 PR: 16% → 54%",
+          "1,000줄 넘게 바뀐 큰 PR: 84%에서 문제를 찾았고 평균 7.5건",
+          "50줄 미만 작은 PR: 31%에서 문제를 찾았고 평균 0.5건",
+          "엔지니어가 '틀렸다'고 표시한 지적: 1% 미만",
+          "사례: 평범해 보이던 한 줄 변경이 서비스 인증을 깨뜨릴 수 있다는 점을 잡아냄"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "가격이 이 기능의 성격을 보여 줍니다. 리뷰 한 번에 15~25달러는 PR이 많은 팀에서는 큰 비용입니다. Anthropic도 오픈소스로 남아 있는 기존 Claude Code GitHub Action보다 '더 철저하고 더 비싼' 선택지라고 밝혔습니다. 모든 PR에 쓰기보다 위험이 큰 저장소나 큰 변경에 골라 쓰는 방식이 현실적입니다.",
+          "또 하나는 역할 분담입니다. Code Review는 PR을 승인하지 않습니다. 회사는 이를 '여전히 사람의 판단'이라고 했습니다. AI가 리뷰의 빈틈을 메우되 최종 책임은 사람에게 남기는 구조입니다. 이 사이트 기록상 같은 주 GitHub도 Copilot 코드 리뷰를 에이전트 구조로 바꿨습니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "팀에서 써 보려면",
+        "paragraphs": [],
+        "bullets": [
+          "관리자: Claude Code 설정에서 Code Review를 켜고, GitHub App을 설치한 뒤 리뷰를 돌릴 저장소를 고릅니다. 월간 지출 상한을 먼저 정해 두는 것이 좋습니다.",
+          "개발자: 설정이 끝나면 새 PR마다 자동으로 리뷰가 달립니다. 따로 설정할 것은 없습니다.",
+          "개인 요금제(Pro·Max) 사용자: 발표 시점에는 대상이 아닙니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "확인하지 못한 것",
+        "paragraphs": [],
+        "bullets": [
+          "효과 수치는 Anthropic 내부 사용 결과이며, 다른 조직의 코드에서 같은 결과가 나오는지는 공개된 자료가 없습니다.",
+          "'틀린 지적 1% 미만'은 엔지니어가 틀렸다고 표시한 비율로, 놓친 버그(미탐)는 반영되지 않은 수치입니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-03-09",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-12-06",
+    "candidateId": "fe550dfd5a89",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/code-review",
+    "sourcePublishedAt": "2026-03-08T15:00:00.000Z",
+    "sourceTitle": "Code Review for Claude Code | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260309-4c154a",
     "slug": "microsoft-copilot-cowork",
     "title": "Microsoft 365 'Copilot Cowork'… 일을 맡기고 흐름을 조율하는 실행 계층",
@@ -3641,50 +3743,6 @@
     }
   },
   {
-    "id": "s-20260309-b88090",
-    "slug": "alphago-10-years",
-    "title": "알파고 10년… 구글 딥마인드 \"게임에서 생물학까지, 과학 발견을 바꿨다\"",
-    "summary": "2016년 서울 대국 이후 10년간의 영향을 정리했습니다.",
-    "category": "RESEARCH",
-    "topics": [
-      "google",
-      "ai-research"
-    ],
-    "companies": [
-      "Google DeepMind"
-    ],
-    "products": [
-      "AlphaGo"
-    ],
-    "facts": [
-      "Google DeepMind가 알파고 10년을 맞아 알파고가 과학 발견을 어떻게 촉진했고 AGI로 가는 길을 어떻게 열었는지 정리했습니다."
-    ],
-    "whyItMatters": "알파고-이세돌 대국은 서울에서 열렸습니다. 4월 딥마인드-과기정통부 협약도 이 10주년에 맞춰 발표됐습니다.",
-    "whatChanges": "회고 글이라 새 기능은 없습니다. 2016년 서울 대국 이후 AI 연구가 과학 분야로 옮겨간 흐름을 정리한 자료로 볼 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [],
-    "editorialDepth": "short",
-    "eventDate": "2026-03-09",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "b8809049e301",
-    "sourceType": "official",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/10-years-of-alphago/",
-    "sourcePublishedAt": "2026-03-09T13:52:36.000Z",
-    "sourceTitle": "From games to biology and beyond: 10 years of AlphaGo’s impact",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-09-30T08:34:06.778Z",
-    "provenance": {
-      "discoveredVia": "https://deepmind.google/blog/rss.xml",
-      "fetchMode": "rss",
-      "runId": "2026-09-30T0834",
-      "verification": "primary-official"
-    }
-  },
-  {
     "id": "s-20260309-bdffd4",
     "slug": "openai-acquires-promptfoo",
     "title": "OpenAI, AI 보안 플랫폼 Promptfoo 인수",
@@ -3726,109 +3784,6 @@
       "discoveredVia": "https://openai.com/news/rss.xml",
       "fetchMode": "rss",
       "runId": "2026-09-30T0834",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260308-fe550d",
-    "slug": "claude-code-review-agents",
-    "title": "Claude Code 'Code Review'… PR마다 에이전트 팀이 버그 검사",
-    "summary": "Team·Enterprise 요금제 대상 연구 프리뷰입니다.",
-    "category": "AI_CODING",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-coding",
-      "ai-agent"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude Code"
-    ],
-    "facts": [
-      "3월 8일 Anthropic이 Claude Code의 Code Review를 Team·Enterprise 요금제에 연구 프리뷰(베타)로 공개했습니다.",
-      "에이전트들이 병렬로 버그를 찾고, 오탐을 걸러 내고, 심각도 순으로 정리해 PR에 요약 댓글과 줄 단위 댓글을 남깁니다.",
-      "토큰 사용량으로 과금되며 리뷰 한 번에 보통 15~25달러가 들고, PR 크기와 복잡도에 따라 달라집니다.",
-      "Anthropic 내부에서 실질적인 리뷰 댓글이 달리는 PR 비율이 16%에서 54%로 늘었다고 밝혔습니다.",
-      "관리자는 월간 조직 지출 상한, 저장소별 사용 설정, 분석 대시보드로 비용을 관리할 수 있습니다."
-    ],
-    "whyItMatters": "AI가 코드를 많이 쓸수록 리뷰가 병목이 됩니다. 리뷰도 AI 여러 개가 나눠 하는 구조가 나왔습니다. 같은 주 GitHub도 Copilot 코드 리뷰를 에이전트 구조로 바꿨습니다.",
-    "whatChanges": "팀 요금제라면 PR 리뷰 보조로 써볼 수 있습니다. 최종 승인은 사람이 해야 합니다.",
-    "priority": 2,
-    "secondarySources": [],
-    "editorialDepth": "deep",
-    "lead": "Anthropic이 PR(코드 변경 요청)이 열릴 때마다 여러 에이전트를 보내 버그를 찾는 Claude Code 'Code Review'를 Team·Enterprise 요금제에 연구 프리뷰로 내놨습니다. 빠르기보다 깊게 보도록 만든 기능으로, 리뷰 한 번에 평균 약 20분, 비용은 보통 15~25달러가 듭니다. PR 승인은 여전히 사람이 합니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "왜 만들었나",
-        "paragraphs": [
-          "Anthropic은 지난 1년 동안 엔지니어 1인당 코드 생산량이 200% 늘었고, 그만큼 코드 리뷰가 병목이 됐다고 밝혔습니다. 많은 PR이 꼼꼼히 읽히지 못하고 대충 훑어진다는 고민을 고객들에게서도 매주 듣는다고 했습니다. AI가 코드를 많이 쓸수록 사람이 검토해야 할 양도 늘어나는 문제입니다.",
-          "Code Review는 PR 크기에 따라 규모를 조절합니다. 크고 복잡한 변경에는 에이전트를 더 붙여 깊게 읽고, 사소한 변경은 가볍게 봅니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "change",
-        "heading": "Anthropic 내부 사용 결과 (회사 발표 기준)",
-        "paragraphs": [],
-        "bullets": [
-          "실질적 리뷰 댓글이 달린 PR: 16% → 54%",
-          "1,000줄 넘게 바뀐 큰 PR: 84%에서 문제를 찾았고 평균 7.5건",
-          "50줄 미만 작은 PR: 31%에서 문제를 찾았고 평균 0.5건",
-          "엔지니어가 '틀렸다'고 표시한 지적: 1% 미만",
-          "사례: 평범해 보이던 한 줄 변경이 서비스 인증을 깨뜨릴 수 있다는 점을 잡아냄"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "가격이 이 기능의 성격을 보여 줍니다. 리뷰 한 번에 15~25달러는 PR이 많은 팀에서는 큰 비용입니다. Anthropic도 오픈소스로 남아 있는 기존 Claude Code GitHub Action보다 '더 철저하고 더 비싼' 선택지라고 밝혔습니다. 모든 PR에 쓰기보다 위험이 큰 저장소나 큰 변경에 골라 쓰는 방식이 현실적입니다.",
-          "또 하나는 역할 분담입니다. Code Review는 PR을 승인하지 않습니다. 회사는 이를 '여전히 사람의 판단'이라고 했습니다. AI가 리뷰의 빈틈을 메우되 최종 책임은 사람에게 남기는 구조입니다. 이 사이트 기록상 같은 주 GitHub도 Copilot 코드 리뷰를 에이전트 구조로 바꿨습니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "팀에서 써 보려면",
-        "paragraphs": [],
-        "bullets": [
-          "관리자: Claude Code 설정에서 Code Review를 켜고, GitHub App을 설치한 뒤 리뷰를 돌릴 저장소를 고릅니다. 월간 지출 상한을 먼저 정해 두는 것이 좋습니다.",
-          "개발자: 설정이 끝나면 새 PR마다 자동으로 리뷰가 달립니다. 따로 설정할 것은 없습니다.",
-          "개인 요금제(Pro·Max) 사용자: 발표 시점에는 대상이 아닙니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "확인하지 못한 것",
-        "paragraphs": [],
-        "bullets": [
-          "효과 수치는 Anthropic 내부 사용 결과이며, 다른 조직의 코드에서 같은 결과가 나오는지는 공개된 자료가 없습니다.",
-          "'틀린 지적 1% 미만'은 엔지니어가 틀렸다고 표시한 비율로, 놓친 버그(미탐)는 반영되지 않은 수치입니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-03-08",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "fe550dfd5a89",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/code-review",
-    "sourcePublishedAt": "2026-03-08T15:00:00.000Z",
-    "sourceTitle": "Code Review for Claude Code | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
       "verification": "primary-official"
     }
   },

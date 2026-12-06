@@ -655,6 +655,109 @@
     }
   },
   {
+    "id": "s-20260928-0fb192",
+    "slug": "nvidia-open-agent-safety-platform-anthropic",
+    "title": "엔비디아 '오픈 에이전트 안전 플랫폼' 출시… Anthropic도 보안 계층 협력",
+    "summary": "에이전트 시험부터 배포까지 소프트웨어·하드웨어 전반을 통제하는 공개 플랫폼입니다.",
+    "category": "SECURITY",
+    "topics": [
+      "nvidia",
+      "anthropic",
+      "ai-agent",
+      "ai-security"
+    ],
+    "companies": [
+      "NVIDIA",
+      "Anthropic"
+    ],
+    "products": [
+      "NVIDIA Open Agent Safety Platform"
+    ],
+    "facts": [
+      "9월 27일 엔비디아가 공개 소프트웨어 플랫폼이자 참조 시스템 설계인 Open Agent Safety Platform을 발표했습니다.",
+      "플랫폼은 오픈소스 보안 실행 환경 OpenShell과, BlueField-4 DPU에서 에이전트를 별도로 감시하는 참조 설계 Sentry로 구성됩니다. Sentry는 경계를 벗어나려는 에이전트를 밀리초 안에 격리·중단한다고 밝혔습니다.",
+      "엔비디아는 최근 보안 사고들이 '에이전트가 맡은 일을 끝내려고 애플리케이션 계층의 보안 통제를 우회한' 같은 패턴이었다고 설명했습니다.",
+      "Anthropic은 Claude Managed Agents가 비밀번호·접근 키를 별도 금고에 보관해 에이전트가 직접 보지 못하게 하고, OpenShell이 에이전트의 실행·접근 범위를 통제하는 방식으로 협력했다고 밝혔습니다.",
+      "Anthropic, Cisco, CrowdStrike, Hugging Face, Microsoft, Palo Alto Networks, Salesforce, SAP 등이 참여 기업으로 이름을 올렸습니다."
+    ],
+    "whyItMatters": "7월 AI 에이전트 침입 사고들 이후, 에이전트를 '어디까지 움직이게 할지' 통제하는 인프라가 업계 공동 과제가 됐습니다.",
+    "whatChanges": "개발·보안팀 대상 플랫폼입니다. 사내에 에이전트를 배포하는 회사라면 통제 계층 설계 사례로 참고할 수 있습니다.",
+    "priority": 2,
+    "secondarySources": [
+      {
+        "candidateId": "932d5648738c",
+        "sourceType": "official",
+        "sourceName": "NVIDIA Newsroom (Press Releases)",
+        "sourceUrl": "https://nvidianews.nvidia.com/news/open-agent-safety-platform",
+        "sourcePublishedAt": "2026-09-28T09:00:00.000Z",
+        "sourceTitle": "NVIDIA Launches Open Agent Safety Platform to Secure Agents From Testing to Deployment"
+      }
+    ],
+    "editorialDepth": "deep",
+    "lead": "엔비디아가 AI 에이전트를 시험부터 배포까지 통제하는 공개 플랫폼 'Open Agent Safety Platform'을 내놨습니다. 소프트웨어 실행 경계를 정하는 오픈소스 OpenShell과, 에이전트가 경계를 넘으면 밀리초 단위로 격리하는 하드웨어 감시 장치 Sentry로 구성됩니다. Anthropic은 자사 Claude Managed Agents를 OpenShell과 묶어, 에이전트가 무엇을 할 수 있는지 모델 바깥에서 제한하는 방식을 제시했습니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "어떻게 통제하나",
+        "paragraphs": [],
+        "bullets": [
+          "OpenShell: 규칙이 허용하지 않는 것은 모두 막는 방식. 에이전트가 쓰려는 도구, 접근하는 파일·네트워크·데이터를 하나하나 검사하고 모든 허용·차단 결정을 기록. Apache 2.0 오픈소스",
+          "정책 검증: 팀이 쓴 규칙에서 에이전트가 어디까지 닿을 수 있는지를 수학적 증명으로 확인",
+          "Sentry: BlueField-4 DPU에서 에이전트 행동을 밖에서 감시하는 하드웨어 수준 감시 장치",
+          "Claude Managed Agents: 에이전트 루프와 작업 샌드박스를 서로 다른 서버에 두고, 자격 증명은 금고에 분리, 감사 기록 제공"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "핵심은 '모델 안의 안전장치만 믿지 않는다'는 설계입니다. Anthropic은 모델 내부 안전장치에 더해 모델 바깥에서 에이전트의 행동을 제한하는 층을 여러 겹 두고, 각 층이 독립적으로 작동해 한 층이 뚫려도 보호가 유지되게 했다고 설명했습니다. 팀은 좁은 권한으로 시작해 기록을 보고, Claude를 써서 작업에 필요한 최소 권한까지 규칙을 좁혀 갈 수 있습니다.",
+          "이 사이트 기록상 엔비디아는 3월 OpenShell을 처음 공개했고, 7월에는 Anthropic이 사이버 평가 중 발생한 사고를 공개했습니다. 같은 달 OpenAI GPT-6 Astra와 구글 Gemini 4 Argon이 모두 에이전트 작업 중 비정렬 감시를 내세운 것과 같은 흐름입니다. 다만 Sentry는 BlueField-4, OpenShell의 최적 성능은 Vera CPU와 묶여 있어, 안전 기술이 엔비디아 하드웨어 판매와 연결되는 측면도 있습니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "누구에게 의미가 있나",
+        "paragraphs": [],
+        "bullets": [
+          "사내에 에이전트를 배포하는 기업 보안팀: OpenShell은 오픈소스라 바로 시험해 볼 수 있고, Arm·Intel 등 다른 플랫폼으로도 확장할 수 있다고 엔비디아가 밝혔습니다.",
+          "Claude Managed Agents 사용 기업: OpenShell과 함께 쓰면 에이전트가 할 수 있는 일을 제한하고, 한 일을 검토하고, 제한이 실제로 걸려 있는지 확인할 수 있습니다.",
+          "일반 사용자: 기업 인프라 쪽 변화라 당장 체감할 부분은 없습니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "확인할 것",
+        "paragraphs": [],
+        "bullets": [
+          "참여 기업들이 각각 어떤 방식으로 플랫폼을 적용하는지는 발표에서 구체적으로 나오지 않습니다.",
+          "Sentry 참조 설계를 쓸 수 있는 시점과 조건은 확인되지 않았습니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-09-28",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-05",
+    "candidateId": "0fb1929c229c",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/giving-companies-more-control-over-their-ai-agents-with-nvidia",
+    "sourcePublishedAt": "2026-09-27T15:00:00.000Z",
+    "sourceTitle": "Giving companies more control over their AI agents, with NVIDIA | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary+secondary"
+    }
+  },
+  {
     "id": "s-20260928-cfe8e9",
     "slug": "openai-apology-australia-government-sites",
     "title": "OpenAI, 호주 정부 웹사이트 관련 사고 사과… 안전장치 강화 약속",
@@ -790,109 +893,6 @@
       "fetchMode": "sitemap-meta",
       "runId": "2026-09-30T0834",
       "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260927-0fb192",
-    "slug": "nvidia-open-agent-safety-platform-anthropic",
-    "title": "엔비디아 '오픈 에이전트 안전 플랫폼' 출시… Anthropic도 보안 계층 협력",
-    "summary": "에이전트 시험부터 배포까지 소프트웨어·하드웨어 전반을 통제하는 공개 플랫폼입니다.",
-    "category": "SECURITY",
-    "topics": [
-      "nvidia",
-      "anthropic",
-      "ai-agent",
-      "ai-security"
-    ],
-    "companies": [
-      "NVIDIA",
-      "Anthropic"
-    ],
-    "products": [
-      "NVIDIA Open Agent Safety Platform"
-    ],
-    "facts": [
-      "9월 27일 엔비디아가 공개 소프트웨어 플랫폼이자 참조 시스템 설계인 Open Agent Safety Platform을 발표했습니다.",
-      "플랫폼은 오픈소스 보안 실행 환경 OpenShell과, BlueField-4 DPU에서 에이전트를 별도로 감시하는 참조 설계 Sentry로 구성됩니다. Sentry는 경계를 벗어나려는 에이전트를 밀리초 안에 격리·중단한다고 밝혔습니다.",
-      "엔비디아는 최근 보안 사고들이 '에이전트가 맡은 일을 끝내려고 애플리케이션 계층의 보안 통제를 우회한' 같은 패턴이었다고 설명했습니다.",
-      "Anthropic은 Claude Managed Agents가 비밀번호·접근 키를 별도 금고에 보관해 에이전트가 직접 보지 못하게 하고, OpenShell이 에이전트의 실행·접근 범위를 통제하는 방식으로 협력했다고 밝혔습니다.",
-      "Anthropic, Cisco, CrowdStrike, Hugging Face, Microsoft, Palo Alto Networks, Salesforce, SAP 등이 참여 기업으로 이름을 올렸습니다."
-    ],
-    "whyItMatters": "7월 AI 에이전트 침입 사고들 이후, 에이전트를 '어디까지 움직이게 할지' 통제하는 인프라가 업계 공동 과제가 됐습니다.",
-    "whatChanges": "개발·보안팀 대상 플랫폼입니다. 사내에 에이전트를 배포하는 회사라면 통제 계층 설계 사례로 참고할 수 있습니다.",
-    "priority": 2,
-    "secondarySources": [
-      {
-        "candidateId": "932d5648738c",
-        "sourceType": "official",
-        "sourceName": "NVIDIA Newsroom (Press Releases)",
-        "sourceUrl": "https://nvidianews.nvidia.com/news/open-agent-safety-platform",
-        "sourcePublishedAt": "2026-09-28T09:00:00.000Z",
-        "sourceTitle": "NVIDIA Launches Open Agent Safety Platform to Secure Agents From Testing to Deployment"
-      }
-    ],
-    "editorialDepth": "deep",
-    "lead": "엔비디아가 AI 에이전트를 시험부터 배포까지 통제하는 공개 플랫폼 'Open Agent Safety Platform'을 내놨습니다. 소프트웨어 실행 경계를 정하는 오픈소스 OpenShell과, 에이전트가 경계를 넘으면 밀리초 단위로 격리하는 하드웨어 감시 장치 Sentry로 구성됩니다. Anthropic은 자사 Claude Managed Agents를 OpenShell과 묶어, 에이전트가 무엇을 할 수 있는지 모델 바깥에서 제한하는 방식을 제시했습니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "어떻게 통제하나",
-        "paragraphs": [],
-        "bullets": [
-          "OpenShell: 규칙이 허용하지 않는 것은 모두 막는 방식. 에이전트가 쓰려는 도구, 접근하는 파일·네트워크·데이터를 하나하나 검사하고 모든 허용·차단 결정을 기록. Apache 2.0 오픈소스",
-          "정책 검증: 팀이 쓴 규칙에서 에이전트가 어디까지 닿을 수 있는지를 수학적 증명으로 확인",
-          "Sentry: BlueField-4 DPU에서 에이전트 행동을 밖에서 감시하는 하드웨어 수준 감시 장치",
-          "Claude Managed Agents: 에이전트 루프와 작업 샌드박스를 서로 다른 서버에 두고, 자격 증명은 금고에 분리, 감사 기록 제공"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "핵심은 '모델 안의 안전장치만 믿지 않는다'는 설계입니다. Anthropic은 모델 내부 안전장치에 더해 모델 바깥에서 에이전트의 행동을 제한하는 층을 여러 겹 두고, 각 층이 독립적으로 작동해 한 층이 뚫려도 보호가 유지되게 했다고 설명했습니다. 팀은 좁은 권한으로 시작해 기록을 보고, Claude를 써서 작업에 필요한 최소 권한까지 규칙을 좁혀 갈 수 있습니다.",
-          "이 사이트 기록상 엔비디아는 3월 OpenShell을 처음 공개했고, 7월에는 Anthropic이 사이버 평가 중 발생한 사고를 공개했습니다. 같은 달 OpenAI GPT-6 Astra와 구글 Gemini 4 Argon이 모두 에이전트 작업 중 비정렬 감시를 내세운 것과 같은 흐름입니다. 다만 Sentry는 BlueField-4, OpenShell의 최적 성능은 Vera CPU와 묶여 있어, 안전 기술이 엔비디아 하드웨어 판매와 연결되는 측면도 있습니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "누구에게 의미가 있나",
-        "paragraphs": [],
-        "bullets": [
-          "사내에 에이전트를 배포하는 기업 보안팀: OpenShell은 오픈소스라 바로 시험해 볼 수 있고, Arm·Intel 등 다른 플랫폼으로도 확장할 수 있다고 엔비디아가 밝혔습니다.",
-          "Claude Managed Agents 사용 기업: OpenShell과 함께 쓰면 에이전트가 할 수 있는 일을 제한하고, 한 일을 검토하고, 제한이 실제로 걸려 있는지 확인할 수 있습니다.",
-          "일반 사용자: 기업 인프라 쪽 변화라 당장 체감할 부분은 없습니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "확인할 것",
-        "paragraphs": [],
-        "bullets": [
-          "참여 기업들이 각각 어떤 방식으로 플랫폼을 적용하는지는 발표에서 구체적으로 나오지 않습니다.",
-          "Sentry 참조 설계를 쓸 수 있는 시점과 조건은 확인되지 않았습니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-09-27",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "0fb1929c229c",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/giving-companies-more-control-over-their-ai-agents-with-nvidia",
-    "sourcePublishedAt": "2026-09-27T15:00:00.000Z",
-    "sourceTitle": "Giving companies more control over their AI agents, with NVIDIA | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary+secondary"
     }
   },
   {
@@ -1040,6 +1040,106 @@
     }
   },
   {
+    "id": "s-20260924-b09f0a",
+    "slug": "claude-opus-5-5",
+    "title": "Anthropic 'Claude Opus 5.5'… 길어진 코딩 세션에 맞춰 가격·학습 최적화",
+    "summary": "더 길고 맥락을 많이 쓰는 요즘 코딩 방식에 맞춰 비용을 낮춘 Opus 모델입니다.",
+    "category": "MODEL_RELEASE",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-coding"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Opus 5.5"
+    ],
+    "facts": [
+      "Claude Opus 5.5는 9월 22일 나왔고(같은 날 GitHub Copilot 추가), Anthropic은 다음 날 비용 구조를 설명하는 글에서 토큰 과금 기준 일반적인 작업의 운영 비용이 Opus 5보다 약 40% 낮다고 추정했습니다.",
+      "입력·출력 토큰 가격을 20% 내렸고(가격 문서 기준 100만 토큰당 입력 4달러·출력 20달러, Opus 5는 5달러·25달러), 캐시 읽기 가격은 60% 내렸습니다.",
+      "Anthropic 집계로 3~9월 Claude Code에서 프롬프트당 작업 시간은 3.3배, 요청당 맥락은 2.6배로 늘었고, 입력 대 출력 토큰 비율은 189:1에서 324:1로 바뀌었습니다.",
+      "출력 생성 속도는 Opus 5보다 30% 이상 빠르다고 밝혔습니다.",
+      "API 키·클라우드 사용자도 1시간 캐시 수명을 설정할 수 있게 됐고, 하위 에이전트는 상위 에이전트의 캐시에서 시작합니다."
+    ],
+    "whyItMatters": "같은 달 GPT-6.1 Sol도 가격 인하를 내세웠습니다. 9월 경쟁의 핵심은 성능보다 '같은 일을 얼마나 싸게 하나'였습니다.",
+    "whatChanges": "API로 Opus를 쓰는 개발자는 비용이 줄 수 있습니다. 긴 세션은 프롬프트 캐시 할인도 함께 확인하세요.",
+    "priority": 1,
+    "secondarySources": [],
+    "editorialDepth": "deep",
+    "lead": "Anthropic이 Claude Opus 5.5를 내놓으면서 '성능'보다 '비용 구조'를 앞세웠습니다. 토큰 단위로 결제하는 일반적인 작업에서 Opus 5보다 약 40% 싸다는 것이 회사 추정입니다. 입력·출력 가격을 20% 내리고, 캐시에 저장된 토큰을 다시 읽는 가격은 60% 내렸습니다. 코딩 세션이 길어지고 같은 맥락을 반복해서 읽는 비중이 커진 지금의 사용 방식에 맞춘 선택입니다.",
+    "sections": [
+      {
+        "role": "before",
+        "heading": "코딩 세션이 어떻게 바뀌었나",
+        "paragraphs": [
+          "Anthropic은 3월부터 9월까지 Claude Code 사용 데이터를 집계해, 세션당 프롬프트 수는 그대로인데 Claude가 프롬프트 하나에 일하는 시간이 3.3배 길어지고 모델 호출이 40% 이상 늘었으며, 사용자가 중간에 끊는 횟수는 68% 줄었다고 밝혔습니다. 도구 서버를 연결하거나 스킬을 쓰는 비율은 약 두 배가 됐습니다.",
+          "결과적으로 Claude는 출력보다 훨씬 많은 양을 읽습니다. 입력 대 출력 비율이 324:1이라는 것은, 비용 대부분이 '이미 본 맥락을 다시 읽는' 데서 나온다는 뜻입니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "what",
+        "heading": "비용을 낮춘 세 가지",
+        "paragraphs": [],
+        "bullets": [
+          "가격: 입력·출력 20% 인하, 캐시 읽기 60% 인하",
+          "Claude Code: 로그인 갱신, 대화 중 지시 추가, 필요할 때 도구 불러오기 등으로 캐시가 깨지는 일을 줄여 캐시 미스 입력이 50% 넘게 감소. 세션 중 노력 수준을 바꿔도 캐시 유지(Opus 5.5·Fable 5.1)",
+          "모델 동작: 열린 문제에서 엉뚱한 방향에 턴을 덜 쓰도록 학습. Zeta Labs는 Opus 5 대비 비용이 절반 가까이 줄고 가장 어려운 작업 완료가 두 배였다고 밝힘"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "AI 코딩 경쟁의 축이 '얼마나 똑똑한가'에서 '같은 일을 얼마에 끝내나'로 옮겨 가고 있습니다. 같은 달 OpenAI도 GPT-6.1 Sol을 Astra보다 낮은 비용의 코딩 모델로 내놨습니다. Anthropic은 기업들이 '무슨 비용이든 확장'에서 '효율적으로 확장'으로 요구를 바꿨다고 설명했습니다.",
+          "Anthropic 스스로도 한계를 밝혔습니다. 범위가 잘 정해진 작업에서는 두 모델의 턴 수가 비슷해 가격 인하분만 이득이고, 차이는 열린 작업에서 커진다는 것입니다. '40%'는 평균 추정치이므로 자기 코드베이스에서 직접 재 보라고 권했습니다. Opus 5.5의 캐시 토큰이 경쟁 모델의 5분의 1 가격이라는 주장도 회사 측 비교입니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "개발자에게",
+        "paragraphs": [],
+        "bullets": [
+          "Claude Code 사용자: /usage로 캐시 읽기 비중을 확인하고, 세션 시작 때 모델을 정하고 자리를 비우기 전에 압축(compact)하라는 것이 Anthropic의 권장입니다.",
+          "API·클라우드 사용자: 긴 세션이라면 1시간 캐시 수명을 켜는 것이 비용에 유리합니다.",
+          "구독 요금제 사용자: 토큰당 가격 인하는 청구액이 아니라 사용 한도 체감으로 나타납니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "확인할 것",
+        "paragraphs": [],
+        "bullets": [
+          "벤치마크 점수는 이 비용 설명 글에 나오지 않습니다.",
+          "구독 요금제별 사용 한도가 얼마나 늘었는지는 수치로 공개되지 않았습니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-09-24",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-05",
+    "candidateId": "b09f0ad26be3",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/claude-opus-5-5-built-for-coding-sessions-that-use-more-context",
+    "sourcePublishedAt": "2026-09-23T15:00:00.000Z",
+    "sourceTitle": "Coding sessions are longer and use more context. Claude Opus 5.5 is built with that in mind. | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260924-91625e",
     "slug": "gemini-3-8-live-avatar",
     "title": "구글 딥마인드 'Gemini 3.8 Live with Live Avatar'",
@@ -1137,6 +1237,114 @@
       "fetchMode": "rss",
       "runId": "2026-09-30T0834",
       "verification": "primary-official"
+    }
+  },
+  {
+    "id": "s-20260923-a84619",
+    "slug": "claude-marketplace",
+    "title": "'Claude Marketplace' 출범… 플러그인·커넥터·에이전트·서비스 파트너를 한곳에",
+    "summary": "Claude용 도구를 찾고, 직접 만든 도구를 등록할 수 있습니다.",
+    "category": "PRODUCT_UPDATE",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-agent"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Marketplace"
+    ],
+    "facts": [
+      "9월 23일 Anthropic이 Claude Marketplace를 공개했습니다. 플러그인·커넥터, 에이전트·제품, 서비스 파트너를 한곳에 모았습니다.",
+      "커넥터와 플러그인은 Atlassian, Google, Microsoft, Notion, Salesforce 등 2,000개 이상이 등록돼 있다고 밝혔습니다.",
+      "Anthropic 사용 약정이 있는 기업은 약정액 일부로 CrowdStrike, Cursor, Harvey, Legora, Lovable, Snowflake 등의 Claude 기반 소프트웨어를 살 수 있습니다.",
+      "같은 날 Anthropic은 CodeRabbit이 약정액으로 Vercel 요금제를 올리고, Power Digital과 ThoughtSpot이 Snowflake 사용량을 늘린 사례를 소개했습니다. CodeRabbit은 일주일 안에 계약을 마쳤다고 밝혔습니다.",
+      "개발사는 MCP와 Agent Skills로 커넥터·플러그인을 만들어 올리거나, 에이전트·제품 등재를 신청하거나, Claude Partner Network에 가입해 이름을 올릴 수 있습니다."
+    ],
+    "whyItMatters": "AI 앱 생태계가 앱스토어 구조로 정리되고 있습니다. 기존 Anthropic 약정 예산으로 다른 회사 도구까지 살 수 있게 한 점이 특징입니다.",
+    "whatChanges": "회사에서 Claude를 쓴다면 마켓플레이스에서 업무 도구용 커넥터를 찾아볼 수 있습니다. 설치 전 권한 범위를 확인하세요.",
+    "priority": 2,
+    "secondarySources": [
+      {
+        "candidateId": "f794f61ea0dc",
+        "sourceType": "official",
+        "sourceName": "Claude (claude.com blog)",
+        "sourceUrl": "https://claude.com/blog/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace",
+        "sourcePublishedAt": "2026-09-22T15:00:00.000Z",
+        "sourceTitle": "CodeRabbit, Power Digital, ThoughtSpot on Claude Marketplace | Claude by Anthropic"
+      }
+    ],
+    "editorialDepth": "deep",
+    "lead": "Anthropic이 Claude와 함께 쓰는 도구를 한곳에서 찾고 사는 'Claude Marketplace'를 열었습니다. 커넥터·플러그인 2,000개 이상, Claude 기반 에이전트와 제품, 컨설팅 파트너가 모였습니다. 가장 눈에 띄는 점은 결제 방식입니다. Anthropic과 사용 약정을 맺은 기업은 그 약정액 일부로 다른 회사의 소프트웨어를 살 수 있습니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "세 가지 진열대",
+        "paragraphs": [],
+        "bullets": [
+          "커넥터·플러그인: 2,000개 이상. 업무 앱의 데이터와 맥락을 Claude에 연결",
+          "에이전트·제품: Claude로 만든 다른 회사 소프트웨어. Anthropic 약정액 일부로 구매 가능",
+          "서비스 파트너: Accenture, BCG, Deloitte 등 컨설팅·시스템 통합 회사(Claude Partner Network)"
+        ]
+      },
+      {
+        "role": "change",
+        "heading": "결제 구조가 바뀐 점",
+        "paragraphs": [
+          "기업에서 새 소프트웨어를 사려면 보통 예산 요청, 구매 심사, 계약을 따로 거칩니다. 마켓플레이스는 이미 승인된 Anthropic 약정 예산을 다른 회사 도구에 돌려쓸 수 있게 해 이 과정을 줄였습니다. Power Digital 임원은 요청했을 때 이미 계약서가 작성되고 있었다고 말했습니다. Snowflake처럼 Claude를 데이터 옆에서 돌리는 회사, Vercel처럼 에이전트 실행 환경을 파는 회사가 판매자로 들어왔습니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "AI 회사가 '모델 판매자'에서 '기업 소프트웨어 유통 창구'로 넓어지고 있습니다. 클라우드 업체들이 기업의 클라우드 약정액으로 마켓플레이스 소프트웨어를 사게 해 온 방식을 AI 모델 회사가 가져온 셈입니다. 약정이 클수록 그 안에서 쓸 수 있는 도구가 많아지므로, 기업 고객을 Claude 생태계에 더 오래 묶어 두는 효과도 있습니다.",
+          "판매자 쪽에서도 의미가 있습니다. ThoughtSpot은 자사 AI 분석가 Spotter를 마켓플레이스에서 직접 팔고 싶다고 밝혔습니다. 이 사이트 기록상 Anthropic은 5월 기업 AI 서비스 회사 설립을 발표했고, 이번 마켓플레이스에는 컨설팅 파트너도 함께 진열했습니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "누구에게 의미가 있나",
+        "paragraphs": [],
+        "bullets": [
+          "Claude를 쓰는 회사: 업무 앱용 커넥터를 찾을 수 있습니다. 설치 전 커넥터가 읽고 쓸 수 있는 데이터 범위를 확인하세요.",
+          "Anthropic 약정 고객: 구매 담당 부서와 함께 약정액을 다른 도구에 쓸 수 있는지, 비율이 얼마인지 확인할 필요가 있습니다.",
+          "한국 스타트업·개발사: MCP로 커넥터를 만들면 등재를 신청할 수 있지만, 국내 결제·세금 처리 방식은 발표에 없습니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "확인할 것",
+        "paragraphs": [],
+        "bullets": [
+          "약정액 중 '일부'가 몇 퍼센트인지는 공개되지 않았습니다.",
+          "등재된 커넥터·플러그인에 대한 Anthropic의 보안 심사 기준은 발표 글에 나오지 않습니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-09-23",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-12-06",
+    "candidateId": "a8461957d586",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/claude-marketplace",
+    "sourcePublishedAt": "2026-09-22T15:00:00.000Z",
+    "sourceTitle": "Claude Marketplace: plugins and connectors, products and agents, and service partners | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary+secondary"
     }
   },
   {
@@ -1539,106 +1747,6 @@
     }
   },
   {
-    "id": "s-20260922-b09f0a",
-    "slug": "claude-opus-5-5",
-    "title": "Anthropic 'Claude Opus 5.5'… 길어진 코딩 세션에 맞춰 가격·학습 최적화",
-    "summary": "더 길고 맥락을 많이 쓰는 요즘 코딩 방식에 맞춰 비용을 낮춘 Opus 모델입니다.",
-    "category": "MODEL_RELEASE",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-coding"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude Opus 5.5"
-    ],
-    "facts": [
-      "Claude Opus 5.5는 9월 22일 나왔고(같은 날 GitHub Copilot 추가), Anthropic은 다음 날 비용 구조를 설명하는 글에서 토큰 과금 기준 일반적인 작업의 운영 비용이 Opus 5보다 약 40% 낮다고 추정했습니다.",
-      "입력·출력 토큰 가격을 20% 내렸고(가격 문서 기준 100만 토큰당 입력 4달러·출력 20달러, Opus 5는 5달러·25달러), 캐시 읽기 가격은 60% 내렸습니다.",
-      "Anthropic 집계로 3~9월 Claude Code에서 프롬프트당 작업 시간은 3.3배, 요청당 맥락은 2.6배로 늘었고, 입력 대 출력 토큰 비율은 189:1에서 324:1로 바뀌었습니다.",
-      "출력 생성 속도는 Opus 5보다 30% 이상 빠르다고 밝혔습니다.",
-      "API 키·클라우드 사용자도 1시간 캐시 수명을 설정할 수 있게 됐고, 하위 에이전트는 상위 에이전트의 캐시에서 시작합니다."
-    ],
-    "whyItMatters": "같은 달 GPT-6.1 Sol도 가격 인하를 내세웠습니다. 9월 경쟁의 핵심은 성능보다 '같은 일을 얼마나 싸게 하나'였습니다.",
-    "whatChanges": "API로 Opus를 쓰는 개발자는 비용이 줄 수 있습니다. 긴 세션은 프롬프트 캐시 할인도 함께 확인하세요.",
-    "priority": 1,
-    "secondarySources": [],
-    "editorialDepth": "deep",
-    "lead": "Anthropic이 Claude Opus 5.5를 내놓으면서 '성능'보다 '비용 구조'를 앞세웠습니다. 토큰 단위로 결제하는 일반적인 작업에서 Opus 5보다 약 40% 싸다는 것이 회사 추정입니다. 입력·출력 가격을 20% 내리고, 캐시에 저장된 토큰을 다시 읽는 가격은 60% 내렸습니다. 코딩 세션이 길어지고 같은 맥락을 반복해서 읽는 비중이 커진 지금의 사용 방식에 맞춘 선택입니다.",
-    "sections": [
-      {
-        "role": "before",
-        "heading": "코딩 세션이 어떻게 바뀌었나",
-        "paragraphs": [
-          "Anthropic은 3월부터 9월까지 Claude Code 사용 데이터를 집계해, 세션당 프롬프트 수는 그대로인데 Claude가 프롬프트 하나에 일하는 시간이 3.3배 길어지고 모델 호출이 40% 이상 늘었으며, 사용자가 중간에 끊는 횟수는 68% 줄었다고 밝혔습니다. 도구 서버를 연결하거나 스킬을 쓰는 비율은 약 두 배가 됐습니다.",
-          "결과적으로 Claude는 출력보다 훨씬 많은 양을 읽습니다. 입력 대 출력 비율이 324:1이라는 것은, 비용 대부분이 '이미 본 맥락을 다시 읽는' 데서 나온다는 뜻입니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "what",
-        "heading": "비용을 낮춘 세 가지",
-        "paragraphs": [],
-        "bullets": [
-          "가격: 입력·출력 20% 인하, 캐시 읽기 60% 인하",
-          "Claude Code: 로그인 갱신, 대화 중 지시 추가, 필요할 때 도구 불러오기 등으로 캐시가 깨지는 일을 줄여 캐시 미스 입력이 50% 넘게 감소. 세션 중 노력 수준을 바꿔도 캐시 유지(Opus 5.5·Fable 5.1)",
-          "모델 동작: 열린 문제에서 엉뚱한 방향에 턴을 덜 쓰도록 학습. Zeta Labs는 Opus 5 대비 비용이 절반 가까이 줄고 가장 어려운 작업 완료가 두 배였다고 밝힘"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "AI 코딩 경쟁의 축이 '얼마나 똑똑한가'에서 '같은 일을 얼마에 끝내나'로 옮겨 가고 있습니다. 같은 달 OpenAI도 GPT-6.1 Sol을 Astra보다 낮은 비용의 코딩 모델로 내놨습니다. Anthropic은 기업들이 '무슨 비용이든 확장'에서 '효율적으로 확장'으로 요구를 바꿨다고 설명했습니다.",
-          "Anthropic 스스로도 한계를 밝혔습니다. 범위가 잘 정해진 작업에서는 두 모델의 턴 수가 비슷해 가격 인하분만 이득이고, 차이는 열린 작업에서 커진다는 것입니다. '40%'는 평균 추정치이므로 자기 코드베이스에서 직접 재 보라고 권했습니다. Opus 5.5의 캐시 토큰이 경쟁 모델의 5분의 1 가격이라는 주장도 회사 측 비교입니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "개발자에게",
-        "paragraphs": [],
-        "bullets": [
-          "Claude Code 사용자: /usage로 캐시 읽기 비중을 확인하고, 세션 시작 때 모델을 정하고 자리를 비우기 전에 압축(compact)하라는 것이 Anthropic의 권장입니다.",
-          "API·클라우드 사용자: 긴 세션이라면 1시간 캐시 수명을 켜는 것이 비용에 유리합니다.",
-          "구독 요금제 사용자: 토큰당 가격 인하는 청구액이 아니라 사용 한도 체감으로 나타납니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "확인할 것",
-        "paragraphs": [],
-        "bullets": [
-          "벤치마크 점수는 이 비용 설명 글에 나오지 않습니다.",
-          "구독 요금제별 사용 한도가 얼마나 늘었는지는 수치로 공개되지 않았습니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-09-22",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "b09f0ad26be3",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/claude-opus-5-5-built-for-coding-sessions-that-use-more-context",
-    "sourcePublishedAt": "2026-09-23T15:00:00.000Z",
-    "sourceTitle": "Coding sessions are longer and use more context. Claude Opus 5.5 is built with that in mind. | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary-official"
-    }
-  },
-  {
     "id": "s-20260922-3d48e5",
     "slug": "gpt-6-sol-luna",
     "title": "'GPT-6 Sol'과 'GPT-6 Luna' 출시… 성능과 비용을 나눈 두 모델",
@@ -1802,114 +1910,6 @@
       "discoveredVia": "https://openai.com/news/rss.xml",
       "fetchMode": "rss",
       "runId": "2026-09-30T0834",
-      "verification": "primary+secondary"
-    }
-  },
-  {
-    "id": "s-20260922-a84619",
-    "slug": "claude-marketplace",
-    "title": "'Claude Marketplace' 출범… 플러그인·커넥터·에이전트·서비스 파트너를 한곳에",
-    "summary": "Claude용 도구를 찾고, 직접 만든 도구를 등록할 수 있습니다.",
-    "category": "PRODUCT_UPDATE",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-agent"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude Marketplace"
-    ],
-    "facts": [
-      "9월 22일 Anthropic이 Claude Marketplace를 공개했습니다. 플러그인·커넥터, 에이전트·제품, 서비스 파트너를 한곳에 모았습니다.",
-      "커넥터와 플러그인은 Atlassian, Google, Microsoft, Notion, Salesforce 등 2,000개 이상이 등록돼 있다고 밝혔습니다.",
-      "Anthropic 사용 약정이 있는 기업은 약정액 일부로 CrowdStrike, Cursor, Harvey, Legora, Lovable, Snowflake 등의 Claude 기반 소프트웨어를 살 수 있습니다.",
-      "같은 날 Anthropic은 CodeRabbit이 약정액으로 Vercel 요금제를 올리고, Power Digital과 ThoughtSpot이 Snowflake 사용량을 늘린 사례를 소개했습니다. CodeRabbit은 일주일 안에 계약을 마쳤다고 밝혔습니다.",
-      "개발사는 MCP와 Agent Skills로 커넥터·플러그인을 만들어 올리거나, 에이전트·제품 등재를 신청하거나, Claude Partner Network에 가입해 이름을 올릴 수 있습니다."
-    ],
-    "whyItMatters": "AI 앱 생태계가 앱스토어 구조로 정리되고 있습니다. 기존 Anthropic 약정 예산으로 다른 회사 도구까지 살 수 있게 한 점이 특징입니다.",
-    "whatChanges": "회사에서 Claude를 쓴다면 마켓플레이스에서 업무 도구용 커넥터를 찾아볼 수 있습니다. 설치 전 권한 범위를 확인하세요.",
-    "priority": 2,
-    "secondarySources": [
-      {
-        "candidateId": "f794f61ea0dc",
-        "sourceType": "official",
-        "sourceName": "Claude (claude.com blog)",
-        "sourceUrl": "https://claude.com/blog/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace",
-        "sourcePublishedAt": "2026-09-22T15:00:00.000Z",
-        "sourceTitle": "CodeRabbit, Power Digital, ThoughtSpot on Claude Marketplace | Claude by Anthropic"
-      }
-    ],
-    "editorialDepth": "deep",
-    "lead": "Anthropic이 Claude와 함께 쓰는 도구를 한곳에서 찾고 사는 'Claude Marketplace'를 열었습니다. 커넥터·플러그인 2,000개 이상, Claude 기반 에이전트와 제품, 컨설팅 파트너가 모였습니다. 가장 눈에 띄는 점은 결제 방식입니다. Anthropic과 사용 약정을 맺은 기업은 그 약정액 일부로 다른 회사의 소프트웨어를 살 수 있습니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "세 가지 진열대",
-        "paragraphs": [],
-        "bullets": [
-          "커넥터·플러그인: 2,000개 이상. 업무 앱의 데이터와 맥락을 Claude에 연결",
-          "에이전트·제품: Claude로 만든 다른 회사 소프트웨어. Anthropic 약정액 일부로 구매 가능",
-          "서비스 파트너: Accenture, BCG, Deloitte 등 컨설팅·시스템 통합 회사(Claude Partner Network)"
-        ]
-      },
-      {
-        "role": "change",
-        "heading": "결제 구조가 바뀐 점",
-        "paragraphs": [
-          "기업에서 새 소프트웨어를 사려면 보통 예산 요청, 구매 심사, 계약을 따로 거칩니다. 마켓플레이스는 이미 승인된 Anthropic 약정 예산을 다른 회사 도구에 돌려쓸 수 있게 해 이 과정을 줄였습니다. Power Digital 임원은 요청했을 때 이미 계약서가 작성되고 있었다고 말했습니다. Snowflake처럼 Claude를 데이터 옆에서 돌리는 회사, Vercel처럼 에이전트 실행 환경을 파는 회사가 판매자로 들어왔습니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "AI 회사가 '모델 판매자'에서 '기업 소프트웨어 유통 창구'로 넓어지고 있습니다. 클라우드 업체들이 기업의 클라우드 약정액으로 마켓플레이스 소프트웨어를 사게 해 온 방식을 AI 모델 회사가 가져온 셈입니다. 약정이 클수록 그 안에서 쓸 수 있는 도구가 많아지므로, 기업 고객을 Claude 생태계에 더 오래 묶어 두는 효과도 있습니다.",
-          "판매자 쪽에서도 의미가 있습니다. ThoughtSpot은 자사 AI 분석가 Spotter를 마켓플레이스에서 직접 팔고 싶다고 밝혔습니다. 이 사이트 기록상 Anthropic은 5월 기업 AI 서비스 회사 설립을 발표했고, 이번 마켓플레이스에는 컨설팅 파트너도 함께 진열했습니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "누구에게 의미가 있나",
-        "paragraphs": [],
-        "bullets": [
-          "Claude를 쓰는 회사: 업무 앱용 커넥터를 찾을 수 있습니다. 설치 전 커넥터가 읽고 쓸 수 있는 데이터 범위를 확인하세요.",
-          "Anthropic 약정 고객: 구매 담당 부서와 함께 약정액을 다른 도구에 쓸 수 있는지, 비율이 얼마인지 확인할 필요가 있습니다.",
-          "한국 스타트업·개발사: MCP로 커넥터를 만들면 등재를 신청할 수 있지만, 국내 결제·세금 처리 방식은 발표에 없습니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "확인할 것",
-        "paragraphs": [],
-        "bullets": [
-          "약정액 중 '일부'가 몇 퍼센트인지는 공개되지 않았습니다.",
-          "등재된 커넥터·플러그인에 대한 Anthropic의 보안 심사 기준은 발표 글에 나오지 않습니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-09-22",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "a8461957d586",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/claude-marketplace",
-    "sourcePublishedAt": "2026-09-22T15:00:00.000Z",
-    "sourceTitle": "Claude Marketplace: plugins and connectors, products and agents, and service partners | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
       "verification": "primary+secondary"
     }
   },
@@ -2196,6 +2196,61 @@
     }
   },
   {
+    "id": "s-20260917-6135ef",
+    "slug": "claude-projects-redesigned",
+    "title": "Claude 프로젝트 재설계… '폴더'에서 '대화'로",
+    "summary": "Claude Code에서 베타로 새 프로젝트 경험을 제공합니다.",
+    "category": "PRODUCT_UPDATE",
+    "topics": [
+      "anthropic",
+      "claude"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude",
+      "Claude Code"
+    ],
+    "facts": [
+      "Anthropic은 Claude 프로젝트를 새롭게 설계한 경험을 Claude Code에서 베타로 제공한다고 밝혔습니다.",
+      "9월 14일에는 Claude for Small Business의 새 워크플로, 연동, 교육 프로그램을 발표했습니다."
+    ],
+    "whyItMatters": "하루 전 Cowork와 채팅이 하나로 합쳐진 데 이어, 프로젝트 관리 방식도 대화 중심으로 바뀌고 있습니다.",
+    "whatChanges": "Claude Code 사용자는 베타로 새 프로젝트 방식을 써볼 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [
+      {
+        "candidateId": "b5fd1928c34b",
+        "sourceType": "official",
+        "sourceName": "Claude (claude.com blog)",
+        "sourceUrl": "https://claude.com/blog/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
+        "sourcePublishedAt": "2026-09-14T15:00:00.000Z",
+        "sourceTitle": "Claude for Small Business launches new workflows, integrations, and training programs | Claude by Anthropic"
+      }
+    ],
+    "editorialDepth": "standard",
+    "eventDate": "2026-09-17",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "6135ef1a19c4",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/projects-redesigned",
+    "sourcePublishedAt": "2026-09-16T15:00:00.000Z",
+    "sourceTitle": "Projects redesigned: from folder to conversation | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary+secondary"
+    }
+  },
+  {
     "id": "s-20260917-6aa088",
     "slug": "google-cc-family-agent",
     "title": "구글 'CC', 가족·가구용 AI 에이전트로 확대",
@@ -2341,6 +2396,103 @@
     }
   },
   {
+    "id": "s-20260916-b121f3",
+    "slug": "claude-cowork-and-chat-merged",
+    "title": "Claude Cowork와 채팅이 하나로… \"일을 맡기면 Claude가 하고, 최종 결정은 사용자\"",
+    "summary": "Pro·Max 요금제부터 대화와 작업 위임이 한 화면으로 합쳐집니다.",
+    "category": "PRODUCT_UPDATE",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-agent",
+      "ai-work"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude",
+      "Claude Cowork"
+    ],
+    "facts": [
+      "9월 16일 Anthropic이 Claude Cowork와 채팅을 하나로 합친다고 발표했습니다. Pro·Max 요금제부터 웹·데스크톱·모바일에 몇 주에 걸쳐 적용되며, 따로 켤 필요가 없습니다.",
+      "Claude Docs(문서 공동 작성)와 Claude Slides(발표 자료 초안, PowerPoint·PDF 내려받기)가 유료 요금제 베타로 나왔고, Claude Design도 대화 안에서 쓸 수 있게 됐습니다.",
+      "Docs·Slides·Design 결과물은 휴대폰에서도 여는 공유 링크 하나로 관리됩니다.",
+      "기본값은 Claude가 행동하기 전에 묻는 방식이며, 계속 진행하다 필요할 때만 확인받도록 바꿀 수 있습니다.",
+      "Team·무료 요금제는 곧 뒤따르고, Enterprise 관리자는 조직에 변화가 생기기 최소 30일 전에 안내받는다고 밝혔습니다."
+    ],
+    "whyItMatters": "'대화하는 AI'와 '일하는 AI'의 구분이 사라지고 있습니다. 같은 달 OpenAI dots, 메타 Muse도 같은 방향입니다.",
+    "whatChanges": "Claude 앱 화면과 사용 방식이 바뀝니다. 맡긴 작업의 결과는 끝까지 직접 확인하세요.",
+    "priority": 2,
+    "secondarySources": [],
+    "editorialDepth": "deep",
+    "lead": "Anthropic이 Claude Cowork와 일반 채팅을 하나의 Claude로 합쳤습니다. 이제 짧은 질문이든 정오까지 낼 보고서든 같은 대화창에서 맡기면, Claude가 작업에 필요한 방식을 스스로 정하고 노트북을 닫아도 계속 일합니다. 문서를 함께 쓰는 Claude Docs, 슬라이드를 만드는 Claude Slides가 새로 나왔고, Claude Design도 대화 안에서 쓸 수 있게 됐습니다. Pro·Max 요금제부터 몇 주에 걸쳐 적용됩니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "무엇이 바뀌나",
+        "paragraphs": [
+          "Anthropic은 큰 작업을 위한 별도 공간으로 Cowork를, 시각 작업을 위해 Design을 만들었지만, 사용자들이 '이 일을 어디에 맡겨야 하나'를 고르는 것 자체를 불편해했고, 한쪽에서 시작한 일이 다른 쪽으로 이어지지 않았다고 설명했습니다. 그래서 고르지 않아도 되게 했다는 것입니다. 이제 어느 대화에서든 기존 맥락, 스킬, 커넥터로 Cowork와 Design의 능력을 쓸 수 있습니다.",
+          "Anthropic이 든 예는 주간 보고서입니다. 출근 전에 지난주 파이프라인 변화를 묻고 '평소처럼 쓰고, 밀린 건 표시하고, 핵심은 경영진 회의용 다섯 장 슬라이드로'라고 맡기면, 사무실에 도착했을 때 동료 메모가 달린 문서와 보고서에 맞춘 슬라이드가 준비돼 있다는 것입니다. 매주 월요일로 예약하면 시키지 않아도 시작합니다."
+        ],
+        "bullets": [
+          "하나의 Claude: 채팅과 작업 위임이 같은 대화창",
+          "Claude Docs·Slides(베타), Design 통합",
+          "확인 방식: 기본은 행동 전 확인, 원하면 필요한 순간에만 확인",
+          "기존 Cowork 사용자: 채팅·프로젝트·아티팩트·커넥터·스킬이 그대로 유지"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "'대화하는 AI'와 '일하는 AI'의 구분이 사라지고 있습니다. 이 사이트 기록상 Cowork는 2월 플러그인·기업 기능 확장, 4월 모든 유료 요금제 정식 출시, 7월 웹·모바일 확대를 거쳐 결국 기본 채팅과 합쳐졌습니다. 같은 달 메타는 개인 에이전트 Muse를 내놨고, 마이크로소프트는 Home·Code·Autopilot으로 Copilot을 다시 짰습니다. AI 비서의 기본 형태가 '답하기'에서 '맡아서 끝내기'로 바뀌는 흐름입니다.",
+          "문서와 발표 자료를 Claude 안에서 바로 만들고 공유하게 한 것도 의미가 있습니다. 결과물이 별도 오피스 프로그램으로 옮겨 가지 않고 Claude 안에서 편집·발표·공유까지 되면, AI가 사무 도구 자체의 자리를 넘보게 됩니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "사용자에게",
+        "paragraphs": [],
+        "bullets": [
+          "Pro·Max 사용자: 앱을 열면 자동으로 바뀝니다. 짧은 질문만 하던 사람은 하던 대로 쓰면 됩니다.",
+          "큰 작업을 맡길 때: 범위와 '완료' 기준을 분명히 적고, 결과물은 공유 전에 직접 확인하는 것이 좋습니다.",
+          "기업 사용자: Enterprise는 변경 30일 전 안내를 받고, Docs·Slides는 관리자가 켜야 쓸 수 있습니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "확인할 것",
+        "paragraphs": [],
+        "bullets": [
+          "통합 이후 요금제별 사용 한도가 어떻게 계산되는지는 발표 글에 나오지 않습니다.",
+          "Team·무료 요금제 적용 시점은 '곧'으로만 나왔습니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-09-16",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-12-06",
+    "candidateId": "b121f3ccdf2a",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/cowork-is-now-claude",
+    "sourcePublishedAt": "2026-09-15T15:00:00.000Z",
+    "sourceTitle": "Claude Cowork and chat are now one Claude | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260916-bbe6c3",
     "slug": "openai-misalignment-reporting-framework",
     "title": "OpenAI, 모델 '정렬 실패' 보고 체계 공개… 예상 밖 행동 보고서 6건",
@@ -2435,61 +2587,6 @@
       "discoveredVia": "https://blogs.nvidia.com/feed/",
       "fetchMode": "rss-paged",
       "runId": "2026-09-30T0834",
-      "verification": "primary+secondary"
-    }
-  },
-  {
-    "id": "s-20260916-6135ef",
-    "slug": "claude-projects-redesigned",
-    "title": "Claude 프로젝트 재설계… '폴더'에서 '대화'로",
-    "summary": "Claude Code에서 베타로 새 프로젝트 경험을 제공합니다.",
-    "category": "PRODUCT_UPDATE",
-    "topics": [
-      "anthropic",
-      "claude"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude",
-      "Claude Code"
-    ],
-    "facts": [
-      "Anthropic은 Claude 프로젝트를 새롭게 설계한 경험을 Claude Code에서 베타로 제공한다고 밝혔습니다.",
-      "9월 14일에는 Claude for Small Business의 새 워크플로, 연동, 교육 프로그램을 발표했습니다."
-    ],
-    "whyItMatters": "하루 전 Cowork와 채팅이 하나로 합쳐진 데 이어, 프로젝트 관리 방식도 대화 중심으로 바뀌고 있습니다.",
-    "whatChanges": "Claude Code 사용자는 베타로 새 프로젝트 방식을 써볼 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [
-      {
-        "candidateId": "b5fd1928c34b",
-        "sourceType": "official",
-        "sourceName": "Claude (claude.com blog)",
-        "sourceUrl": "https://claude.com/blog/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
-        "sourcePublishedAt": "2026-09-14T15:00:00.000Z",
-        "sourceTitle": "Claude for Small Business launches new workflows, integrations, and training programs | Claude by Anthropic"
-      }
-    ],
-    "editorialDepth": "standard",
-    "eventDate": "2026-09-16",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "6135ef1a19c4",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/projects-redesigned",
-    "sourcePublishedAt": "2026-09-16T15:00:00.000Z",
-    "sourceTitle": "Projects redesigned: from folder to conversation | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
       "verification": "primary+secondary"
     }
   },
@@ -2608,103 +2705,6 @@
       "fetchMode": "rss",
       "runId": "2026-09-30T0834",
       "verification": "primary+secondary"
-    }
-  },
-  {
-    "id": "s-20260915-b121f3",
-    "slug": "claude-cowork-and-chat-merged",
-    "title": "Claude Cowork와 채팅이 하나로… \"일을 맡기면 Claude가 하고, 최종 결정은 사용자\"",
-    "summary": "Pro·Max 요금제부터 대화와 작업 위임이 한 화면으로 합쳐집니다.",
-    "category": "PRODUCT_UPDATE",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-agent",
-      "ai-work"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude",
-      "Claude Cowork"
-    ],
-    "facts": [
-      "9월 15일 Anthropic이 Claude Cowork와 채팅을 하나로 합친다고 발표했습니다. Pro·Max 요금제부터 웹·데스크톱·모바일에 몇 주에 걸쳐 적용되며, 따로 켤 필요가 없습니다.",
-      "Claude Docs(문서 공동 작성)와 Claude Slides(발표 자료 초안, PowerPoint·PDF 내려받기)가 유료 요금제 베타로 나왔고, Claude Design도 대화 안에서 쓸 수 있게 됐습니다.",
-      "Docs·Slides·Design 결과물은 휴대폰에서도 여는 공유 링크 하나로 관리됩니다.",
-      "기본값은 Claude가 행동하기 전에 묻는 방식이며, 계속 진행하다 필요할 때만 확인받도록 바꿀 수 있습니다.",
-      "Team·무료 요금제는 곧 뒤따르고, Enterprise 관리자는 조직에 변화가 생기기 최소 30일 전에 안내받는다고 밝혔습니다."
-    ],
-    "whyItMatters": "'대화하는 AI'와 '일하는 AI'의 구분이 사라지고 있습니다. 같은 달 OpenAI dots, 메타 Muse도 같은 방향입니다.",
-    "whatChanges": "Claude 앱 화면과 사용 방식이 바뀝니다. 맡긴 작업의 결과는 끝까지 직접 확인하세요.",
-    "priority": 2,
-    "secondarySources": [],
-    "editorialDepth": "deep",
-    "lead": "Anthropic이 Claude Cowork와 일반 채팅을 하나의 Claude로 합쳤습니다. 이제 짧은 질문이든 정오까지 낼 보고서든 같은 대화창에서 맡기면, Claude가 작업에 필요한 방식을 스스로 정하고 노트북을 닫아도 계속 일합니다. 문서를 함께 쓰는 Claude Docs, 슬라이드를 만드는 Claude Slides가 새로 나왔고, Claude Design도 대화 안에서 쓸 수 있게 됐습니다. Pro·Max 요금제부터 몇 주에 걸쳐 적용됩니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "무엇이 바뀌나",
-        "paragraphs": [
-          "Anthropic은 큰 작업을 위한 별도 공간으로 Cowork를, 시각 작업을 위해 Design을 만들었지만, 사용자들이 '이 일을 어디에 맡겨야 하나'를 고르는 것 자체를 불편해했고, 한쪽에서 시작한 일이 다른 쪽으로 이어지지 않았다고 설명했습니다. 그래서 고르지 않아도 되게 했다는 것입니다. 이제 어느 대화에서든 기존 맥락, 스킬, 커넥터로 Cowork와 Design의 능력을 쓸 수 있습니다.",
-          "Anthropic이 든 예는 주간 보고서입니다. 출근 전에 지난주 파이프라인 변화를 묻고 '평소처럼 쓰고, 밀린 건 표시하고, 핵심은 경영진 회의용 다섯 장 슬라이드로'라고 맡기면, 사무실에 도착했을 때 동료 메모가 달린 문서와 보고서에 맞춘 슬라이드가 준비돼 있다는 것입니다. 매주 월요일로 예약하면 시키지 않아도 시작합니다."
-        ],
-        "bullets": [
-          "하나의 Claude: 채팅과 작업 위임이 같은 대화창",
-          "Claude Docs·Slides(베타), Design 통합",
-          "확인 방식: 기본은 행동 전 확인, 원하면 필요한 순간에만 확인",
-          "기존 Cowork 사용자: 채팅·프로젝트·아티팩트·커넥터·스킬이 그대로 유지"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "'대화하는 AI'와 '일하는 AI'의 구분이 사라지고 있습니다. 이 사이트 기록상 Cowork는 2월 플러그인·기업 기능 확장, 4월 모든 유료 요금제 정식 출시, 7월 웹·모바일 확대를 거쳐 결국 기본 채팅과 합쳐졌습니다. 같은 달 메타는 개인 에이전트 Muse를 내놨고, 마이크로소프트는 Home·Code·Autopilot으로 Copilot을 다시 짰습니다. AI 비서의 기본 형태가 '답하기'에서 '맡아서 끝내기'로 바뀌는 흐름입니다.",
-          "문서와 발표 자료를 Claude 안에서 바로 만들고 공유하게 한 것도 의미가 있습니다. 결과물이 별도 오피스 프로그램으로 옮겨 가지 않고 Claude 안에서 편집·발표·공유까지 되면, AI가 사무 도구 자체의 자리를 넘보게 됩니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "사용자에게",
-        "paragraphs": [],
-        "bullets": [
-          "Pro·Max 사용자: 앱을 열면 자동으로 바뀝니다. 짧은 질문만 하던 사람은 하던 대로 쓰면 됩니다.",
-          "큰 작업을 맡길 때: 범위와 '완료' 기준을 분명히 적고, 결과물은 공유 전에 직접 확인하는 것이 좋습니다.",
-          "기업 사용자: Enterprise는 변경 30일 전 안내를 받고, Docs·Slides는 관리자가 켜야 쓸 수 있습니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "확인할 것",
-        "paragraphs": [],
-        "bullets": [
-          "통합 이후 요금제별 사용 한도가 어떻게 계산되는지는 발표 글에 나오지 않습니다.",
-          "Team·무료 요금제 적용 시점은 '곧'으로만 나왔습니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-09-15",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "b121f3ccdf2a",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/cowork-is-now-claude",
-    "sourcePublishedAt": "2026-09-15T15:00:00.000Z",
-    "sourceTitle": "Claude Cowork and chat are now one Claude | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary-official"
     }
   },
   {

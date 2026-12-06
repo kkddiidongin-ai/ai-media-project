@@ -373,6 +373,110 @@
     }
   },
   {
+    "id": "s-20260528-8192ba",
+    "slug": "claude-code-dynamic-workflows",
+    "title": "Claude Code '동적 워크플로'… 하위 에이전트 수십~수백 개를 병렬 실행",
+    "summary": "어려운 작업을 잘게 나눠 동시에 처리하고 결과를 검증한 뒤 전달합니다.",
+    "category": "AI_CODING",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-coding",
+      "ai-agent"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Code"
+    ],
+    "facts": [
+      "5월 28일 Anthropic이 Claude Code의 동적 워크플로를 발표했고, 이후 정식 출시(GA)됐다고 공지를 갱신했습니다.",
+      "Claude Code CLI·데스크톱·VS Code 확장에서 Pro·Max·Team·Enterprise 요금제로, 또 Claude API·Bedrock·Vertex AI·Foundry에서 쓸 수 있습니다.",
+      "Max·Team·Enterprise와 API에서는 기본으로 켜져 있고, 처음 실행될 때 무엇을 돌릴지 보여 주고 확인을 받습니다. 조직 관리자는 끌 수 있습니다.",
+      "effort 메뉴의 'ultracode' 설정을 켜면 effort가 xhigh로 바뀌고 Claude가 워크플로를 쓸지 스스로 판단합니다.",
+      "Anthropic은 Bun을 Zig에서 Rust로 옮긴 사례를 소개했습니다. 약 75만 줄, 기존 테스트 99.8% 통과, 첫 커밋부터 병합까지 11일이 걸렸다고 밝혔습니다."
+    ],
+    "whyItMatters": "에이전트 하나의 능력보다 '여러 에이전트를 어떻게 조율하느냐'가 경쟁 포인트가 됐습니다. 병렬 실행만큼 사용량도 빠르게 늘어납니다.",
+    "whatChanges": "대규모 코드 수정에 써볼 수 있지만, 하위 에이전트 수만큼 사용량이 소진되니 범위를 먼저 정하세요.",
+    "priority": 2,
+    "secondarySources": [],
+    "editorialDepth": "deep",
+    "lead": "Anthropic이 Claude Code에 '동적 워크플로(dynamic workflows)'를 넣었습니다. Claude가 작업을 잘게 나눠 실행 스크립트를 직접 짜고, 한 세션 안에서 수십에서 수백 개의 하위 에이전트를 병렬로 돌린 뒤, 결과를 서로 검증해 하나의 답으로 모아 줍니다. 대규모 버그 찾기나 수천 개 파일에 걸친 이전 작업이 대상이며, 일반 세션보다 사용량을 훨씬 많이 씁니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "어떻게 동작하나",
+        "paragraphs": [
+          "워크플로가 시작되면 Claude는 요청을 바탕으로 계획을 세우고, 하위 작업으로 나눠 병렬 하위 에이전트에 뿌립니다. 에이전트들이 서로 다른 각도에서 문제를 풀고, 다른 에이전트가 그 결과를 반박하려 시도하며, 답이 수렴할 때까지 반복한 뒤 하나의 결과로 돌려줍니다. 조율은 대화 밖의 스크립트에서 이뤄져 작업이 커져도 계획이 흐트러지지 않는다고 했습니다.",
+          "진행 상황은 중간중간 저장돼, 몇 시간에서 며칠 걸리는 작업이 중단되면 처음부터가 아니라 멈춘 곳에서 다시 시작합니다."
+        ],
+        "bullets": [
+          "코드베이스 전체 버그 찾기, 성능 감사, 보안 감사(발견마다 독립 검증)",
+          "프레임워크 교체, API 폐기 대응, 수천 개 파일에 걸친 언어 이식",
+          "틀리면 비용이 큰 작업: 독립적인 여러 시도와 결과를 깨뜨리려는 적대적 에이전트"
+        ]
+      },
+      {
+        "role": "change",
+        "heading": "Bun 이식 사례 (Anthropic 소개)",
+        "paragraphs": [
+          "자바스크립트 런타임 Bun을 Zig에서 Rust로 옮기는 작업에서, 한 워크플로가 Zig 코드의 모든 구조체 필드에 맞는 Rust 수명(lifetime)을 정하고, 다음 워크플로가 수백 개 에이전트를 병렬로 돌려 각 .zig 파일을 동작이 같은 .rs 파일로 옮겼으며, 파일마다 검토 에이전트 두 개를 붙였다고 합니다. 이후 빌드와 테스트가 통과할 때까지 수정 루프를 돌렸습니다.",
+          "Anthropic은 이 결과물이 아직 실제 운영에 쓰이지는 않는다고 밝혔습니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "에이전트 하나의 능력보다 '여러 에이전트를 어떻게 조율하느냐'가 경쟁 지점이 됐습니다. 핵심은 병렬화보다 검증 구조입니다. 찾은 버그를 다른 에이전트가 독립적으로 확인하고, 결과를 깨뜨리려는 에이전트를 붙여 '그럴듯하지만 틀린 답'을 걸러 내는 방식입니다.",
+          "비용은 분명한 단점입니다. Anthropic 스스로 일반 Claude Code 세션보다 '상당히 많은' 토큰을 쓴다며, 범위를 좁힌 작업부터 시작해 사용량을 가늠해 보라고 권했습니다. 처음 실행 때 확인을 받고 관리자가 끌 수 있게 한 것도 이 때문입니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "써 보려면",
+        "paragraphs": [],
+        "bullets": [
+          "Max·Team·Enterprise 사용자: 기본으로 켜져 있습니다. Claude에게 '워크플로를 만들어 줘'라고 하거나 ultracode를 켜면 됩니다. 자동 모드를 함께 켜는 것이 권장됩니다.",
+          "Pro 사용자: 설정에서 직접 켜야 합니다.",
+          "팀 관리자: 사용량이 크게 늘 수 있으므로 관리 설정으로 허용 범위를 정하는 것이 좋습니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "확인하지 못한 것",
+        "paragraphs": [],
+        "bullets": [
+          "워크플로 한 번에 드는 평균 토큰이나 비용 수치는 공개되지 않았습니다.",
+          "정식 출시(GA) 날짜는 공지에 '업데이트'로만 표시돼 있어 정확한 시점은 확인되지 않습니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-05-28",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-12-06",
+    "candidateId": "8192bab678fd",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/introducing-dynamic-workflows-in-claude-code",
+    "sourcePublishedAt": "2026-05-27T15:00:00.000Z",
+    "sourceTitle": "Introducing dynamic workflows | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260528-b9bf78",
     "slug": "claude-opus-4-8-github-copilot",
     "title": "Claude Opus 4.8, GitHub Copilot 정식 제공",
@@ -663,110 +767,6 @@
       "discoveredVia": "https://about.fb.com/news/feed/?paged=8",
       "fetchMode": "rss-paged",
       "runId": "2026-09-30T0834",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260527-8192ba",
-    "slug": "claude-code-dynamic-workflows",
-    "title": "Claude Code '동적 워크플로'… 하위 에이전트 수십~수백 개를 병렬 실행",
-    "summary": "어려운 작업을 잘게 나눠 동시에 처리하고 결과를 검증한 뒤 전달합니다.",
-    "category": "AI_CODING",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-coding",
-      "ai-agent"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude Code"
-    ],
-    "facts": [
-      "5월 27일 Anthropic이 Claude Code의 동적 워크플로를 발표했고, 이후 정식 출시(GA)됐다고 공지를 갱신했습니다.",
-      "Claude Code CLI·데스크톱·VS Code 확장에서 Pro·Max·Team·Enterprise 요금제로, 또 Claude API·Bedrock·Vertex AI·Foundry에서 쓸 수 있습니다.",
-      "Max·Team·Enterprise와 API에서는 기본으로 켜져 있고, 처음 실행될 때 무엇을 돌릴지 보여 주고 확인을 받습니다. 조직 관리자는 끌 수 있습니다.",
-      "effort 메뉴의 'ultracode' 설정을 켜면 effort가 xhigh로 바뀌고 Claude가 워크플로를 쓸지 스스로 판단합니다.",
-      "Anthropic은 Bun을 Zig에서 Rust로 옮긴 사례를 소개했습니다. 약 75만 줄, 기존 테스트 99.8% 통과, 첫 커밋부터 병합까지 11일이 걸렸다고 밝혔습니다."
-    ],
-    "whyItMatters": "에이전트 하나의 능력보다 '여러 에이전트를 어떻게 조율하느냐'가 경쟁 포인트가 됐습니다. 병렬 실행만큼 사용량도 빠르게 늘어납니다.",
-    "whatChanges": "대규모 코드 수정에 써볼 수 있지만, 하위 에이전트 수만큼 사용량이 소진되니 범위를 먼저 정하세요.",
-    "priority": 2,
-    "secondarySources": [],
-    "editorialDepth": "deep",
-    "lead": "Anthropic이 Claude Code에 '동적 워크플로(dynamic workflows)'를 넣었습니다. Claude가 작업을 잘게 나눠 실행 스크립트를 직접 짜고, 한 세션 안에서 수십에서 수백 개의 하위 에이전트를 병렬로 돌린 뒤, 결과를 서로 검증해 하나의 답으로 모아 줍니다. 대규모 버그 찾기나 수천 개 파일에 걸친 이전 작업이 대상이며, 일반 세션보다 사용량을 훨씬 많이 씁니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "어떻게 동작하나",
-        "paragraphs": [
-          "워크플로가 시작되면 Claude는 요청을 바탕으로 계획을 세우고, 하위 작업으로 나눠 병렬 하위 에이전트에 뿌립니다. 에이전트들이 서로 다른 각도에서 문제를 풀고, 다른 에이전트가 그 결과를 반박하려 시도하며, 답이 수렴할 때까지 반복한 뒤 하나의 결과로 돌려줍니다. 조율은 대화 밖의 스크립트에서 이뤄져 작업이 커져도 계획이 흐트러지지 않는다고 했습니다.",
-          "진행 상황은 중간중간 저장돼, 몇 시간에서 며칠 걸리는 작업이 중단되면 처음부터가 아니라 멈춘 곳에서 다시 시작합니다."
-        ],
-        "bullets": [
-          "코드베이스 전체 버그 찾기, 성능 감사, 보안 감사(발견마다 독립 검증)",
-          "프레임워크 교체, API 폐기 대응, 수천 개 파일에 걸친 언어 이식",
-          "틀리면 비용이 큰 작업: 독립적인 여러 시도와 결과를 깨뜨리려는 적대적 에이전트"
-        ]
-      },
-      {
-        "role": "change",
-        "heading": "Bun 이식 사례 (Anthropic 소개)",
-        "paragraphs": [
-          "자바스크립트 런타임 Bun을 Zig에서 Rust로 옮기는 작업에서, 한 워크플로가 Zig 코드의 모든 구조체 필드에 맞는 Rust 수명(lifetime)을 정하고, 다음 워크플로가 수백 개 에이전트를 병렬로 돌려 각 .zig 파일을 동작이 같은 .rs 파일로 옮겼으며, 파일마다 검토 에이전트 두 개를 붙였다고 합니다. 이후 빌드와 테스트가 통과할 때까지 수정 루프를 돌렸습니다.",
-          "Anthropic은 이 결과물이 아직 실제 운영에 쓰이지는 않는다고 밝혔습니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "에이전트 하나의 능력보다 '여러 에이전트를 어떻게 조율하느냐'가 경쟁 지점이 됐습니다. 핵심은 병렬화보다 검증 구조입니다. 찾은 버그를 다른 에이전트가 독립적으로 확인하고, 결과를 깨뜨리려는 에이전트를 붙여 '그럴듯하지만 틀린 답'을 걸러 내는 방식입니다.",
-          "비용은 분명한 단점입니다. Anthropic 스스로 일반 Claude Code 세션보다 '상당히 많은' 토큰을 쓴다며, 범위를 좁힌 작업부터 시작해 사용량을 가늠해 보라고 권했습니다. 처음 실행 때 확인을 받고 관리자가 끌 수 있게 한 것도 이 때문입니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "써 보려면",
-        "paragraphs": [],
-        "bullets": [
-          "Max·Team·Enterprise 사용자: 기본으로 켜져 있습니다. Claude에게 '워크플로를 만들어 줘'라고 하거나 ultracode를 켜면 됩니다. 자동 모드를 함께 켜는 것이 권장됩니다.",
-          "Pro 사용자: 설정에서 직접 켜야 합니다.",
-          "팀 관리자: 사용량이 크게 늘 수 있으므로 관리 설정으로 허용 범위를 정하는 것이 좋습니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "확인하지 못한 것",
-        "paragraphs": [],
-        "bullets": [
-          "워크플로 한 번에 드는 평균 토큰이나 비용 수치는 공개되지 않았습니다.",
-          "정식 출시(GA) 날짜는 공지에 '업데이트'로만 표시돼 있어 정확한 시점은 확인되지 않습니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-05-27",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "8192bab678fd",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/introducing-dynamic-workflows-in-claude-code",
-    "sourcePublishedAt": "2026-05-27T15:00:00.000Z",
-    "sourceTitle": "Introducing dynamic workflows | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
       "verification": "primary-official"
     }
   },
@@ -1339,6 +1339,51 @@
     }
   },
   {
+    "id": "s-20260521-37b700",
+    "slug": "claude-security-compliance-integrations",
+    "title": "Claude, 보안·컴플라이언스 도구와 연동… IT팀이 다른 앱처럼 관리",
+    "summary": "회사 보안팀이 기존 관리 도구로 Claude 사용을 통제합니다.",
+    "category": "SECURITY",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-security"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude"
+    ],
+    "facts": [
+      "Anthropic은 주요 보안·컴플라이언스 도구와의 연동을 발표하며, IT·보안팀이 다른 업무용 앱처럼 Claude 플랫폼과 제품 전체를 관리할 수 있게 됐다고 밝혔습니다."
+    ],
+    "whyItMatters": "기업 도입의 마지막 관문은 '보안팀이 관리할 수 있느냐'입니다.",
+    "whatChanges": "회사에서 Claude 도입을 검토 중이라면 보안팀이 쓰는 관리 도구와 연동되는지 확인할 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [],
+    "editorialDepth": "short",
+    "eventDate": "2026-05-21",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "37b700160154",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/compliance-api-security-partners",
+    "sourcePublishedAt": "2026-05-20T15:00:00.000Z",
+    "sourceTitle": "Claude now works with more security and compliance tools | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260521-07e031",
     "slug": "copilot-for-eclipse-open-source",
     "title": "GitHub Copilot for Eclipse, MIT 라이선스로 오픈소스 공개",
@@ -1472,47 +1517,44 @@
     }
   },
   {
-    "id": "s-20260520-37b700",
-    "slug": "claude-security-compliance-integrations",
-    "title": "Claude, 보안·컴플라이언스 도구와 연동… IT팀이 다른 앱처럼 관리",
-    "summary": "회사 보안팀이 기존 관리 도구로 Claude 사용을 통제합니다.",
-    "category": "SECURITY",
+    "id": "s-20260520-485eb7",
+    "slug": "deepmind-singapore-national-partnership",
+    "title": "구글 딥마인드·싱가포르 국가 파트너십… 보건·교육·지속가능성",
+    "summary": "프런티어 AI를 국가 과제에 적용합니다.",
+    "category": "BUSINESS",
     "topics": [
-      "anthropic",
-      "claude",
-      "ai-security"
+      "google",
+      "ai-research"
     ],
     "companies": [
-      "Anthropic"
+      "Google DeepMind"
     ],
-    "products": [
-      "Claude"
-    ],
+    "products": [],
     "facts": [
-      "Anthropic은 주요 보안·컴플라이언스 도구와의 연동을 발표하며, IT·보안팀이 다른 업무용 앱처럼 Claude 플랫폼과 제품 전체를 관리할 수 있게 됐다고 밝혔습니다."
+      "Google DeepMind가 싱가포르와 파트너십을 맺고 보건, 교육, 지속가능성 등 복잡한 과제에 프런티어 AI를 적용한다고 밝혔습니다."
     ],
-    "whyItMatters": "기업 도입의 마지막 관문은 '보안팀이 관리할 수 있느냐'입니다.",
-    "whatChanges": "회사에서 Claude 도입을 검토 중이라면 보안팀이 쓰는 관리 도구와 연동되는지 확인할 수 있습니다.",
+    "whyItMatters": "4월 한국 과기정통부 협약과 같은 형식의 국가 단위 협약입니다. 같은 주 OpenAI도 싱가포르와 협약을 맺었습니다.",
+    "whatChanges": "싱가포르 대상이라 국내 변화는 없지만, 4월 한국 과기정통부 협약과 비슷한 국가 협약 형식입니다.",
     "priority": 3,
     "secondarySources": [],
     "editorialDepth": "short",
     "eventDate": "2026-05-20",
     "publishedAt": "2026-10-01",
     "updatedAt": "2026-10-01",
-    "candidateId": "37b700160154",
+    "candidateId": "485eb7b4c910",
     "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/compliance-api-security-partners",
-    "sourcePublishedAt": "2026-05-20T15:00:00.000Z",
-    "sourceTitle": "Claude now works with more security and compliance tools | Claude by Anthropic",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/strengthening-singapores-ai-future-a-new-national-partnership/",
+    "sourcePublishedAt": "2026-05-16T09:13:34.000Z",
+    "sourceTitle": "Strengthening Singapore’s AI Future: A New National Partnership",
     "contentType": "NEWS",
     "status": "published",
     "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "collectedAt": "2026-09-30T08:34:06.778Z",
     "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
+      "discoveredVia": "https://deepmind.google/blog/rss.xml",
+      "fetchMode": "rss",
+      "runId": "2026-09-30T0834",
       "verification": "primary-official"
     }
   },
@@ -1786,6 +1828,134 @@
       "discoveredVia": "https://blog.google/en-us/sitemap.xml",
       "fetchMode": "sitemap-meta",
       "runId": "2026-10-01T0444",
+      "verification": "primary+secondary"
+    }
+  },
+  {
+    "id": "s-20260519-e6acf3",
+    "slug": "deepmind-co-scientist",
+    "title": "구글 딥마인드 'Co-Scientist'… 연구자와 함께 가설을 세우는 멀티 에이전트",
+    "summary": "간질환, 노화, ALS, 감염병 연구에서 쓰인 사례도 함께 공개했습니다.",
+    "category": "RESEARCH",
+    "topics": [
+      "google",
+      "gemini",
+      "ai-research",
+      "ai-agent"
+    ],
+    "companies": [
+      "Google DeepMind"
+    ],
+    "products": [
+      "Co-Scientist"
+    ],
+    "facts": [
+      "5월 12일 구글 딥마인드가 Co-Scientist 연구를 Nature에 발표했다고 밝혔습니다.",
+      "Gemini 기반 에이전트 여섯 종(생성·근접·성찰·순위·진화·메타 검토)과 이를 조율하는 감독 에이전트로 이뤄집니다.",
+      "개인 연구자는 Google Labs의 실험 도구 Hypothesis Generation으로 쓰며, labs.google/science에서 관심 등록을 받고 몇 주에 걸쳐 열린다고 했습니다.",
+      "다이이찌산쿄, 바이엘 크롭사이언스, 미국 국립연구소(제네시스 미션) 등이 기업용 버전을 시험하고 있다고 밝혔습니다.",
+      "화학·생물·방사능·핵(CBRN) 오용에 대한 독립 평가를 거쳐, 비윤리적 연구 목표를 걸러 내는 안전 분류기를 만들었다고 했습니다."
+    ],
+    "whyItMatters": "AI가 실험 결과를 분석하는 도구에서 '무엇을 연구할지' 제안하는 단계로 넘어가고 있습니다. 같은 주 'Gemini for Science' 도구 모음도 나왔습니다.",
+    "whatChanges": "직접적인 변화는 없지만, 연구자는 신청을 통해 접근할 수 있는지 확인해 볼 수 있습니다.",
+    "priority": 2,
+    "secondarySources": [
+      {
+        "candidateId": "24792f0dd6ba",
+        "sourceType": "official",
+        "sourceName": "Google DeepMind",
+        "sourceUrl": "https://deepmind.google/blog/accelerating-discovery-of-liver-disease-mechanisms/",
+        "sourcePublishedAt": "2026-05-16T08:00:15.000Z",
+        "sourceTitle": "Accelerating discovery of liver disease mechanisms"
+      },
+      {
+        "candidateId": "54849bd4a730",
+        "sourceType": "official",
+        "sourceName": "Google DeepMind",
+        "sourceUrl": "https://deepmind.google/blog/opening-new-paths-in-aging-research/",
+        "sourcePublishedAt": "2026-05-16T08:08:44.000Z",
+        "sourceTitle": "Opening new paths in aging research"
+      },
+      {
+        "candidateId": "b50e3245caf2",
+        "sourceType": "official",
+        "sourceName": "Google DeepMind",
+        "sourceUrl": "https://deepmind.google/blog/gemini-for-science-ai-experiments-and-tools-for-a-new-era-of-discovery/",
+        "sourcePublishedAt": "2026-05-17T13:50:34.000Z",
+        "sourceTitle": "Gemini for Science: AI experiments and tools for a new era of discovery"
+      }
+    ],
+    "editorialDepth": "deep",
+    "lead": "구글 딥마인드가 연구자와 함께 과학 가설을 세우고 다듬는 멀티 에이전트 AI 'Co-Scientist'의 연구 결과를 Nature에 발표하고, 개인 연구자용 실험 도구 'Hypothesis Generation'으로 열기 시작했습니다. 여러 Gemini 에이전트가 가설을 만들고, 서로 토론하고, '아이디어 토너먼트'로 순위를 매기는 방식입니다. 간섬유화, ALS, 노화, 신종 감염병 연구에 쓰인 사례도 함께 공개됐습니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "어떻게 가설을 만드나",
+        "paragraphs": [
+          "딥마인드는 과학적 발견이 '아이디어 → 가설 → 비판 → 개선'의 반복이라며, 이 과정을 에이전트 팀으로 흉내 냈다고 설명했습니다. 생성 에이전트가 문헌과 데이터를 바탕으로 가설을 내면, 근접 에이전트가 비슷한 가설을 묶어 탐색이 한쪽으로 쏠리지 않게 하고, 성찰 에이전트가 '가상 동료 심사자'로 정확성과 새로움을 평가합니다.",
+          "순위 에이전트는 가설끼리 1대1로 비교하고 모의 토론을 붙이는 '아이디어 토너먼트'를 운영합니다. 알파고·알파스타의 원리를 빌렸다고 했습니다. 연산 대부분은 가설을 문헌과 데이터(웹 검색, ChEMBL, UniProt 등)에 대조해 검증하는 데 쓰인다고 밝혔습니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "change",
+        "heading": "연구 현장 사례 (딥마인드 소개)",
+        "paragraphs": [],
+        "bullets": [
+          "간섬유화(스탠퍼드): 간과된 약물 재활용 후보를 제시, 그중 하나가 실험에서 흉터 관련 반응을 91% 차단",
+          "ALS(MIT): 문헌 소화와 검증 가능한 아이디어 제안, 다른 연구실과 RNA 기반 접근 협업으로 이어짐",
+          "세포 노화: 세포를 젊게 만드는 새로운 유전적 후보 제시, 대규모 스크리닝 데이터 분석 기간을 몇 달에서 며칠로",
+          "대사성 간질환(에든버러): 기존 약이 일부 환자에게만 듣는 이유에 대한 가설, 이후 실험으로 뒷받침",
+          "노화 생물학(Calico): 통합 스트레스 반응에 관한 새 가설이 이후 실험으로 확인"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "AI가 실험 결과를 분석하는 도구에서 '무엇을 연구할지' 제안하는 단계로 넘어가고 있습니다. 사례들이 보여 주는 쓰임새는 수많은 논문을 대신 읽고 연결해 검증할 만한 아이디어를 좁혀 주는 것입니다. 한 연구자는 '50명의 팀을 하루 동안 쓰는 느낌'이라고 표현했습니다.",
+          "동시에 딥마인드는 Co-Scientist가 '연구의 파트너이지 과학·임상 전문성을 대체하지 않는다'며, 결과물로 내린 결정은 사용자 책임이라고 명시했습니다. 가설이 실험으로 확인된 사례만 소개된 점도 고려해야 합니다. 맞지 않은 가설이 얼마나 많았는지는 발표에 나오지 않습니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "누구에게 의미가 있나",
+        "paragraphs": [],
+        "bullets": [
+          "생명과학 연구자: labs.google/science에서 Hypothesis Generation 사용 신청을 할 수 있습니다. 같은 주 발표된 'Gemini for Science'의 다른 실험 도구(계산 발견, 문헌 분석)도 함께 열립니다.",
+          "기업 연구소: 구글 클라우드를 통한 기업용 버전은 일부 파트너 비공개 프리뷰 단계입니다.",
+          "일반 사용자: 직접 쓰는 서비스는 아닙니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "확인할 것",
+        "paragraphs": [],
+        "bullets": [
+          "Hypothesis Generation의 국가별 제공 범위와 비용은 발표에 나오지 않습니다.",
+          "사례 성과는 각 연구실 발표와 딥마인드 소개 기준이며, 일부는 아직 논문 검증 단계입니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-05-19",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-05",
+    "candidateId": "e6acf3d21e0c",
+    "sourceType": "official",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
+    "sourcePublishedAt": "2026-05-12T14:40:07.000Z",
+    "sourceTitle": "Co-Scientist: A multi-agent AI partner to accelerate research",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-09-30T08:34:06.778Z",
+    "provenance": {
+      "discoveredVia": "https://deepmind.google/blog/rss.xml",
+      "fetchMode": "rss",
+      "runId": "2026-09-30T0834",
       "verification": "primary+secondary"
     }
   },
@@ -2107,6 +2277,61 @@
     }
   },
   {
+    "id": "s-20260519-2830aa",
+    "slug": "claude-managed-agents-dreaming-outcomes",
+    "title": "Claude Managed Agents에 '드리밍'·'결과 기준'·멀티 에이전트 조율 추가",
+    "summary": "자체 샌드박스와 사설 MCP 서버 연결도 지원합니다.",
+    "category": "AI_AGENT",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-agent"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Managed Agents"
+    ],
+    "facts": [
+      "Claude Managed Agents에 dreaming, outcomes, 멀티 에이전트 조율 기능이 추가돼, 배우고, 품질 기준을 맞추고, 병렬로 일하는 에이전트를 만들 수 있게 됐다고 Anthropic이 밝혔습니다.",
+      "같은 날 사용자가 통제하는 샌드박스에서 실행하고 사설 MCP 서버에 연결하는 기능도 발표했습니다."
+    ],
+    "whyItMatters": "에이전트를 맡기면서도 실행 환경은 회사 안에 두고 싶다는 기업 요구에 맞춘 변화입니다.",
+    "whatChanges": "사내 데이터를 외부로 보내기 어려운 회사도 자체 샌드박스에서 Managed Agents를 돌릴 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [
+      {
+        "candidateId": "2a8322b07185",
+        "sourceType": "official",
+        "sourceName": "Claude (claude.com blog)",
+        "sourceUrl": "https://claude.com/blog/claude-managed-agents-updates",
+        "sourcePublishedAt": "2026-05-18T15:00:00.000Z",
+        "sourceTitle": "New in Claude Managed Agents: self-hosted sandboxes and MCP tunnels | Claude by Anthropic"
+      }
+    ],
+    "editorialDepth": "standard",
+    "eventDate": "2026-05-19",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "2830aa4bc246",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/new-in-claude-managed-agents",
+    "sourcePublishedAt": "2026-05-18T15:00:00.000Z",
+    "sourceTitle": "New in Claude Managed Agents: dreaming, outcomes, and multiagent orchestration | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary+secondary"
+    }
+  },
+  {
     "id": "s-20260519-038556",
     "slug": "gemini-3-5-flash-github-copilot",
     "title": "Gemini 3.5 Flash, GitHub Copilot 정식 제공… \"Flash 가격에 Pro급 코딩\"",
@@ -2333,6 +2558,61 @@
     }
   },
   {
+    "id": "s-20260519-a2eb43",
+    "slug": "project-genie-street-view",
+    "title": "구글 'Project Genie', 스트리트 뷰로 실제 장소를 가상 세계로",
+    "summary": "AI Ultra 구독자에게 전 세계적으로 열었습니다.",
+    "category": "VIDEO",
+    "topics": [
+      "google",
+      "gemini",
+      "ai-video"
+    ],
+    "companies": [
+      "Google DeepMind"
+    ],
+    "products": [
+      "Project Genie",
+      "Google Street View"
+    ],
+    "facts": [
+      "구글은 Project Genie를 전 세계 Google AI Ultra 구독자에게 확대하고, 약 20년간의 스트리트 뷰 이미지를 연결해 실제 장소에 기반한 새 세계를 만들 수 있게 했다고 밝혔습니다."
+    ],
+    "whyItMatters": "생성형 '월드 모델'이 실제 지리 데이터와 결합했습니다. 여행 미리 보기, 교육, 게임 등에 쓰일 수 있습니다.",
+    "whatChanges": "AI Ultra 구독자는 아는 동네를 배경으로 한 가상 공간을 만들어볼 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [
+      {
+        "candidateId": "5f16bcd9f33a",
+        "sourceType": "official",
+        "sourceName": "Google (The Keyword · AI)",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands/",
+        "sourcePublishedAt": "2026-05-19T00:00:00.000Z",
+        "sourceTitle": "Simulate real-world places with Project Genie and Street View"
+      }
+    ],
+    "editorialDepth": "standard",
+    "eventDate": "2026-05-19",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "a2eb43635465",
+    "sourceType": "official",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/simulate-real-world-places-with-project-genie-and-street-view/",
+    "sourcePublishedAt": "2026-05-17T19:53:18.000Z",
+    "sourceTitle": "Simulate real-world places with Project Genie and Street View",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-09-30T08:34:06.778Z",
+    "provenance": {
+      "discoveredVia": "https://deepmind.google/blog/rss.xml",
+      "fetchMode": "rss",
+      "runId": "2026-09-30T0834",
+      "verification": "primary+secondary"
+    }
+  },
+  {
     "id": "s-20260519-ad4498",
     "slug": "stitch-agent-real-time-design-io",
     "title": "구글 Stitch 에이전트… 실시간 '바이브 디자인' 협업",
@@ -2421,61 +2701,6 @@
       "fetchMode": "sitemap-meta",
       "runId": "2026-09-30T0834",
       "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260518-2830aa",
-    "slug": "claude-managed-agents-dreaming-outcomes",
-    "title": "Claude Managed Agents에 '드리밍'·'결과 기준'·멀티 에이전트 조율 추가",
-    "summary": "자체 샌드박스와 사설 MCP 서버 연결도 지원합니다.",
-    "category": "AI_AGENT",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-agent"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude Managed Agents"
-    ],
-    "facts": [
-      "Claude Managed Agents에 dreaming, outcomes, 멀티 에이전트 조율 기능이 추가돼, 배우고, 품질 기준을 맞추고, 병렬로 일하는 에이전트를 만들 수 있게 됐다고 Anthropic이 밝혔습니다.",
-      "같은 날 사용자가 통제하는 샌드박스에서 실행하고 사설 MCP 서버에 연결하는 기능도 발표했습니다."
-    ],
-    "whyItMatters": "에이전트를 맡기면서도 실행 환경은 회사 안에 두고 싶다는 기업 요구에 맞춘 변화입니다.",
-    "whatChanges": "사내 데이터를 외부로 보내기 어려운 회사도 자체 샌드박스에서 Managed Agents를 돌릴 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [
-      {
-        "candidateId": "2a8322b07185",
-        "sourceType": "official",
-        "sourceName": "Claude (claude.com blog)",
-        "sourceUrl": "https://claude.com/blog/claude-managed-agents-updates",
-        "sourcePublishedAt": "2026-05-18T15:00:00.000Z",
-        "sourceTitle": "New in Claude Managed Agents: self-hosted sandboxes and MCP tunnels | Claude by Anthropic"
-      }
-    ],
-    "editorialDepth": "standard",
-    "eventDate": "2026-05-18",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "2830aa4bc246",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/new-in-claude-managed-agents",
-    "sourcePublishedAt": "2026-05-18T15:00:00.000Z",
-    "sourceTitle": "New in Claude Managed Agents: dreaming, outcomes, and multiagent orchestration | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary+secondary"
     }
   },
   {
@@ -2763,103 +2988,6 @@
     "sourceUrl": "https://deepmind.google/blog/introducing-google-antigravity-2-0/",
     "sourcePublishedAt": "2026-05-17T19:43:45.000Z",
     "sourceTitle": "Introducing Google Antigravity 2.0",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-09-30T08:34:06.778Z",
-    "provenance": {
-      "discoveredVia": "https://deepmind.google/blog/rss.xml",
-      "fetchMode": "rss",
-      "runId": "2026-09-30T0834",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260517-a2eb43",
-    "slug": "project-genie-street-view",
-    "title": "구글 'Project Genie', 스트리트 뷰로 실제 장소를 가상 세계로",
-    "summary": "AI Ultra 구독자에게 전 세계적으로 열었습니다.",
-    "category": "VIDEO",
-    "topics": [
-      "google",
-      "gemini",
-      "ai-video"
-    ],
-    "companies": [
-      "Google DeepMind"
-    ],
-    "products": [
-      "Project Genie",
-      "Google Street View"
-    ],
-    "facts": [
-      "구글은 Project Genie를 전 세계 Google AI Ultra 구독자에게 확대하고, 약 20년간의 스트리트 뷰 이미지를 연결해 실제 장소에 기반한 새 세계를 만들 수 있게 했다고 밝혔습니다."
-    ],
-    "whyItMatters": "생성형 '월드 모델'이 실제 지리 데이터와 결합했습니다. 여행 미리 보기, 교육, 게임 등에 쓰일 수 있습니다.",
-    "whatChanges": "AI Ultra 구독자는 아는 동네를 배경으로 한 가상 공간을 만들어볼 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [
-      {
-        "candidateId": "5f16bcd9f33a",
-        "sourceType": "official",
-        "sourceName": "Google (The Keyword · AI)",
-        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands/",
-        "sourcePublishedAt": "2026-05-19T00:00:00.000Z",
-        "sourceTitle": "Simulate real-world places with Project Genie and Street View"
-      }
-    ],
-    "editorialDepth": "standard",
-    "eventDate": "2026-05-17",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "a2eb43635465",
-    "sourceType": "official",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/simulate-real-world-places-with-project-genie-and-street-view/",
-    "sourcePublishedAt": "2026-05-17T19:53:18.000Z",
-    "sourceTitle": "Simulate real-world places with Project Genie and Street View",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-09-30T08:34:06.778Z",
-    "provenance": {
-      "discoveredVia": "https://deepmind.google/blog/rss.xml",
-      "fetchMode": "rss",
-      "runId": "2026-09-30T0834",
-      "verification": "primary+secondary"
-    }
-  },
-  {
-    "id": "s-20260516-485eb7",
-    "slug": "deepmind-singapore-national-partnership",
-    "title": "구글 딥마인드·싱가포르 국가 파트너십… 보건·교육·지속가능성",
-    "summary": "프런티어 AI를 국가 과제에 적용합니다.",
-    "category": "BUSINESS",
-    "topics": [
-      "google",
-      "ai-research"
-    ],
-    "companies": [
-      "Google DeepMind"
-    ],
-    "products": [],
-    "facts": [
-      "Google DeepMind가 싱가포르와 파트너십을 맺고 보건, 교육, 지속가능성 등 복잡한 과제에 프런티어 AI를 적용한다고 밝혔습니다."
-    ],
-    "whyItMatters": "4월 한국 과기정통부 협약과 같은 형식의 국가 단위 협약입니다. 같은 주 OpenAI도 싱가포르와 협약을 맺었습니다.",
-    "whatChanges": "싱가포르 대상이라 국내 변화는 없지만, 4월 한국 과기정통부 협약과 비슷한 국가 협약 형식입니다.",
-    "priority": 3,
-    "secondarySources": [],
-    "editorialDepth": "short",
-    "eventDate": "2026-05-16",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "485eb7b4c910",
-    "sourceType": "official",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/strengthening-singapores-ai-future-a-new-national-partnership/",
-    "sourcePublishedAt": "2026-05-16T09:13:34.000Z",
-    "sourceTitle": "Strengthening Singapore’s AI Future: A New National Partnership",
     "contentType": "NEWS",
     "status": "published",
     "backfilled": true,
@@ -3529,134 +3657,6 @@
     }
   },
   {
-    "id": "s-20260512-e6acf3",
-    "slug": "deepmind-co-scientist",
-    "title": "구글 딥마인드 'Co-Scientist'… 연구자와 함께 가설을 세우는 멀티 에이전트",
-    "summary": "간질환, 노화, ALS, 감염병 연구에서 쓰인 사례도 함께 공개했습니다.",
-    "category": "RESEARCH",
-    "topics": [
-      "google",
-      "gemini",
-      "ai-research",
-      "ai-agent"
-    ],
-    "companies": [
-      "Google DeepMind"
-    ],
-    "products": [
-      "Co-Scientist"
-    ],
-    "facts": [
-      "5월 12일 구글 딥마인드가 Co-Scientist 연구를 Nature에 발표했다고 밝혔습니다.",
-      "Gemini 기반 에이전트 여섯 종(생성·근접·성찰·순위·진화·메타 검토)과 이를 조율하는 감독 에이전트로 이뤄집니다.",
-      "개인 연구자는 Google Labs의 실험 도구 Hypothesis Generation으로 쓰며, labs.google/science에서 관심 등록을 받고 몇 주에 걸쳐 열린다고 했습니다.",
-      "다이이찌산쿄, 바이엘 크롭사이언스, 미국 국립연구소(제네시스 미션) 등이 기업용 버전을 시험하고 있다고 밝혔습니다.",
-      "화학·생물·방사능·핵(CBRN) 오용에 대한 독립 평가를 거쳐, 비윤리적 연구 목표를 걸러 내는 안전 분류기를 만들었다고 했습니다."
-    ],
-    "whyItMatters": "AI가 실험 결과를 분석하는 도구에서 '무엇을 연구할지' 제안하는 단계로 넘어가고 있습니다. 같은 주 'Gemini for Science' 도구 모음도 나왔습니다.",
-    "whatChanges": "직접적인 변화는 없지만, 연구자는 신청을 통해 접근할 수 있는지 확인해 볼 수 있습니다.",
-    "priority": 2,
-    "secondarySources": [
-      {
-        "candidateId": "24792f0dd6ba",
-        "sourceType": "official",
-        "sourceName": "Google DeepMind",
-        "sourceUrl": "https://deepmind.google/blog/accelerating-discovery-of-liver-disease-mechanisms/",
-        "sourcePublishedAt": "2026-05-16T08:00:15.000Z",
-        "sourceTitle": "Accelerating discovery of liver disease mechanisms"
-      },
-      {
-        "candidateId": "54849bd4a730",
-        "sourceType": "official",
-        "sourceName": "Google DeepMind",
-        "sourceUrl": "https://deepmind.google/blog/opening-new-paths-in-aging-research/",
-        "sourcePublishedAt": "2026-05-16T08:08:44.000Z",
-        "sourceTitle": "Opening new paths in aging research"
-      },
-      {
-        "candidateId": "b50e3245caf2",
-        "sourceType": "official",
-        "sourceName": "Google DeepMind",
-        "sourceUrl": "https://deepmind.google/blog/gemini-for-science-ai-experiments-and-tools-for-a-new-era-of-discovery/",
-        "sourcePublishedAt": "2026-05-17T13:50:34.000Z",
-        "sourceTitle": "Gemini for Science: AI experiments and tools for a new era of discovery"
-      }
-    ],
-    "editorialDepth": "deep",
-    "lead": "구글 딥마인드가 연구자와 함께 과학 가설을 세우고 다듬는 멀티 에이전트 AI 'Co-Scientist'의 연구 결과를 Nature에 발표하고, 개인 연구자용 실험 도구 'Hypothesis Generation'으로 열기 시작했습니다. 여러 Gemini 에이전트가 가설을 만들고, 서로 토론하고, '아이디어 토너먼트'로 순위를 매기는 방식입니다. 간섬유화, ALS, 노화, 신종 감염병 연구에 쓰인 사례도 함께 공개됐습니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "어떻게 가설을 만드나",
-        "paragraphs": [
-          "딥마인드는 과학적 발견이 '아이디어 → 가설 → 비판 → 개선'의 반복이라며, 이 과정을 에이전트 팀으로 흉내 냈다고 설명했습니다. 생성 에이전트가 문헌과 데이터를 바탕으로 가설을 내면, 근접 에이전트가 비슷한 가설을 묶어 탐색이 한쪽으로 쏠리지 않게 하고, 성찰 에이전트가 '가상 동료 심사자'로 정확성과 새로움을 평가합니다.",
-          "순위 에이전트는 가설끼리 1대1로 비교하고 모의 토론을 붙이는 '아이디어 토너먼트'를 운영합니다. 알파고·알파스타의 원리를 빌렸다고 했습니다. 연산 대부분은 가설을 문헌과 데이터(웹 검색, ChEMBL, UniProt 등)에 대조해 검증하는 데 쓰인다고 밝혔습니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "change",
-        "heading": "연구 현장 사례 (딥마인드 소개)",
-        "paragraphs": [],
-        "bullets": [
-          "간섬유화(스탠퍼드): 간과된 약물 재활용 후보를 제시, 그중 하나가 실험에서 흉터 관련 반응을 91% 차단",
-          "ALS(MIT): 문헌 소화와 검증 가능한 아이디어 제안, 다른 연구실과 RNA 기반 접근 협업으로 이어짐",
-          "세포 노화: 세포를 젊게 만드는 새로운 유전적 후보 제시, 대규모 스크리닝 데이터 분석 기간을 몇 달에서 며칠로",
-          "대사성 간질환(에든버러): 기존 약이 일부 환자에게만 듣는 이유에 대한 가설, 이후 실험으로 뒷받침",
-          "노화 생물학(Calico): 통합 스트레스 반응에 관한 새 가설이 이후 실험으로 확인"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "AI가 실험 결과를 분석하는 도구에서 '무엇을 연구할지' 제안하는 단계로 넘어가고 있습니다. 사례들이 보여 주는 쓰임새는 수많은 논문을 대신 읽고 연결해 검증할 만한 아이디어를 좁혀 주는 것입니다. 한 연구자는 '50명의 팀을 하루 동안 쓰는 느낌'이라고 표현했습니다.",
-          "동시에 딥마인드는 Co-Scientist가 '연구의 파트너이지 과학·임상 전문성을 대체하지 않는다'며, 결과물로 내린 결정은 사용자 책임이라고 명시했습니다. 가설이 실험으로 확인된 사례만 소개된 점도 고려해야 합니다. 맞지 않은 가설이 얼마나 많았는지는 발표에 나오지 않습니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "누구에게 의미가 있나",
-        "paragraphs": [],
-        "bullets": [
-          "생명과학 연구자: labs.google/science에서 Hypothesis Generation 사용 신청을 할 수 있습니다. 같은 주 발표된 'Gemini for Science'의 다른 실험 도구(계산 발견, 문헌 분석)도 함께 열립니다.",
-          "기업 연구소: 구글 클라우드를 통한 기업용 버전은 일부 파트너 비공개 프리뷰 단계입니다.",
-          "일반 사용자: 직접 쓰는 서비스는 아닙니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "확인할 것",
-        "paragraphs": [],
-        "bullets": [
-          "Hypothesis Generation의 국가별 제공 범위와 비용은 발표에 나오지 않습니다.",
-          "사례 성과는 각 연구실 발표와 딥마인드 소개 기준이며, 일부는 아직 논문 검증 단계입니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-05-12",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "e6acf3d21e0c",
-    "sourceType": "official",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
-    "sourcePublishedAt": "2026-05-12T14:40:07.000Z",
-    "sourceTitle": "Co-Scientist: A multi-agent AI partner to accelerate research",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-09-30T08:34:06.778Z",
-    "provenance": {
-      "discoveredVia": "https://deepmind.google/blog/rss.xml",
-      "fetchMode": "rss",
-      "runId": "2026-09-30T0834",
-      "verification": "primary+secondary"
-    }
-  },
-  {
     "id": "s-20260512-34ba21",
     "slug": "github-copilot-max-plan",
     "title": "GitHub Copilot 개인 요금제 개편… Pro·Pro+ 유연 할당, 새 'Max' 요금제",
@@ -3705,6 +3705,191 @@
       "discoveredVia": "https://github.blog/feed/?paged=10",
       "fetchMode": "rss-paged",
       "runId": "2026-09-30T0834",
+      "verification": "primary-official"
+    }
+  },
+  {
+    "id": "s-20260512-1ca03c",
+    "slug": "claude-for-legal-industry",
+    "title": "Claude 법률 분야용 MCP 커넥터 20여 종·플러그인 12종",
+    "summary": "법률 업계가 쓰는 소프트웨어와 연결하고, 분야별 업무 플러그인을 냈습니다.",
+    "category": "WORK",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-work"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude"
+    ],
+    "facts": [
+      "Anthropic은 Claude를 법률 업계 소프트웨어와 연결하는 20개 이상의 MCP 커넥터와, 특정 법률 업무·분야에 맞춘 12개 플러그인을 발표했습니다."
+    ],
+    "whyItMatters": "법률은 문서 양이 많고 정확성이 중요해 AI 도입 효과와 위험이 모두 큰 분야입니다.",
+    "whatChanges": "직접적인 변화는 없지만, 국내 법률 소프트웨어 연동은 포함되지 않았습니다.",
+    "priority": 3,
+    "secondarySources": [],
+    "editorialDepth": "short",
+    "eventDate": "2026-05-12",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "1ca03ca8405b",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/claude-for-the-legal-industry",
+    "sourcePublishedAt": "2026-05-11T15:00:00.000Z",
+    "sourceTitle": "Claude for the legal industry | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
+    "id": "s-20260512-93c26d",
+    "slug": "deepmind-ai-mouse-pointer",
+    "title": "구글 딥마인드, 마우스 포인터를 '맥락을 아는 AI 파트너'로",
+    "summary": "프롬프트를 쓰지 않고 가리키는 것만으로 AI와 협업하는 방식입니다.",
+    "category": "RESEARCH",
+    "topics": [
+      "google",
+      "gemini",
+      "ai-agent"
+    ],
+    "companies": [
+      "Google DeepMind"
+    ],
+    "products": [
+      "Chrome"
+    ],
+    "facts": [
+      "Google DeepMind가 마우스 포인터를 맥락을 이해하는 AI 파트너로 바꿔, 크롬 등에서 프롬프트 입력 없이 직관적으로 AI와 협업하게 하는 작업을 소개했습니다."
+    ],
+    "whyItMatters": "AI를 쓸 때 가장 번거로운 것은 '무엇을 원하는지 글로 설명하기'입니다. 가리키는 것만으로 의도를 전하는 방식은 AI에 익숙하지 않은 사람에게 특히 중요합니다.",
+    "whatChanges": "직접적인 변화는 없지만, 연구·실험 단계입니다.",
+    "priority": 3,
+    "secondarySources": [],
+    "editorialDepth": "short",
+    "eventDate": "2026-05-12",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "93c26dc23014",
+    "sourceType": "official",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/ai-pointer/",
+    "sourcePublishedAt": "2026-03-29T10:50:49.000Z",
+    "sourceTitle": "Reimagining the mouse pointer for the AI era",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-09-30T08:34:06.778Z",
+    "provenance": {
+      "discoveredVia": "https://deepmind.google/blog/rss.xml",
+      "fetchMode": "rss",
+      "runId": "2026-09-30T0834",
+      "verification": "primary-official"
+    }
+  },
+  {
+    "id": "s-20260511-b20aab",
+    "slug": "claude-platform-on-aws-ga",
+    "title": "'Claude Platform on AWS' 정식 출시… AWS 계정·결제로 Claude 전체 기능",
+    "summary": "AWS 고객이 AWS 인증과 청구 체계 그대로 Claude 플랫폼 기능을 씁니다.",
+    "category": "BUSINESS",
+    "topics": [
+      "anthropic",
+      "claude",
+      "amazon"
+    ],
+    "companies": [
+      "Anthropic",
+      "Amazon Web Services"
+    ],
+    "products": [
+      "Claude Platform on AWS"
+    ],
+    "facts": [
+      "5월 11일 Anthropic이 Claude Platform on AWS를 정식 출시했습니다.",
+      "인증은 AWS IAM, 감사 기록은 CloudTrail, 결제는 AWS 청구서 하나로 처리되며 기존 AWS 약정 사용액에서 차감됩니다.",
+      "Anthropic이 서비스를 운영하고 데이터는 AWS 경계 밖에서 처리됩니다. 베드록의 Claude는 AWS가 데이터 처리자로 AWS 안에서 운영됩니다.",
+      "Claude Managed Agents, 웹 검색, 코드 실행, Files API, Skills, MCP 커넥터 등 Claude API 기능을 출시 당일부터 그대로 쓸 수 있습니다.",
+      "대부분의 AWS 상용 리전에서 제공되며, 추론 지역은 글로벌과 미국을 지원합니다."
+    ],
+    "whyItMatters": "4월 AWS와의 1,000억 달러 이상 컴퓨팅 약정에 이은 판매 채널 통합입니다. 기업은 새 계약 없이 기존 AWS 예산으로 Claude를 도입할 수 있습니다.",
+    "whatChanges": "AWS를 쓰는 회사는 별도 Anthropic 계약 없이 AWS 콘솔에서 Claude 기능을 시작할 수 있습니다.",
+    "priority": 2,
+    "secondarySources": [],
+    "editorialDepth": "deep",
+    "lead": "AWS 고객이 AWS 계정·권한·결제 그대로 Anthropic의 Claude Platform 전체 기능을 쓰는 'Claude Platform on AWS'가 정식 출시됐습니다. 아마존 베드록에서도 Claude를 쓸 수 있었지만, 이번 상품은 Anthropic이 직접 운영해 새 기능이 나오는 날 바로 쓸 수 있다는 점이 다릅니다. 대신 데이터는 AWS 경계 밖, Anthropic 쪽에서 처리됩니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "베드록과 무엇이 다른가",
+        "paragraphs": [
+          "AWS에서 Claude를 쓰는 길이 둘이 됐습니다. 핵심 차이는 '누가 운영하느냐'와 '데이터가 어디서 처리되느냐'입니다."
+        ],
+        "bullets": [
+          "Claude Platform on AWS: Anthropic이 운영, 데이터는 AWS 경계 밖에서 처리. Claude API의 모든 기능과 베타를 출시 당일 제공. Claude Console도 사용",
+          "Claude on Amazon Bedrock: AWS가 데이터 처리자, AWS 인프라 안에서만 처리. 엄격한 지역 데이터 상주 요구가 있는 기업에 적합",
+          "공통: AWS 계정으로 시작, AWS 결제",
+          "출시 시점 모델: Claude Opus 4.7, Sonnet 4.6, Haiku 4.5. 새 모델은 출시와 함께 추가"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "기업의 AI 도입에서 가장 큰 장벽 중 하나는 새 공급사와의 계약·보안 심사입니다. 이 상품은 기존 AWS 계약과 예산, 권한 체계 안에서 Claude 전체 기능을 쓰게 해 그 장벽을 낮췄습니다. 이 사이트 기록상 4월 20일 Anthropic과 아마존의 1,000억 달러 이상 컴퓨팅 약정 발표 때 예고된 상품입니다.",
+          "다만 '데이터가 AWS 경계 밖에서 처리된다'는 점은 반드시 확인해야 할 조건입니다. AWS 계정으로 쓰니 AWS 안에서 처리된다고 오해하기 쉽지만, 실제 처리자는 Anthropic입니다. 규제 산업이나 데이터 상주 요구가 엄격한 조직은 베드록을, 최신 기능이 중요한 조직은 이 상품을 고르라는 것이 Anthropic의 설명입니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "AWS를 쓰는 회사라면",
+        "paragraphs": [],
+        "bullets": [
+          "개발팀: 별도 Anthropic 계약 없이 AWS 자격 증명과 IAM 정책으로 Claude Platform을 쓸 수 있습니다.",
+          "보안·법무팀: 데이터 처리자가 Anthropic이라는 점을 사내 데이터 정책과 맞춰 봐야 합니다.",
+          "베드록 사설 할인(private offer)이 있는 기업: 시작 전에 Anthropic·AWS 담당자에게 연락하라고 안내했습니다. 할인은 소급 적용되지 않습니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "이후 변화와 확인할 것",
+        "paragraphs": [],
+        "bullets": [
+          "추론 지역은 글로벌·미국만 지원해, 아시아 지역 처리는 이 상품으로 할 수 없었습니다. 이 사이트 기록상 9월 30일에는 베드록에서 Claude Opus 5·Sonnet 5를 서울 리전 안에서 처리할 수 있게 됐습니다.",
+          "가격이 Claude API 직접 계약과 같은지는 이 글에 명시되지 않았습니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-05-11",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-12-06",
+    "candidateId": "b20aabbf5083",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/claude-platform-on-aws",
+    "sourcePublishedAt": "2026-05-10T15:00:00.000Z",
+    "sourceTitle": "Introducing the Claude Platform on AWS | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
       "verification": "primary-official"
     }
   },
@@ -3796,39 +3981,40 @@
     }
   },
   {
-    "id": "s-20260511-1ca03c",
-    "slug": "claude-for-legal-industry",
-    "title": "Claude 법률 분야용 MCP 커넥터 20여 종·플러그인 12종",
-    "summary": "법률 업계가 쓰는 소프트웨어와 연결하고, 분야별 업무 플러그인을 냈습니다.",
-    "category": "WORK",
+    "id": "s-20260511-7dfb01",
+    "slug": "claude-code-agent-view",
+    "title": "Claude Code '에이전트 뷰'… 모든 세션을 한곳에서 관리",
+    "summary": "여러 에이전트 작업을 동시에 돌리는 사용자를 위한 화면입니다.",
+    "category": "AI_CODING",
     "topics": [
       "anthropic",
       "claude",
-      "ai-work"
+      "ai-coding",
+      "ai-agent"
     ],
     "companies": [
       "Anthropic"
     ],
     "products": [
-      "Claude"
+      "Claude Code"
     ],
     "facts": [
-      "Anthropic은 Claude를 법률 업계 소프트웨어와 연결하는 20개 이상의 MCP 커넥터와, 특정 법률 업무·분야에 맞춘 12개 플러그인을 발표했습니다."
+      "Anthropic은 모든 Claude Code 세션을 한곳에서 관리하는 agent view를 Claude Code에 도입했습니다."
     ],
-    "whyItMatters": "법률은 문서 양이 많고 정확성이 중요해 AI 도입 효과와 위험이 모두 큰 분야입니다.",
-    "whatChanges": "직접적인 변화는 없지만, 국내 법률 소프트웨어 연동은 포함되지 않았습니다.",
+    "whyItMatters": "개발자가 에이전트 여러 개를 동시에 부리는 것이 일상이 되면서, '관리 화면'이 필요해졌습니다.",
+    "whatChanges": "여러 작업을 병렬로 맡겼다면 에이전트 뷰에서 진행 상황과 승인 대기를 한눈에 볼 수 있습니다.",
     "priority": 3,
     "secondarySources": [],
     "editorialDepth": "short",
     "eventDate": "2026-05-11",
     "publishedAt": "2026-10-01",
     "updatedAt": "2026-10-01",
-    "candidateId": "1ca03ca8405b",
+    "candidateId": "7dfb019aeb9b",
     "sourceType": "official",
     "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/claude-for-the-legal-industry",
-    "sourcePublishedAt": "2026-05-11T15:00:00.000Z",
-    "sourceTitle": "Claude for the legal industry | Claude by Anthropic",
+    "sourceUrl": "https://claude.com/blog/agent-view-in-claude-code",
+    "sourcePublishedAt": "2026-05-10T15:00:00.000Z",
+    "sourceTitle": "Agent view in Claude Code | Claude by Anthropic",
     "contentType": "NEWS",
     "status": "published",
     "backfilled": true,
@@ -3983,147 +4169,6 @@
     }
   },
   {
-    "id": "s-20260510-b20aab",
-    "slug": "claude-platform-on-aws-ga",
-    "title": "'Claude Platform on AWS' 정식 출시… AWS 계정·결제로 Claude 전체 기능",
-    "summary": "AWS 고객이 AWS 인증과 청구 체계 그대로 Claude 플랫폼 기능을 씁니다.",
-    "category": "BUSINESS",
-    "topics": [
-      "anthropic",
-      "claude",
-      "amazon"
-    ],
-    "companies": [
-      "Anthropic",
-      "Amazon Web Services"
-    ],
-    "products": [
-      "Claude Platform on AWS"
-    ],
-    "facts": [
-      "5월 10일 Anthropic이 Claude Platform on AWS를 정식 출시했습니다.",
-      "인증은 AWS IAM, 감사 기록은 CloudTrail, 결제는 AWS 청구서 하나로 처리되며 기존 AWS 약정 사용액에서 차감됩니다.",
-      "Anthropic이 서비스를 운영하고 데이터는 AWS 경계 밖에서 처리됩니다. 베드록의 Claude는 AWS가 데이터 처리자로 AWS 안에서 운영됩니다.",
-      "Claude Managed Agents, 웹 검색, 코드 실행, Files API, Skills, MCP 커넥터 등 Claude API 기능을 출시 당일부터 그대로 쓸 수 있습니다.",
-      "대부분의 AWS 상용 리전에서 제공되며, 추론 지역은 글로벌과 미국을 지원합니다."
-    ],
-    "whyItMatters": "4월 AWS와의 1,000억 달러 이상 컴퓨팅 약정에 이은 판매 채널 통합입니다. 기업은 새 계약 없이 기존 AWS 예산으로 Claude를 도입할 수 있습니다.",
-    "whatChanges": "AWS를 쓰는 회사는 별도 Anthropic 계약 없이 AWS 콘솔에서 Claude 기능을 시작할 수 있습니다.",
-    "priority": 2,
-    "secondarySources": [],
-    "editorialDepth": "deep",
-    "lead": "AWS 고객이 AWS 계정·권한·결제 그대로 Anthropic의 Claude Platform 전체 기능을 쓰는 'Claude Platform on AWS'가 정식 출시됐습니다. 아마존 베드록에서도 Claude를 쓸 수 있었지만, 이번 상품은 Anthropic이 직접 운영해 새 기능이 나오는 날 바로 쓸 수 있다는 점이 다릅니다. 대신 데이터는 AWS 경계 밖, Anthropic 쪽에서 처리됩니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "베드록과 무엇이 다른가",
-        "paragraphs": [
-          "AWS에서 Claude를 쓰는 길이 둘이 됐습니다. 핵심 차이는 '누가 운영하느냐'와 '데이터가 어디서 처리되느냐'입니다."
-        ],
-        "bullets": [
-          "Claude Platform on AWS: Anthropic이 운영, 데이터는 AWS 경계 밖에서 처리. Claude API의 모든 기능과 베타를 출시 당일 제공. Claude Console도 사용",
-          "Claude on Amazon Bedrock: AWS가 데이터 처리자, AWS 인프라 안에서만 처리. 엄격한 지역 데이터 상주 요구가 있는 기업에 적합",
-          "공통: AWS 계정으로 시작, AWS 결제",
-          "출시 시점 모델: Claude Opus 4.7, Sonnet 4.6, Haiku 4.5. 새 모델은 출시와 함께 추가"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "기업의 AI 도입에서 가장 큰 장벽 중 하나는 새 공급사와의 계약·보안 심사입니다. 이 상품은 기존 AWS 계약과 예산, 권한 체계 안에서 Claude 전체 기능을 쓰게 해 그 장벽을 낮췄습니다. 이 사이트 기록상 4월 20일 Anthropic과 아마존의 1,000억 달러 이상 컴퓨팅 약정 발표 때 예고된 상품입니다.",
-          "다만 '데이터가 AWS 경계 밖에서 처리된다'는 점은 반드시 확인해야 할 조건입니다. AWS 계정으로 쓰니 AWS 안에서 처리된다고 오해하기 쉽지만, 실제 처리자는 Anthropic입니다. 규제 산업이나 데이터 상주 요구가 엄격한 조직은 베드록을, 최신 기능이 중요한 조직은 이 상품을 고르라는 것이 Anthropic의 설명입니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "AWS를 쓰는 회사라면",
-        "paragraphs": [],
-        "bullets": [
-          "개발팀: 별도 Anthropic 계약 없이 AWS 자격 증명과 IAM 정책으로 Claude Platform을 쓸 수 있습니다.",
-          "보안·법무팀: 데이터 처리자가 Anthropic이라는 점을 사내 데이터 정책과 맞춰 봐야 합니다.",
-          "베드록 사설 할인(private offer)이 있는 기업: 시작 전에 Anthropic·AWS 담당자에게 연락하라고 안내했습니다. 할인은 소급 적용되지 않습니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "이후 변화와 확인할 것",
-        "paragraphs": [],
-        "bullets": [
-          "추론 지역은 글로벌·미국만 지원해, 아시아 지역 처리는 이 상품으로 할 수 없었습니다. 이 사이트 기록상 9월 30일에는 베드록에서 Claude Opus 5·Sonnet 5를 서울 리전 안에서 처리할 수 있게 됐습니다.",
-          "가격이 Claude API 직접 계약과 같은지는 이 글에 명시되지 않았습니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-05-10",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "b20aabbf5083",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/claude-platform-on-aws",
-    "sourcePublishedAt": "2026-05-10T15:00:00.000Z",
-    "sourceTitle": "Introducing the Claude Platform on AWS | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260510-7dfb01",
-    "slug": "claude-code-agent-view",
-    "title": "Claude Code '에이전트 뷰'… 모든 세션을 한곳에서 관리",
-    "summary": "여러 에이전트 작업을 동시에 돌리는 사용자를 위한 화면입니다.",
-    "category": "AI_CODING",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-coding",
-      "ai-agent"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude Code"
-    ],
-    "facts": [
-      "Anthropic은 모든 Claude Code 세션을 한곳에서 관리하는 agent view를 Claude Code에 도입했습니다."
-    ],
-    "whyItMatters": "개발자가 에이전트 여러 개를 동시에 부리는 것이 일상이 되면서, '관리 화면'이 필요해졌습니다.",
-    "whatChanges": "여러 작업을 병렬로 맡겼다면 에이전트 뷰에서 진행 상황과 승인 대기를 한눈에 볼 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [],
-    "editorialDepth": "short",
-    "eventDate": "2026-05-10",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "7dfb019aeb9b",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/agent-view-in-claude-code",
-    "sourcePublishedAt": "2026-05-10T15:00:00.000Z",
-    "sourceTitle": "Agent view in Claude Code | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary-official"
-    }
-  },
-  {
     "id": "s-20260508-060b23",
     "slug": "copilot-deprecates-grok-code-fast-1",
     "title": "GitHub Copilot, xAI 'Grok Code Fast 1' 지원 종료",
@@ -4225,6 +4270,221 @@
       "fetchMode": "rss",
       "runId": "2026-09-30T0834",
       "verification": "primary-official"
+    }
+  },
+  {
+    "id": "s-20260507-3259dd",
+    "slug": "claude-office-ga-outlook-beta",
+    "title": "Claude for Excel·PowerPoint·Word 정식 출시, Outlook은 공개 베타",
+    "summary": "모든 유료 요금제에서 마이크로소프트 오피스 안의 Claude를 씁니다.",
+    "category": "WORK",
+    "topics": [
+      "anthropic",
+      "claude",
+      "microsoft",
+      "ai-work"
+    ],
+    "companies": [
+      "Anthropic",
+      "Microsoft"
+    ],
+    "products": [
+      "Claude for Excel",
+      "Claude for PowerPoint",
+      "Claude for Word",
+      "Claude for Outlook"
+    ],
+    "facts": [
+      "5월 7일 Anthropic이 Claude for Excel·PowerPoint·Word를 정식 출시했습니다.",
+      "Claude for Outlook은 모든 유료 요금제에서 공개 베타로 제공됩니다.",
+      "엑셀에서 가정을 바꾸면 열려 있는 파워포인트 차트와 워드 메모의 숫자도 자동으로 바뀐다고 밝혔습니다.",
+      "아웃룩에서 Claude가 쓴 답장과 일정 초대는 초안으로만 만들어지고, 사용자가 보내기를 눌러야 나갑니다.",
+      "Enterprise 관리자는 OpenTelemetry로 프롬프트·도구 호출·문서 참조를 자체 수집기로 보낼 수 있고, 기존 LLM 게이트웨이를 거쳐 Bedrock·Vertex AI·Foundry의 Claude로 연결할 수도 있습니다."
+    ],
+    "whyItMatters": "3월 엑셀·파워포인트 맥락 공유에 이어 워드와 메일까지 넓어졌습니다. M365 Copilot 안에서도 Claude를 쓸 수 있어, 오피스 AI 선택지가 겹치는 구도입니다.",
+    "whatChanges": "Claude 유료 사용자는 아웃룩에서 메일 정리·답장 초안을 맡겨볼 수 있습니다. 메일은 보내기 전에 꼭 직접 읽으세요.",
+    "priority": 2,
+    "secondarySources": [],
+    "editorialDepth": "deep",
+    "lead": "Anthropic이 Claude for Excel·PowerPoint·Word를 정식 출시하고, Claude for Outlook을 모든 유료 요금제에 공개 베타로 열었습니다. 네 앱을 오가도 하나의 대화 맥락이 이어지는 것이 핵심입니다. 아웃룩에서 메일을 분류하고, 첨부 파일을 워드에서 메모로 쓰고, 엑셀에서 분석하고, 파워포인트로 옮기는 과정을 다시 설명하지 않고 이어 갈 수 있습니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "네 앱을 잇는 하나의 대화",
+        "paragraphs": [
+          "Anthropic은 '대부분의 일은 한 앱 안에 있지 않다'며 Claude가 사용자와 함께 앱 사이를 옮겨 다니게 했다고 설명했습니다. 스프레드시트·발표 자료·메모를 나란히 열어 두면 변경이 서로 흘러가고, 대화는 파일마다 저장돼 다음 날 다시 열어도 이어서 작업할 수 있습니다. 키보드나 음성으로 지시할 수 있습니다."
+        ],
+        "bullets": [
+          "Outlook(베타): 받은편지함 분류(답해야 할 것, Claude가 초안을 쓸 수 있는 것, 무시할 것), 받는 사람·제목·본문을 채운 답장 초안, 참석자 일정을 확인한 회의 초대",
+          "Word: 팀 템플릿에 맞춘 메모 초안",
+          "Excel: 분석 작성, 가정 변경 시 연결된 자료 자동 갱신",
+          "PowerPoint: 분석을 발표 자료로"
+        ]
+      },
+      {
+        "role": "change",
+        "heading": "기업 배포를 위한 장치",
+        "paragraphs": [],
+        "bullets": [
+          "Microsoft AppSource 목록 하나로 Excel·PowerPoint·Word, 별도 목록으로 Outlook 베타. 마이크로소프트 관리 센터에서 배포",
+          "OpenTelemetry: 프롬프트, 도구 호출, 문서 참조를 자체 수집기로 전송(Enterprise)",
+          "Analytics API: 사용자별·앱별·일별 활동",
+          "연결 방식: Claude 계정, 또는 기존 LLM 게이트웨이를 통해 Bedrock·Vertex AI·Foundry의 Claude 모델"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "오피스 AI 선택지가 겹치는 구도가 분명해졌습니다. 마이크로소프트는 4월 Word·Excel·PowerPoint의 Copilot 에이전트 기능을 기본 경험으로 바꿨고, Microsoft 365 Copilot 안에서도 Claude 모델을 쓸 수 있습니다. 그런데 Anthropic은 같은 앱 안에 자체 추가 기능(add-in)으로 Claude를 넣었습니다. 회사는 Copilot과 Claude 추가 기능 중 무엇을, 혹은 둘 다를 쓸지 정해야 합니다.",
+          "아웃룩 기능에서 '보내기는 사람만'이라는 원칙을 분명히 한 점이 중요합니다. 메일과 일정 초대는 잘못 나가면 되돌리기 어렵기 때문에, Claude는 초안까지만 만들고 발송은 사용자가 직접 하도록 했습니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "누구에게 무엇이 달라지나",
+        "paragraphs": [],
+        "bullets": [
+          "유료 요금제 사용자(Mac·Windows): 오피스 앱에 Claude 추가 기능을 설치해 쓸 수 있습니다. 아웃룩은 베타입니다.",
+          "직장인: 메일 분류와 답장 초안을 맡길 수 있지만, 초안은 보내기 전에 꼭 직접 읽어야 합니다.",
+          "회사 IT 관리자: 관리 센터에서 배포하고, OpenTelemetry로 Claude가 문서에서 한 일을 보안팀이 볼 수 있게 설정할 수 있습니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "발표에 없는 것",
+        "paragraphs": [],
+        "bullets": [
+          "Outlook 베타의 정식 출시 시점은 나오지 않았습니다.",
+          "한국어 메일·문서에서의 품질은 직접 써 봐야 알 수 있습니다.",
+          "추가 기능 사용이 요금제 사용 한도에서 어떻게 차감되는지는 이 글에 나오지 않습니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-05-07",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-12-06",
+    "candidateId": "3259dd338d8b",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
+    "sourcePublishedAt": "2026-05-06T15:00:00.000Z",
+    "sourceTitle": "Collaborate with Claude across Excel, PowerPoint, Word and Outlook  | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
+    "id": "s-20260507-dc6b6a",
+    "slug": "alphaevolve-impact-across-fields",
+    "title": "구글 딥마인드 'AlphaEvolve', 연구에서 실제 문제 해결로",
+    "summary": "Gemini 기반 코딩 에이전트가 사업·인프라·과학에서 낸 성과를 정리했습니다.",
+    "category": "RESEARCH",
+    "topics": [
+      "google",
+      "gemini",
+      "ai-research",
+      "ai-coding"
+    ],
+    "companies": [
+      "Google DeepMind"
+    ],
+    "products": [
+      "AlphaEvolve"
+    ],
+    "facts": [
+      "5월 7일 구글 딥마인드가 AlphaEvolve의 1년 성과를 정리해 발표했습니다.",
+      "AlphaEvolve가 제안한 회로 설계가 차세대 TPU 실리콘에 직접 들어갔다고 제프 딘 수석과학자가 밝혔습니다.",
+      "DNA 시퀀싱 오류 교정 모델 DeepConsensus의 변이 탐지 오류를 30% 줄였고, 전력망 최적 조류 문제에서 실행 가능한 해를 찾는 비율을 14%에서 88% 이상으로 높였다고 했습니다.",
+      "구글 Spanner 저장소의 쓰기 증폭을 20% 줄였고, 캐시 교체 정책 개선을 몇 달 걸리던 작업에서 이틀로 줄였다고 밝혔습니다.",
+      "구글 클라우드를 통해 Klarna(모델 학습 속도 2배), Substrate(반도체 리소그래피 계산 가속) 등 기업이 쓰고 있다고 소개했습니다."
+    ],
+    "whyItMatters": "AI가 '더 나은 알고리즘'을 스스로 찾아내 실제 시스템에 적용되는 사례입니다.",
+    "whatChanges": "연구 성과 정리라 서비스 변화는 없지만, 7월 구글 클라우드 고객 대상 상용 제공으로 이어졌습니다.",
+    "priority": 3,
+    "secondarySources": [
+      {
+        "candidateId": "856246a81d63",
+        "sourceType": "official",
+        "sourceName": "Google (The Keyword · AI)",
+        "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/alphaevolve-updates/",
+        "sourcePublishedAt": "2026-05-07T00:00:00.000Z",
+        "sourceTitle": "Find out how AlphaEvolve has gone from research to solving real-life problems."
+      }
+    ],
+    "editorialDepth": "deep",
+    "lead": "구글 딥마인드가 공개 1년을 맞은 코딩 에이전트 AlphaEvolve의 성과를 정리했습니다. Gemini로 알고리즘을 스스로 고쳐 가며 더 나은 해법을 찾는 도구로, 이제 구글 인프라의 '핵심 구성 요소'가 됐고 차세대 TPU 칩 회로 설계에까지 쓰였다고 밝혔습니다. DNA 분석, 전력망, 재해 예측, 양자 컴퓨팅, 수학 난제에서의 성과와 구글 클라우드 고객 사례도 함께 공개했습니다.",
+    "sections": [
+      {
+        "role": "what",
+        "heading": "분야별 성과 (딥마인드 발표 기준)",
+        "paragraphs": [],
+        "bullets": [
+          "유전체: DeepConsensus 변이 탐지 오류 30% 감소, PacBio 장비 데이터 정확도 향상",
+          "전력망: GNN 모델이 실행 가능한 해를 찾는 비율 14% → 88% 이상",
+          "지구과학: 산불·홍수·토네이도 등 20개 범주 재해 위험 예측 정확도 5% 향상",
+          "양자: Willow 프로세서에서 기존 대비 오류 10배 낮은 양자 회로 제안",
+          "수학: 테런스 타오와 에르되시 문제 해결, 외판원 문제·램지 수 하한 개선",
+          "구글 인프라: TPU 설계, Spanner 쓰기 증폭 20% 감소, 소프트웨어 저장 용량 약 9% 감소"
+        ]
+      },
+      {
+        "role": "point",
+        "heading": "봐야 할 지점",
+        "paragraphs": [
+          "AI가 '더 나은 알고리즘'을 스스로 찾아 실제 시스템에 들어가는 단계로 넘어갔다는 점이 핵심입니다. 제프 딘의 표현대로 'TPU 두뇌가 다음 세대 TPU 몸을 설계하는' 순환이 시작된 셈입니다. AI를 만드는 칩을 AI가 개선하는 구조는, 효과가 쌓일수록 개발 속도를 끌어올릴 수 있습니다.",
+          "성과가 사업 쪽으로 옮겨가고 있다는 점도 봐야 합니다. 구글 클라우드는 이를 기업 고객에게 팔고 있고, 금융·반도체·신약·물류 사례를 앞세웠습니다. 다만 대부분의 수치는 구글과 협력사가 밝힌 것으로, 어떤 기준과 비교했는지는 분야마다 다릅니다."
+        ],
+        "bullets": []
+      },
+      {
+        "role": "users",
+        "heading": "누구에게 의미가 있나",
+        "paragraphs": [],
+        "bullets": [
+          "연구자: 수학·물리·생물 분야에서 알고리즘 최적화 문제를 풀 도구로 관심을 가질 만합니다. 딥마인드는 공개 갤러리에 해법 예시를 올려 두었습니다.",
+          "기업: 구글 클라우드를 통해 기업용으로 제공되며, 모델 학습·공급망·설계 최적화 같은 문제에 쓰이고 있습니다.",
+          "일반 사용자: 직접 쓰는 서비스는 아니지만, 구글 서비스를 돌리는 인프라 효율에 이미 반영돼 있다는 것이 구글 설명입니다."
+        ]
+      },
+      {
+        "role": "open",
+        "heading": "확인할 것",
+        "paragraphs": [],
+        "bullets": [
+          "기업용 제공 조건과 가격은 이 글에 나오지 않습니다. 이 사이트 기록상 이후 AlphaEvolve는 구글 클라우드 고객 대상 상용 제공으로 이어졌습니다.",
+          "TPU에 들어간 회로 설계가 어떤 개선을 가져왔는지 구체적 수치는 공개되지 않았습니다."
+        ]
+      }
+    ],
+    "references": [],
+    "eventDate": "2026-05-07",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-12-06",
+    "candidateId": "dc6b6a949d4d",
+    "sourceType": "official",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/alphaevolve-impact/",
+    "sourcePublishedAt": "2026-05-06T10:43:49.000Z",
+    "sourceTitle": "AlphaEvolve: How our Gemini-powered coding agent is scaling impact across fields",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-09-30T08:34:06.778Z",
+    "provenance": {
+      "discoveredVia": "https://deepmind.google/blog/rss.xml",
+      "fetchMode": "rss",
+      "runId": "2026-09-30T0834",
+      "verification": "primary+secondary"
     }
   },
   {
@@ -4423,221 +4683,6 @@
       "fetchMode": "sitemap-meta",
       "runId": "2026-09-30T0834",
       "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260506-3259dd",
-    "slug": "claude-office-ga-outlook-beta",
-    "title": "Claude for Excel·PowerPoint·Word 정식 출시, Outlook은 공개 베타",
-    "summary": "모든 유료 요금제에서 마이크로소프트 오피스 안의 Claude를 씁니다.",
-    "category": "WORK",
-    "topics": [
-      "anthropic",
-      "claude",
-      "microsoft",
-      "ai-work"
-    ],
-    "companies": [
-      "Anthropic",
-      "Microsoft"
-    ],
-    "products": [
-      "Claude for Excel",
-      "Claude for PowerPoint",
-      "Claude for Word",
-      "Claude for Outlook"
-    ],
-    "facts": [
-      "5월 6일 Anthropic이 Claude for Excel·PowerPoint·Word를 정식 출시했습니다.",
-      "Claude for Outlook은 모든 유료 요금제에서 공개 베타로 제공됩니다.",
-      "엑셀에서 가정을 바꾸면 열려 있는 파워포인트 차트와 워드 메모의 숫자도 자동으로 바뀐다고 밝혔습니다.",
-      "아웃룩에서 Claude가 쓴 답장과 일정 초대는 초안으로만 만들어지고, 사용자가 보내기를 눌러야 나갑니다.",
-      "Enterprise 관리자는 OpenTelemetry로 프롬프트·도구 호출·문서 참조를 자체 수집기로 보낼 수 있고, 기존 LLM 게이트웨이를 거쳐 Bedrock·Vertex AI·Foundry의 Claude로 연결할 수도 있습니다."
-    ],
-    "whyItMatters": "3월 엑셀·파워포인트 맥락 공유에 이어 워드와 메일까지 넓어졌습니다. M365 Copilot 안에서도 Claude를 쓸 수 있어, 오피스 AI 선택지가 겹치는 구도입니다.",
-    "whatChanges": "Claude 유료 사용자는 아웃룩에서 메일 정리·답장 초안을 맡겨볼 수 있습니다. 메일은 보내기 전에 꼭 직접 읽으세요.",
-    "priority": 2,
-    "secondarySources": [],
-    "editorialDepth": "deep",
-    "lead": "Anthropic이 Claude for Excel·PowerPoint·Word를 정식 출시하고, Claude for Outlook을 모든 유료 요금제에 공개 베타로 열었습니다. 네 앱을 오가도 하나의 대화 맥락이 이어지는 것이 핵심입니다. 아웃룩에서 메일을 분류하고, 첨부 파일을 워드에서 메모로 쓰고, 엑셀에서 분석하고, 파워포인트로 옮기는 과정을 다시 설명하지 않고 이어 갈 수 있습니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "네 앱을 잇는 하나의 대화",
-        "paragraphs": [
-          "Anthropic은 '대부분의 일은 한 앱 안에 있지 않다'며 Claude가 사용자와 함께 앱 사이를 옮겨 다니게 했다고 설명했습니다. 스프레드시트·발표 자료·메모를 나란히 열어 두면 변경이 서로 흘러가고, 대화는 파일마다 저장돼 다음 날 다시 열어도 이어서 작업할 수 있습니다. 키보드나 음성으로 지시할 수 있습니다."
-        ],
-        "bullets": [
-          "Outlook(베타): 받은편지함 분류(답해야 할 것, Claude가 초안을 쓸 수 있는 것, 무시할 것), 받는 사람·제목·본문을 채운 답장 초안, 참석자 일정을 확인한 회의 초대",
-          "Word: 팀 템플릿에 맞춘 메모 초안",
-          "Excel: 분석 작성, 가정 변경 시 연결된 자료 자동 갱신",
-          "PowerPoint: 분석을 발표 자료로"
-        ]
-      },
-      {
-        "role": "change",
-        "heading": "기업 배포를 위한 장치",
-        "paragraphs": [],
-        "bullets": [
-          "Microsoft AppSource 목록 하나로 Excel·PowerPoint·Word, 별도 목록으로 Outlook 베타. 마이크로소프트 관리 센터에서 배포",
-          "OpenTelemetry: 프롬프트, 도구 호출, 문서 참조를 자체 수집기로 전송(Enterprise)",
-          "Analytics API: 사용자별·앱별·일별 활동",
-          "연결 방식: Claude 계정, 또는 기존 LLM 게이트웨이를 통해 Bedrock·Vertex AI·Foundry의 Claude 모델"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "오피스 AI 선택지가 겹치는 구도가 분명해졌습니다. 마이크로소프트는 4월 Word·Excel·PowerPoint의 Copilot 에이전트 기능을 기본 경험으로 바꿨고, Microsoft 365 Copilot 안에서도 Claude 모델을 쓸 수 있습니다. 그런데 Anthropic은 같은 앱 안에 자체 추가 기능(add-in)으로 Claude를 넣었습니다. 회사는 Copilot과 Claude 추가 기능 중 무엇을, 혹은 둘 다를 쓸지 정해야 합니다.",
-          "아웃룩 기능에서 '보내기는 사람만'이라는 원칙을 분명히 한 점이 중요합니다. 메일과 일정 초대는 잘못 나가면 되돌리기 어렵기 때문에, Claude는 초안까지만 만들고 발송은 사용자가 직접 하도록 했습니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "누구에게 무엇이 달라지나",
-        "paragraphs": [],
-        "bullets": [
-          "유료 요금제 사용자(Mac·Windows): 오피스 앱에 Claude 추가 기능을 설치해 쓸 수 있습니다. 아웃룩은 베타입니다.",
-          "직장인: 메일 분류와 답장 초안을 맡길 수 있지만, 초안은 보내기 전에 꼭 직접 읽어야 합니다.",
-          "회사 IT 관리자: 관리 센터에서 배포하고, OpenTelemetry로 Claude가 문서에서 한 일을 보안팀이 볼 수 있게 설정할 수 있습니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "발표에 없는 것",
-        "paragraphs": [],
-        "bullets": [
-          "Outlook 베타의 정식 출시 시점은 나오지 않았습니다.",
-          "한국어 메일·문서에서의 품질은 직접 써 봐야 알 수 있습니다.",
-          "추가 기능 사용이 요금제 사용 한도에서 어떻게 차감되는지는 이 글에 나오지 않습니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-05-06",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "3259dd338d8b",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
-    "sourcePublishedAt": "2026-05-06T15:00:00.000Z",
-    "sourceTitle": "Collaborate with Claude across Excel, PowerPoint, Word and Outlook  | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260506-dc6b6a",
-    "slug": "alphaevolve-impact-across-fields",
-    "title": "구글 딥마인드 'AlphaEvolve', 연구에서 실제 문제 해결로",
-    "summary": "Gemini 기반 코딩 에이전트가 사업·인프라·과학에서 낸 성과를 정리했습니다.",
-    "category": "RESEARCH",
-    "topics": [
-      "google",
-      "gemini",
-      "ai-research",
-      "ai-coding"
-    ],
-    "companies": [
-      "Google DeepMind"
-    ],
-    "products": [
-      "AlphaEvolve"
-    ],
-    "facts": [
-      "5월 6일 구글 딥마인드가 AlphaEvolve의 1년 성과를 정리해 발표했습니다.",
-      "AlphaEvolve가 제안한 회로 설계가 차세대 TPU 실리콘에 직접 들어갔다고 제프 딘 수석과학자가 밝혔습니다.",
-      "DNA 시퀀싱 오류 교정 모델 DeepConsensus의 변이 탐지 오류를 30% 줄였고, 전력망 최적 조류 문제에서 실행 가능한 해를 찾는 비율을 14%에서 88% 이상으로 높였다고 했습니다.",
-      "구글 Spanner 저장소의 쓰기 증폭을 20% 줄였고, 캐시 교체 정책 개선을 몇 달 걸리던 작업에서 이틀로 줄였다고 밝혔습니다.",
-      "구글 클라우드를 통해 Klarna(모델 학습 속도 2배), Substrate(반도체 리소그래피 계산 가속) 등 기업이 쓰고 있다고 소개했습니다."
-    ],
-    "whyItMatters": "AI가 '더 나은 알고리즘'을 스스로 찾아내 실제 시스템에 적용되는 사례입니다.",
-    "whatChanges": "연구 성과 정리라 서비스 변화는 없지만, 7월 구글 클라우드 고객 대상 상용 제공으로 이어졌습니다.",
-    "priority": 3,
-    "secondarySources": [
-      {
-        "candidateId": "856246a81d63",
-        "sourceType": "official",
-        "sourceName": "Google (The Keyword · AI)",
-        "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/alphaevolve-updates/",
-        "sourcePublishedAt": "2026-05-07T00:00:00.000Z",
-        "sourceTitle": "Find out how AlphaEvolve has gone from research to solving real-life problems."
-      }
-    ],
-    "editorialDepth": "deep",
-    "lead": "구글 딥마인드가 공개 1년을 맞은 코딩 에이전트 AlphaEvolve의 성과를 정리했습니다. Gemini로 알고리즘을 스스로 고쳐 가며 더 나은 해법을 찾는 도구로, 이제 구글 인프라의 '핵심 구성 요소'가 됐고 차세대 TPU 칩 회로 설계에까지 쓰였다고 밝혔습니다. DNA 분석, 전력망, 재해 예측, 양자 컴퓨팅, 수학 난제에서의 성과와 구글 클라우드 고객 사례도 함께 공개했습니다.",
-    "sections": [
-      {
-        "role": "what",
-        "heading": "분야별 성과 (딥마인드 발표 기준)",
-        "paragraphs": [],
-        "bullets": [
-          "유전체: DeepConsensus 변이 탐지 오류 30% 감소, PacBio 장비 데이터 정확도 향상",
-          "전력망: GNN 모델이 실행 가능한 해를 찾는 비율 14% → 88% 이상",
-          "지구과학: 산불·홍수·토네이도 등 20개 범주 재해 위험 예측 정확도 5% 향상",
-          "양자: Willow 프로세서에서 기존 대비 오류 10배 낮은 양자 회로 제안",
-          "수학: 테런스 타오와 에르되시 문제 해결, 외판원 문제·램지 수 하한 개선",
-          "구글 인프라: TPU 설계, Spanner 쓰기 증폭 20% 감소, 소프트웨어 저장 용량 약 9% 감소"
-        ]
-      },
-      {
-        "role": "point",
-        "heading": "봐야 할 지점",
-        "paragraphs": [
-          "AI가 '더 나은 알고리즘'을 스스로 찾아 실제 시스템에 들어가는 단계로 넘어갔다는 점이 핵심입니다. 제프 딘의 표현대로 'TPU 두뇌가 다음 세대 TPU 몸을 설계하는' 순환이 시작된 셈입니다. AI를 만드는 칩을 AI가 개선하는 구조는, 효과가 쌓일수록 개발 속도를 끌어올릴 수 있습니다.",
-          "성과가 사업 쪽으로 옮겨가고 있다는 점도 봐야 합니다. 구글 클라우드는 이를 기업 고객에게 팔고 있고, 금융·반도체·신약·물류 사례를 앞세웠습니다. 다만 대부분의 수치는 구글과 협력사가 밝힌 것으로, 어떤 기준과 비교했는지는 분야마다 다릅니다."
-        ],
-        "bullets": []
-      },
-      {
-        "role": "users",
-        "heading": "누구에게 의미가 있나",
-        "paragraphs": [],
-        "bullets": [
-          "연구자: 수학·물리·생물 분야에서 알고리즘 최적화 문제를 풀 도구로 관심을 가질 만합니다. 딥마인드는 공개 갤러리에 해법 예시를 올려 두었습니다.",
-          "기업: 구글 클라우드를 통해 기업용으로 제공되며, 모델 학습·공급망·설계 최적화 같은 문제에 쓰이고 있습니다.",
-          "일반 사용자: 직접 쓰는 서비스는 아니지만, 구글 서비스를 돌리는 인프라 효율에 이미 반영돼 있다는 것이 구글 설명입니다."
-        ]
-      },
-      {
-        "role": "open",
-        "heading": "확인할 것",
-        "paragraphs": [],
-        "bullets": [
-          "기업용 제공 조건과 가격은 이 글에 나오지 않습니다. 이 사이트 기록상 이후 AlphaEvolve는 구글 클라우드 고객 대상 상용 제공으로 이어졌습니다.",
-          "TPU에 들어간 회로 설계가 어떤 개선을 가져왔는지 구체적 수치는 공개되지 않았습니다."
-        ]
-      }
-    ],
-    "references": [],
-    "eventDate": "2026-05-06",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "dc6b6a949d4d",
-    "sourceType": "official",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/alphaevolve-impact/",
-    "sourcePublishedAt": "2026-05-06T10:43:49.000Z",
-    "sourceTitle": "AlphaEvolve: How our Gemini-powered coding agent is scaling impact across fields",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-09-30T08:34:06.778Z",
-    "provenance": {
-      "discoveredVia": "https://deepmind.google/blog/rss.xml",
-      "fetchMode": "rss",
-      "runId": "2026-09-30T0834",
-      "verification": "primary+secondary"
     }
   },
   {

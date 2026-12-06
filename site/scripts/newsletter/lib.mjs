@@ -36,9 +36,8 @@ export function loadStories() {
   return all.sort((a, b) => b.eventDate.localeCompare(a.eventDate) || a.priority - b.priority || a.slug.localeCompare(b.slug));
 }
 
-/** 2026-12-06부터 발행한 기사는 발행일 호, 그 전 기사는 발표일 호 (src/lib/news.ts의 issueDateOf와 같은 규칙) */
-export const ISSUE_BY_PUBLISH_FROM = "2026-12-06";
-export const issueDateOf = (s) => (s.publishedAt && s.publishedAt >= ISSUE_BY_PUBLISH_FROM ? String(s.publishedAt).slice(0, 10) : s.eventDate);
+/** 브리핑 날짜 = 원문 발표일 (src/lib/news.ts의 issueDateOf와 같은 규칙). 사이트에 올린 날짜로 묶지 않는다 */
+export const issueDateOf = (s) => s.eventDate;
 
 export function loadIssues(stories = loadStories()) {
   const map = new Map();

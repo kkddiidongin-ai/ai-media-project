@@ -462,6 +462,66 @@
     }
   },
   {
+    "id": "s-20260629-6a7542",
+    "slug": "claude-apps-gateway-bedrock-gcp",
+    "title": "'Claude apps gateway'… 아마존 베드록·구글 클라우드에서 Claude Code 사내 관리",
+    "summary": "SSO 로그인, 정책 강제, 사용자별 비용 집계, 지출 상한을 한 컨테이너에서 처리합니다.",
+    "category": "SECURITY",
+    "topics": [
+      "anthropic",
+      "claude",
+      "amazon",
+      "ai-coding",
+      "ai-security"
+    ],
+    "companies": [
+      "Anthropic",
+      "Amazon Web Services",
+      "Google Cloud"
+    ],
+    "products": [
+      "Claude Code",
+      "Claude apps gateway"
+    ],
+    "facts": [
+      "Anthropic은 Claude Code를 Amazon Bedrock과 Google Cloud에 연결하는 Claude apps gateway를 발표했습니다. 회사 SSO 로그인, 중앙 정책 강제, 역할 기반 접근, 사용자별 비용 귀속, 지출 상한을 자체 인프라의 컨테이너 하나로 처리한다고 설명했습니다.",
+      "6월 21일에는 채팅, Claude Cowork, Claude Code를 포함한 Claude 데스크톱 앱 전체를 AWS, Google Cloud, Microsoft Foundry 추론으로 배포하는 기능을 베타로 냈습니다."
+    ],
+    "whyItMatters": "클라우드 계약이 있는 대기업이 Claude를 쓰면서도 보안팀 기준(로그인·권한·비용)을 지킬 수 있게 했습니다.",
+    "whatChanges": "회사가 AWS나 구글 클라우드를 쓴다면, 그 계정 안에서 Claude Code를 직원에게 배포하고 사용자별 비용을 볼 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [
+      {
+        "candidateId": "5fb777c3ecaa",
+        "sourceType": "official",
+        "sourceName": "Claude (claude.com blog)",
+        "sourceUrl": "https://claude.com/blog/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry",
+        "sourcePublishedAt": "2026-06-21T15:00:00.000Z",
+        "sourceTitle": "Claude Desktop on AWS, Google Cloud, and Microsoft Foundry | Claude by Anthropic"
+      }
+    ],
+    "editorialDepth": "standard",
+    "eventDate": "2026-06-29",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "6a754216c07a",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/introducing-the-claude-apps-gateway",
+    "sourcePublishedAt": "2026-06-28T15:00:00.000Z",
+    "sourceTitle": "Introducing the Claude apps gateway for Amazon Bedrock and Google Cloud | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary+secondary"
+    }
+  },
+  {
     "id": "s-20260629-78f907",
     "slug": "claude-microsoft-foundry-ga",
     "title": "Claude, 마이크로소프트 Foundry에서 정식 제공… 애저 GB300에서 실행",
@@ -613,66 +673,6 @@
       "fetchMode": "rss-paged",
       "runId": "2026-09-30T0834",
       "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260628-6a7542",
-    "slug": "claude-apps-gateway-bedrock-gcp",
-    "title": "'Claude apps gateway'… 아마존 베드록·구글 클라우드에서 Claude Code 사내 관리",
-    "summary": "SSO 로그인, 정책 강제, 사용자별 비용 집계, 지출 상한을 한 컨테이너에서 처리합니다.",
-    "category": "SECURITY",
-    "topics": [
-      "anthropic",
-      "claude",
-      "amazon",
-      "ai-coding",
-      "ai-security"
-    ],
-    "companies": [
-      "Anthropic",
-      "Amazon Web Services",
-      "Google Cloud"
-    ],
-    "products": [
-      "Claude Code",
-      "Claude apps gateway"
-    ],
-    "facts": [
-      "Anthropic은 Claude Code를 Amazon Bedrock과 Google Cloud에 연결하는 Claude apps gateway를 발표했습니다. 회사 SSO 로그인, 중앙 정책 강제, 역할 기반 접근, 사용자별 비용 귀속, 지출 상한을 자체 인프라의 컨테이너 하나로 처리한다고 설명했습니다.",
-      "6월 21일에는 채팅, Claude Cowork, Claude Code를 포함한 Claude 데스크톱 앱 전체를 AWS, Google Cloud, Microsoft Foundry 추론으로 배포하는 기능을 베타로 냈습니다."
-    ],
-    "whyItMatters": "클라우드 계약이 있는 대기업이 Claude를 쓰면서도 보안팀 기준(로그인·권한·비용)을 지킬 수 있게 했습니다.",
-    "whatChanges": "회사가 AWS나 구글 클라우드를 쓴다면, 그 계정 안에서 Claude Code를 직원에게 배포하고 사용자별 비용을 볼 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [
-      {
-        "candidateId": "5fb777c3ecaa",
-        "sourceType": "official",
-        "sourceName": "Claude (claude.com blog)",
-        "sourceUrl": "https://claude.com/blog/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry",
-        "sourcePublishedAt": "2026-06-21T15:00:00.000Z",
-        "sourceTitle": "Claude Desktop on AWS, Google Cloud, and Microsoft Foundry | Claude by Anthropic"
-      }
-    ],
-    "editorialDepth": "standard",
-    "eventDate": "2026-06-28",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "6a754216c07a",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/introducing-the-claude-apps-gateway",
-    "sourcePublishedAt": "2026-06-28T15:00:00.000Z",
-    "sourceTitle": "Introducing the Claude apps gateway for Amazon Bedrock and Google Cloud | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary+secondary"
     }
   },
   {
@@ -1881,6 +1881,117 @@
     }
   },
   {
+    "id": "s-20260617-614380",
+    "slug": "claude-design-on-brand-daily-work",
+    "title": "Claude Design, 디자인 시스템 유지·캔버스 직접 편집·Claude Code 연동",
+    "summary": "4월 공개한 Claude Design이 데스크톱 앱 사이드바로 들어왔습니다.",
+    "category": "IMAGE",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-image"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Design",
+      "Claude Code"
+    ],
+    "facts": [
+      "Claude Design이 여러 프로젝트에서 사용자의 디자인 시스템을 지키고, Claude Code와 연동되며, 캔버스에서 직접 편집하고, 더 많은 도구와 연결되도록 업데이트됐습니다. Claude 데스크톱 앱 사이드바와 claude.ai/design에서 쓸 수 있습니다.",
+      "다음 날 Claude Code는 진행 중인 작업을 세션 맥락 전체로 만든 인터랙티브 아티팩트로 미리 보고 팀과 공유하는 기능을 추가했습니다."
+    ],
+    "whyItMatters": "디자인 시안과 코드 사이를 오가는 작업이 한 도구 안으로 들어왔습니다. 구글 Stitch와 경쟁하는 영역입니다.",
+    "whatChanges": "회사 브랜드 색·글꼴을 한 번 등록하면 이후 시안이 그 기준을 따르도록 할 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [
+      {
+        "candidateId": "6cd28c156a1c",
+        "sourceType": "official",
+        "sourceName": "Claude (claude.com blog)",
+        "sourceUrl": "https://claude.com/blog/artifacts-in-claude-code",
+        "sourcePublishedAt": "2026-06-17T15:00:00.000Z",
+        "sourceTitle": "Claude Code now supports artifacts | Claude by Anthropic"
+      }
+    ],
+    "editorialDepth": "standard",
+    "eventDate": "2026-06-17",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "614380d82112",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/claude-design-stays-on-brand-for-daily-work",
+    "sourcePublishedAt": "2026-06-16T15:00:00.000Z",
+    "sourceTitle": "Claude Design now stays on brand for daily work | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary+secondary"
+    }
+  },
+  {
+    "id": "s-20260617-5d4106",
+    "slug": "claude-platform-workload-identity-federation",
+    "title": "Claude 플랫폼, 고정 API 키 대신 'WIF' 단기 인증 정식 지원",
+    "summary": "유출 위험이 큰 API 키를 요청 때마다 발급되는 짧은 인증으로 바꿉니다.",
+    "category": "SECURITY",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-security"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Platform"
+    ],
+    "facts": [
+      "Claude 플랫폼에서 Workload Identity Federation(WIF)이 정식 제공됐습니다. 고정 API 키 대신 요청 시점에 발급되는 짧은 수명의 범위 제한 자격 증명을 쓰며, OIDC 호환 신원 제공자와 모든 Claude API 엔드포인트를 지원합니다.",
+      "6월 17일에는 관리자가 Okta를 시작으로 신원 제공자를 통해 조직 전체에 MCP 커넥터를 배포하는 기능도 발표했습니다."
+    ],
+    "whyItMatters": "API 키 유출은 AI 서비스 비용 폭탄과 데이터 유출의 흔한 원인입니다.",
+    "whatChanges": "Claude API를 쓰는 회사는 코드에 박힌 API 키를 WIF로 바꿔 유출 위험을 줄일 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [
+      {
+        "candidateId": "dc1d0bbed1ef",
+        "sourceType": "official",
+        "sourceName": "Claude (claude.com blog)",
+        "sourceUrl": "https://claude.com/blog/enterprise-managed-auth",
+        "sourcePublishedAt": "2026-06-17T15:00:00.000Z",
+        "sourceTitle": "Centrally manage authorization for MCP connectors  | Claude by Anthropic"
+      }
+    ],
+    "editorialDepth": "standard",
+    "eventDate": "2026-06-17",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "5d4106fa20ae",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/workload-identity-federation",
+    "sourcePublishedAt": "2026-06-16T15:00:00.000Z",
+    "sourceTitle": "Workload Identity Federation (WIF) is now generally available on the Claude Platform. | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary+secondary"
+    }
+  },
+  {
     "id": "s-20260617-536c04",
     "slug": "copilot-individual-signups-reopen",
     "title": "GitHub Copilot 개인 요금제 가입 재개… 무료·학생은 '자동 모델 선택'만",
@@ -2231,117 +2342,6 @@
       "fetchMode": "rss-paged",
       "runId": "2026-10-01T0629",
       "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260616-614380",
-    "slug": "claude-design-on-brand-daily-work",
-    "title": "Claude Design, 디자인 시스템 유지·캔버스 직접 편집·Claude Code 연동",
-    "summary": "4월 공개한 Claude Design이 데스크톱 앱 사이드바로 들어왔습니다.",
-    "category": "IMAGE",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-image"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude Design",
-      "Claude Code"
-    ],
-    "facts": [
-      "Claude Design이 여러 프로젝트에서 사용자의 디자인 시스템을 지키고, Claude Code와 연동되며, 캔버스에서 직접 편집하고, 더 많은 도구와 연결되도록 업데이트됐습니다. Claude 데스크톱 앱 사이드바와 claude.ai/design에서 쓸 수 있습니다.",
-      "다음 날 Claude Code는 진행 중인 작업을 세션 맥락 전체로 만든 인터랙티브 아티팩트로 미리 보고 팀과 공유하는 기능을 추가했습니다."
-    ],
-    "whyItMatters": "디자인 시안과 코드 사이를 오가는 작업이 한 도구 안으로 들어왔습니다. 구글 Stitch와 경쟁하는 영역입니다.",
-    "whatChanges": "회사 브랜드 색·글꼴을 한 번 등록하면 이후 시안이 그 기준을 따르도록 할 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [
-      {
-        "candidateId": "6cd28c156a1c",
-        "sourceType": "official",
-        "sourceName": "Claude (claude.com blog)",
-        "sourceUrl": "https://claude.com/blog/artifacts-in-claude-code",
-        "sourcePublishedAt": "2026-06-17T15:00:00.000Z",
-        "sourceTitle": "Claude Code now supports artifacts | Claude by Anthropic"
-      }
-    ],
-    "editorialDepth": "standard",
-    "eventDate": "2026-06-16",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "614380d82112",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/claude-design-stays-on-brand-for-daily-work",
-    "sourcePublishedAt": "2026-06-16T15:00:00.000Z",
-    "sourceTitle": "Claude Design now stays on brand for daily work | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary+secondary"
-    }
-  },
-  {
-    "id": "s-20260616-5d4106",
-    "slug": "claude-platform-workload-identity-federation",
-    "title": "Claude 플랫폼, 고정 API 키 대신 'WIF' 단기 인증 정식 지원",
-    "summary": "유출 위험이 큰 API 키를 요청 때마다 발급되는 짧은 인증으로 바꿉니다.",
-    "category": "SECURITY",
-    "topics": [
-      "anthropic",
-      "claude",
-      "ai-security"
-    ],
-    "companies": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude Platform"
-    ],
-    "facts": [
-      "Claude 플랫폼에서 Workload Identity Federation(WIF)이 정식 제공됐습니다. 고정 API 키 대신 요청 시점에 발급되는 짧은 수명의 범위 제한 자격 증명을 쓰며, OIDC 호환 신원 제공자와 모든 Claude API 엔드포인트를 지원합니다.",
-      "6월 17일에는 관리자가 Okta를 시작으로 신원 제공자를 통해 조직 전체에 MCP 커넥터를 배포하는 기능도 발표했습니다."
-    ],
-    "whyItMatters": "API 키 유출은 AI 서비스 비용 폭탄과 데이터 유출의 흔한 원인입니다.",
-    "whatChanges": "Claude API를 쓰는 회사는 코드에 박힌 API 키를 WIF로 바꿔 유출 위험을 줄일 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [
-      {
-        "candidateId": "dc1d0bbed1ef",
-        "sourceType": "official",
-        "sourceName": "Claude (claude.com blog)",
-        "sourceUrl": "https://claude.com/blog/enterprise-managed-auth",
-        "sourcePublishedAt": "2026-06-17T15:00:00.000Z",
-        "sourceTitle": "Centrally manage authorization for MCP connectors  | Claude by Anthropic"
-      }
-    ],
-    "editorialDepth": "standard",
-    "eventDate": "2026-06-16",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "5d4106fa20ae",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/workload-identity-federation",
-    "sourcePublishedAt": "2026-06-16T15:00:00.000Z",
-    "sourceTitle": "Workload Identity Federation (WIF) is now generally available on the Claude Platform. | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary+secondary"
     }
   },
   {
@@ -2961,6 +2961,50 @@
     }
   },
   {
+    "id": "s-20260611-ac6a14",
+    "slug": "deepmind-multi-agent-safety-10m",
+    "title": "구글 딥마인드, '멀티 에이전트 AI 안전' 연구에 1천만 달러 공모",
+    "summary": "여러 AI 에이전트가 상호작용할 때 생기는 위험을 연구합니다.",
+    "category": "SECURITY",
+    "topics": [
+      "google",
+      "ai-security",
+      "ai-agent",
+      "ai-research"
+    ],
+    "companies": [
+      "Google DeepMind"
+    ],
+    "products": [],
+    "facts": [
+      "Google DeepMind와 협력 기관들이 멀티 에이전트 안전 연구를 위한 1천만 달러 규모 연구비 공모를 발표했습니다."
+    ],
+    "whyItMatters": "에이전트끼리 협상·거래하는 시대가 오면, AI 하나의 안전만으로는 부족합니다. 아직 연구가 적은 분야입니다.",
+    "whatChanges": "AI 안전 연구자라면 공모 조건을 확인해 볼 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [],
+    "editorialDepth": "short",
+    "eventDate": "2026-06-11",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-01",
+    "candidateId": "ac6a14e89557",
+    "sourceType": "official",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/",
+    "sourcePublishedAt": "2026-06-10T10:21:19.000Z",
+    "sourceTitle": "Investing in multi-agent AI safety research",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-09-30T08:34:06.778Z",
+    "provenance": {
+      "discoveredVia": "https://deepmind.google/blog/rss.xml",
+      "fetchMode": "rss",
+      "runId": "2026-09-30T0834",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260611-4ef4e4",
     "slug": "dxc-tcs-claude-regulated-industries",
     "title": "DXC·TCS, 규제 산업용 Claude 도입… TCS는 56개국 직원 5만 명에",
@@ -3157,50 +3201,6 @@
     "collectedAt": "2026-09-30T08:34:06.778Z",
     "provenance": {
       "discoveredVia": "https://openai.com/news/rss.xml",
-      "fetchMode": "rss",
-      "runId": "2026-09-30T0834",
-      "verification": "primary-official"
-    }
-  },
-  {
-    "id": "s-20260610-ac6a14",
-    "slug": "deepmind-multi-agent-safety-10m",
-    "title": "구글 딥마인드, '멀티 에이전트 AI 안전' 연구에 1천만 달러 공모",
-    "summary": "여러 AI 에이전트가 상호작용할 때 생기는 위험을 연구합니다.",
-    "category": "SECURITY",
-    "topics": [
-      "google",
-      "ai-security",
-      "ai-agent",
-      "ai-research"
-    ],
-    "companies": [
-      "Google DeepMind"
-    ],
-    "products": [],
-    "facts": [
-      "Google DeepMind와 협력 기관들이 멀티 에이전트 안전 연구를 위한 1천만 달러 규모 연구비 공모를 발표했습니다."
-    ],
-    "whyItMatters": "에이전트끼리 협상·거래하는 시대가 오면, AI 하나의 안전만으로는 부족합니다. 아직 연구가 적은 분야입니다.",
-    "whatChanges": "AI 안전 연구자라면 공모 조건을 확인해 볼 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [],
-    "editorialDepth": "short",
-    "eventDate": "2026-06-10",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-01",
-    "candidateId": "ac6a14e89557",
-    "sourceType": "official",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/",
-    "sourcePublishedAt": "2026-06-10T10:21:19.000Z",
-    "sourceTitle": "Investing in multi-agent AI safety research",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-09-30T08:34:06.778Z",
-    "provenance": {
-      "discoveredVia": "https://deepmind.google/blog/rss.xml",
       "fetchMode": "rss",
       "runId": "2026-09-30T0834",
       "verification": "primary-official"
@@ -3795,6 +3795,54 @@
     }
   },
   {
+    "id": "s-20260608-a9ddc3",
+    "slug": "claude-apple-foundation-models-swift",
+    "title": "애플 Foundation Models 프레임워크와 Claude 연결하는 Swift 패키지",
+    "summary": "기기 안 모델이 어려운 추론을 Claude에 넘기도록 합니다.",
+    "category": "AI_CODING",
+    "topics": [
+      "anthropic",
+      "claude",
+      "apple"
+    ],
+    "companies": [
+      "Anthropic",
+      "Apple"
+    ],
+    "products": [
+      "Claude",
+      "Foundation Models framework"
+    ],
+    "facts": [
+      "Anthropic이 공개한 Swift 패키지로, 기기 안 모델이 처리하기 어려운 복잡한 추론을 Claude로 넘길 수 있습니다.",
+      "Claude의 답은 타입이 지정된 Swift 출력으로 받습니다."
+    ],
+    "whyItMatters": "아이폰 앱 개발자가 '가벼운 일은 기기 안에서, 어려운 일은 Claude로' 나누는 구조를 쉽게 만들 수 있게 됐습니다. 같은 주 애플 Private Cloud Compute 확장 발표가 있었습니다.",
+    "whatChanges": "iOS 앱 개발자는 개인정보가 적은 작업만 Claude로 보내는 하이브리드 구조를 설계해 볼 수 있습니다.",
+    "priority": 3,
+    "secondarySources": [],
+    "editorialDepth": "short",
+    "eventDate": "2026-06-08",
+    "publishedAt": "2026-10-01",
+    "updatedAt": "2026-10-05",
+    "candidateId": "a9ddc31e6892",
+    "sourceType": "official",
+    "sourceName": "Claude (claude.com blog)",
+    "sourceUrl": "https://claude.com/blog/claude-for-foundation-models",
+    "sourcePublishedAt": "2026-06-07T15:00:00.000Z",
+    "sourceTitle": "Claude support for Apple's Foundation Models framework | Claude by Anthropic",
+    "contentType": "NEWS",
+    "status": "published",
+    "backfilled": true,
+    "collectedAt": "2026-10-01T05:15:49.582Z",
+    "provenance": {
+      "discoveredVia": "https://claude.com/sitemap.xml",
+      "fetchMode": "sitemap-meta",
+      "runId": "2026-10-01T0515",
+      "verification": "primary-official"
+    }
+  },
+  {
     "id": "s-20260608-752b4b",
     "slug": "notebooklm-agentic-research-upgrade",
     "title": "NotebookLM, 에이전트 기능·고급 추론으로 복잡한 리서치 지원",
@@ -3891,54 +3939,6 @@
       "fetchMode": "rss",
       "runId": "2026-09-30T0834",
       "verification": "primary+secondary"
-    }
-  },
-  {
-    "id": "s-20260607-a9ddc3",
-    "slug": "claude-apple-foundation-models-swift",
-    "title": "애플 Foundation Models 프레임워크와 Claude 연결하는 Swift 패키지",
-    "summary": "기기 안 모델이 어려운 추론을 Claude에 넘기도록 합니다.",
-    "category": "AI_CODING",
-    "topics": [
-      "anthropic",
-      "claude",
-      "apple"
-    ],
-    "companies": [
-      "Anthropic",
-      "Apple"
-    ],
-    "products": [
-      "Claude",
-      "Foundation Models framework"
-    ],
-    "facts": [
-      "Anthropic이 공개한 Swift 패키지로, 기기 안 모델이 처리하기 어려운 복잡한 추론을 Claude로 넘길 수 있습니다.",
-      "Claude의 답은 타입이 지정된 Swift 출력으로 받습니다."
-    ],
-    "whyItMatters": "아이폰 앱 개발자가 '가벼운 일은 기기 안에서, 어려운 일은 Claude로' 나누는 구조를 쉽게 만들 수 있게 됐습니다. 같은 주 애플 Private Cloud Compute 확장 발표가 있었습니다.",
-    "whatChanges": "iOS 앱 개발자는 개인정보가 적은 작업만 Claude로 보내는 하이브리드 구조를 설계해 볼 수 있습니다.",
-    "priority": 3,
-    "secondarySources": [],
-    "editorialDepth": "short",
-    "eventDate": "2026-06-07",
-    "publishedAt": "2026-10-01",
-    "updatedAt": "2026-10-05",
-    "candidateId": "a9ddc31e6892",
-    "sourceType": "official",
-    "sourceName": "Claude (claude.com blog)",
-    "sourceUrl": "https://claude.com/blog/claude-for-foundation-models",
-    "sourcePublishedAt": "2026-06-07T15:00:00.000Z",
-    "sourceTitle": "Claude support for Apple's Foundation Models framework | Claude by Anthropic",
-    "contentType": "NEWS",
-    "status": "published",
-    "backfilled": true,
-    "collectedAt": "2026-10-01T05:15:49.582Z",
-    "provenance": {
-      "discoveredVia": "https://claude.com/sitemap.xml",
-      "fetchMode": "sitemap-meta",
-      "runId": "2026-10-01T0515",
-      "verification": "primary-official"
     }
   },
   {

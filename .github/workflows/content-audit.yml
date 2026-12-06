@@ -1,0 +1,57 @@
+# AI마중 기사 날짜 검수 — 수동 실행
+#
+# 모든 기사의 원문 페이지를 한 번씩 열어 게시일을 읽고, 사이트의 발표일(eventDate)과 비교한다.
+# 기사 데이터는 바꾸지 않는다. 결과(date-audit.json · .md)는 automation/content-audit-<실행번호> 브랜치에만 남긴다 (master에 쓰지 않음).
+
+name: AI마중 기사 날짜 검수
+
+on:
+  # audit/* 브랜치를 올리면 그 브랜치의 기사 데이터로 바로 검수 (수정안 확인용)
+  push:
+    branches: ["audit/**"]
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "일부 기사만 (slug를 쉼표로, 비우면 전체)"
+        required: false
+        type: string
+
+permissions:
+  contents: write # automation/content-audit-* 브랜치에만 push
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Audit source dates
+        env:
+          ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.only || '' }}
+        run: |
+          if [ -n "$ONLY" ]; then
+            printf '%s' "$ONLY" | grep -Eq '^[a-z0-9-]+(,[a-z0-9-]+)*$' || { echo "only 형식 오류"; exit 1; }
+            node scripts/qa/audit-source-dates.mjs --only "$ONLY"
+          else
+            node scripts/qa/audit-source-dates.mjs
+          fi
+
+      - name: Save report (branch)
+        run: |
+          set -euo pipefail
+          B="automation/content-audit-${{ github.run_id }}"
+          git config user.name "aimajung-audit[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$B"
+          git add -f ingest/log/date-audit.json ingest/log/date-audit.md
+          git commit -m "chore(audit): 기사 날짜 검수 결과"
+          git push origin "HEAD:refs/heads/$B"
+          cat ingest/log/date-audit.md | head -60 >> "$GITHUB_STEP_SUMMARY"
