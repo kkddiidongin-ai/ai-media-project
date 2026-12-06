@@ -36,11 +36,16 @@ export function loadStories() {
   return all.sort((a, b) => b.eventDate.localeCompare(a.eventDate) || a.priority - b.priority || a.slug.localeCompare(b.slug));
 }
 
+/** 2026-12-06부터 발행한 기사는 발행일 호, 그 전 기사는 발표일 호 (src/lib/news.ts의 issueDateOf와 같은 규칙) */
+export const ISSUE_BY_PUBLISH_FROM = "2026-12-06";
+export const issueDateOf = (s) => (s.publishedAt && s.publishedAt >= ISSUE_BY_PUBLISH_FROM ? String(s.publishedAt).slice(0, 10) : s.eventDate);
+
 export function loadIssues(stories = loadStories()) {
   const map = new Map();
   for (const s of stories) {
-    if (!map.has(s.eventDate)) map.set(s.eventDate, []);
-    map.get(s.eventDate).push(s);
+    const d = issueDateOf(s);
+    if (!map.has(d)) map.set(d, []);
+    map.get(d).push(s);
   }
   return [...map.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([date, list]) => ({ date, stories: list }));
 }
@@ -96,7 +101,7 @@ export function composeIssue(issue, allStories) {
   const inIssue = new Set(issue.stories.map((s) => s.slug));
   const topics = new Set(main.topics);
   const related = allStories
-    .filter((s) => !inIssue.has(s.slug) && s.eventDate < issue.date && s.topics.some((t) => topics.has(t)))
+    .filter((s) => !inIssue.has(s.slug) && issueDateOf(s) < issue.date && s.topics.some((t) => topics.has(t)))
     .slice(0, RELATED_MAX);
   return { main, today, more, moreHidden, checked, point, related };
 }
@@ -199,7 +204,7 @@ export function buildEditionModel(edition, opts) {
   const get = (slug) => {
     const s = bySlug.get(slug);
     if (!s) throw new Error(`편집 호 ${edition.id}: 없는 기사 ${slug}`);
-    if (edition.webIssueDate && s.eventDate !== edition.webIssueDate) throw new Error(`편집 호 ${edition.id}: ${slug}는 ${edition.webIssueDate} 호 기사가 아님`);
+    if (edition.webIssueDate && issueDateOf(s) !== edition.webIssueDate) throw new Error(`편집 호 ${edition.id}: ${slug}는 ${edition.webIssueDate} 호 기사가 아님`);
     return s;
   };
   const main = get(edition.main.slug);

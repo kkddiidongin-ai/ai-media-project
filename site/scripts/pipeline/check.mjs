@@ -352,19 +352,19 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
     eq(providers.GEMINI_DEFAULT_MODEL, "gemini-3.8-flash");
   });
 
-  await t("7.3-4 하루 예산 8회 — 실패한 요청도 셈, 9번째는 호출 없이 중단, 다음 날(태평양 시간) 새로 셈", async () => {
+  await t("7.3-4 하루 예산 24회 — 실패한 요청도 셈, 25번째는 호출 없이 중단, 다음 날(태평양 시간) 새로 셈", async () => {
     const clock = fakeClock();
     const state = {};
     let n = 0;
     const f = async () => (++n % 2 ? new Response("{}", { status: 500 }) : okReply());
     const res = [];
-    for (let i = 0; i < 10; i++) res.push((await providers.generateArticle(cand, ev, gctx({ state, fetch: f, clock }))).status);
-    eq(n, 8, "요청 수");
-    eq(state.calls, 8);
-    eq(res.slice(8), ["skipped", "skipped"]);
-    ok(res.slice(0, 8).includes("failed"), "실패도 예산에 포함");
-    // 설정으로 늘려도 8회를 넘지 않음
-    eq(G.checkGeminiBudget({ day: G.pacificDay(clock.now()), calls: 8 }, { now: clock.now(), maxPerDay: 200 }).ok, false);
+    for (let i = 0; i < 26; i++) res.push((await providers.generateArticle(cand, ev, gctx({ state, fetch: f, clock }))).status);
+    eq(n, 24, "요청 수");
+    eq(state.calls, 24);
+    eq(res.slice(24), ["skipped", "skipped"]);
+    ok(res.slice(0, 24).includes("failed"), "실패도 예산에 포함");
+    // 설정으로 늘려도 24회를 넘지 않음
+    eq(G.checkGeminiBudget({ day: G.pacificDay(clock.now()), calls: 24 }, { now: clock.now(), maxPerDay: 200 }).ok, false);
     clock.advance(24 * 3600 * 1000);
     eq(G.checkGeminiBudget(state, { now: clock.now() }).ok, true, "다음 날");
   });
@@ -428,14 +428,14 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
     let calls1 = 0;
     await runDaily({ ...o, fetch: async () => (calls1++, new Response("{}", { status: 500 })) });
     eq(loadQueue(o.queueFile).gemini.calls, calls1, "기록된 사용량 = 실제 요청 수");
-    ok(calls1 >= 1 && calls1 <= 6, `1차 실행 ${calls1}`);
+    ok(calls1 >= 1 && calls1 <= 12, `1차 실행 ${calls1}`);
     let calls2 = 0;
     await runDaily({ ...o, out: o.out + "-2", fetch: async () => (calls2++, new Response("{}", { status: 500 })) });
-    ok(calls1 + calls2 <= 8, `두 실행 합계 ${calls1 + calls2} ≤ 8`);
+    ok(calls1 + calls2 <= 24, `두 실행 합계 ${calls1 + calls2} ≤ 24`);
     eq(loadQueue(o.queueFile).gemini.calls, calls1 + calls2);
   });
 
-  await t("7.3-10 정기(none)·수동 free-draft 여러 번이 같은 기록을 쓰면 하루 8회를 넘지 않음 · 태평양 자정에 새로 셈", async () => {
+  await t("7.3-10 정기(none)·수동 free-draft 여러 번이 같은 기록을 쓰면 하루 24회를 넘지 않음 · 태평양 자정에 새로 셈", async () => {
     eq([G.pacificDay(Date.parse("2026-10-29T06:59:59Z")), G.pacificDay(Date.parse("2026-10-29T07:00:00Z"))], ["2026-10-28", "2026-10-29"], "PDT 자정");
     eq([G.pacificDay(Date.parse("2026-11-02T07:59:59Z")), G.pacificDay(Date.parse("2026-11-02T08:00:00Z"))], ["2026-11-01", "2026-11-02"], "PST 자정");
     WEB.set("https://fx-gr.test/feed.xml", { body: rss(announcements("fx-gr", 6)), type: "application/rss+xml" });
@@ -447,19 +447,19 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
     // 정기 실행 (DAILY_FREE_DRAFT_ENABLED=false → workflow가 provider none, 키 없음)
     await runDaily({ ...o, out: o.out + "-s", env: ENV({ DAILY_MODE: "shadow", DAILY_LLM_PROVIDER: "none" }), fetch: f });
     eq(n, 0, "정기 실행 호출 0");
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < 6; i++) {
       // 수동 실행마다 처리 기록을 지워 같은 후보를 다시 원고 대상으로 만든다 (최악의 경우)
       fs.rmSync(o.processedFile, { force: true });
       const q = loadQueue(o.queueFile);
       fs.writeFileSync(o.queueFile, JSON.stringify({ ...q, items: {} }));
       await runDaily({ ...o, out: `${o.out}-m${i}`, env: gem, fetch: f, existing: EMPTY() });
     }
-    eq(n, 8, "수동 4번 합계");
-    eq(loadQueue(o.queueFile).gemini.calls, 8);
+    eq(n, 24, "수동 6번 합계");
+    eq(loadQueue(o.queueFile).gemini.calls, 24);
     clock.advance(24 * 3600 * 1000);
     fs.rmSync(o.processedFile, { force: true });
     await runDaily({ ...o, out: `${o.out}-next`, env: gem, fetch: f, existing: EMPTY() });
-    ok(n > 8 && n <= 14, `다음 날 새 예산 (${n - 8}회)`);
+    ok(n > 24 && n <= 36, `다음 날 새 예산 (${n - 24}회)`);
   });
 
   await t("7.3-11 GitHub Actions에서는 유료 Anthropic 호출 0 (키가 있어도)", async () => {
@@ -479,6 +479,11 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
     const r = pub.publishApproved({ doc, approvedBy: "auto-bot", mode: "auto", allowAuto: true, env: { AUTO_PUBLISH_AI_DRAFTS: "" }, runId: "t", runStep: () => ({ ok: true, out: "" }), publicationsFile: path.join(tmp, `pub-${rid()}.json`) });
     eq([r.ok, r.stage], [false, "approval"]);
     ok(/자동 발행 불가/.test(r.problems[0]), r.problems[0]);
+  });
+
+  await t("2026-12 글꼴 내려받기 실패 판별", async () => {
+    ok(pub.FONT_FETCH_FAIL.test("at <unknown> ([next]/internal/font/google/noto_sans_kr_af5e616f.module.css:3946:8)"), "next font 오류를 글꼴 실패로 봄");
+    ok(!pub.FONT_FETCH_FAIL.test("Type error: Property 'x' does not exist"), "타입 오류는 재시도 대상 아님");
   });
 
   await t("2026-12 AUTO_PUBLISH_AI_DRAFTS=true면 Gemini 원고도 승인 단계를 통과 (QA 통과분만)", async () => {

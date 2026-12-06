@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { categoryLabels, sourceTypeLabels, verificationLabels } from "@/config/labels";
 import { formatDate, hostOf, issueHref, storyHref, topicHref } from "@/lib/format";
-import { getTopic, type Story, type StorySection } from "@/lib/news";
+import { getTopic, issueDateOf, type Story, type StorySection } from "@/lib/news";
 import { SaveButton } from "./SaveButton";
 
 /** CATEGORY 표시 (작은 영문 대문자 + 한글) */
@@ -281,8 +281,8 @@ export function StoryBody({
 
       <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
         <TopicChips slugs={s.topics} tone="paper" />
-        <Link href={issueHref(s.eventDate)} className="text-[12.5px] font-semibold text-muted hover:text-ink">
-          {formatDate(s.eventDate)} 뉴스레터 →
+        <Link href={issueHref(issueDateOf(s))} className="text-[12.5px] font-semibold text-muted hover:text-ink">
+          {formatDate(issueDateOf(s))} 브리핑 →
         </Link>
       </div>
     </article>

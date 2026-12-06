@@ -27,7 +27,7 @@ export default function NewslettersPage() {
   return (
     <Wrap>
       <PageHead kicker="날짜별 AI 브리핑" title="뉴스레터">
-        <p>AI 회사들의 공식 발표를 발표일 기준으로 묶었습니다. 사건이 없는 날은 발행하지 않아 날짜가 건너뛸 수 있습니다.</p>
+        <p>AI 회사들의 공식 발표를 날짜별 브리핑으로 묶었습니다. 2026년 12월 6일부터는 발행한 날 기준, 그 전은 발표일 기준입니다. 소식이 없는 날은 건너뛸 수 있습니다.</p>
         <p className="mt-1 font-mono text-[12.5px]">
           {formatDate(issues.at(-1)?.date)} ~ {formatDate(issues[0]?.date)} · {issues.length}호 · {total}건
         </p>

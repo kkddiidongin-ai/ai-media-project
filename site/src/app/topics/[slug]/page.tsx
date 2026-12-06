@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { StoryRow } from "@/components/news/Story";
 import { DarkCard, EmptyState, PageHead, SectionLabel, Wrap } from "@/components/ui";
 import { topicKindLabels } from "@/config/labels";
-import { getCardnews, getCharts, getTopic, getTopics, keyChanges, relatedTopics, starterStories, storiesForTopic } from "@/lib/news";
+import { getCardnews, getCharts, getTopic, getTopics, issueDateOf, keyChanges, relatedTopics, starterStories, storiesForTopic } from "@/lib/news";
 import { cardHref, chartHref, formatDate, formatMonth, issueHref, storyHref, topicHref } from "@/lib/format";
 import { pageMetadata } from "@/lib/seo";
 
@@ -39,7 +39,7 @@ export default async function TopicPage({ params }: PageProps<"/topics/[slug]">)
     if (!months.has(k)) months.set(k, []);
     months.get(k)!.push(s);
   }
-  const issueDates = [...new Set(stories.map((s) => s.eventDate))].slice(0, 8);
+  const issueDates = [...new Set(stories.map((s) => issueDateOf(s)))].sort((a, b) => b.localeCompare(a)).slice(0, 8);
   const charts = getCharts().filter((c) => c.topics.includes(slug));
   const cards = getCardnews().filter((c) => c.topics.includes(slug));
   const changes = keyChanges(slug);

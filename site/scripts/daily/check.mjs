@@ -280,7 +280,7 @@ await t("비용 상한: 환경변수로 HARD_CAPS를 넘길 수 없음", async (
   eq([l.maxPublishPerDay, l.maxLlmCalls, l.llmRetries, l.maxEvidenceFetches], [999, 200, 2, 200]);
   eq(lib.loadLimits({ DAILY_MAX_PUBLISH: "5000", DAILY_MAX_EVIDENCE_FETCHES: "5000" }).maxEvidenceFetches, 200, "근거 확인 배치 하드 상한");
   const d = lib.loadLimits({});
-  eq([d.maxPublishPerDay, d.maxEvidenceFetches, d.maxLlmCalls, d.windowDays], [0, 40, 6, 3], "기본값 (0 = 발행 추천 상한 없음, 72시간 재확인)");
+  eq([d.maxPublishPerDay, d.maxEvidenceFetches, d.maxLlmCalls, d.windowDays], [0, 40, 12, 3], "기본값 (0 = 발행 추천 상한 없음, 72시간 재확인)");
   eq(lib.loadLimits({ DAILY_MAX_CANDIDATES: "2" }).maxPublishPerDay, 2, "7.1 이름 호환");
 });
 
@@ -521,7 +521,7 @@ await t("백테스트 평가: 발표 전 NOT_YET · 이미 사람 발행 DUP_OK/
 // ---------- 6-4) 2026-10-11 Hotfix 회귀 ----------
 await t("회귀 2026-10-11: GitHub이 없는 Variable을 빈 문자열로 넘겨도 상한은 기본값 (0이 되지 않음)", async () => {
   const l = lib.loadLimits({ DAILY_MAX_PUBLISH: "", DAILY_MAX_EVIDENCE_FETCHES: "", DAILY_MAX_LLM_CALLS: " " });
-  eq([l.maxPublishPerDay, l.maxEvidenceFetches, l.maxLlmCalls], [0, 40, 6]);
+  eq([l.maxPublishPerDay, l.maxEvidenceFetches, l.maxLlmCalls], [0, 40, 12]);
   eq(lib.loadLimits({ DAILY_MAX_PUBLISH: "abc" }).maxPublishPerDay, 0, "숫자가 아닌 값 → 기본(상한 없음)");
   eq(lib.loadLimits({ DAILY_MAX_EVIDENCE_FETCHES: "0" }).maxEvidenceFetches, 0, "명시한 0은 그대로");
   eq(lib.loadLimits({ DAILY_MAX_PUBLISH: "", DAILY_MAX_CANDIDATES: "2" }).maxPublishPerDay, 2, "빈 새 이름이면 예전 이름");
@@ -739,7 +739,7 @@ await t("편집 원고 점검·프롬프트: 기사 글의 [E4]는 발행 전 �
     else d.story[field] += " [E5]";
     ok(cd.checkDraft(d, ex).fail.some((x) => /내부 근거 표시 '\[E5\]'/.test(x)), `발행 전 점검 ${field}`);
   }
-  eq(providers.PROMPT_VERSION, "draft-v3", "프롬프트 버전 (바뀌면 예전 원고를 재사용하지 않음)");
+  eq(providers.PROMPT_VERSION, "draft-v4", "프롬프트 버전 (바뀌면 예전 원고를 재사용하지 않음)");
   ok(/"evidence" 배열에만/.test(providers.SYSTEM) && /근거 표시를 절대 쓰지 않습니다/.test(providers.SYSTEM), "근거 id는 evidence에만");
   ok(/합니다체/.test(providers.SYSTEM) && /한다체를 쓰지 않습니다/.test(providers.SYSTEM), "합니다체");
   ok(/전 세계', '글로벌', '모든 국가'/.test(providers.SYSTEM), "범위 확대 금지");
@@ -829,7 +829,7 @@ await t("초안 QA 회귀: 근거에 직접 나온 숫자(20곳이 넘는 · 1,0
   eq(qa(widgetDraft()).verdict, "PASS", "위젯 원고");
   ok(!codes(gqa(gwsDraftClean())).some((c) => c.startsWith("FAIL")), "ef48 고친 원고");
 });
-await t("프롬프트 draft-v3: 숫자 세기 금지 · 진행 상태 구분 · 제목·요약 같은 기준 · 고유명사 대조 · 의미 축소·확대 금지 (draft-v2 규칙 유지)", async () => {
+await t("프롬프트 draft-v4 (draft-v3 규칙 유지): 숫자 세기 금지 · 진행 상태 구분 · 제목·요약 같은 기준 · 고유명사 대조 · 의미 축소·확대 금지 (draft-v2 규칙 유지)", async () => {
   const S = providers.SYSTEM;
   ok(/개수를 세거나/.test(S) && /이름을 나열합니다/.test(S) && /직접 적힌 것만/.test(S), "숫자: 근거에 적힌 것만 · 세지 않음 · 이름 나열");
   ok(/발표·출시·완료/.test(S) && /계획·예정/.test(S) && /협의·검토 중/.test(S) && /하나로 묶지 않습니다/.test(S), "진행 상태 구분");

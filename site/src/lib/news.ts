@@ -241,15 +241,23 @@ export function getStories(): Story[] {
 export const getStory = (slug: string) => getStories().find((s) => s.slug === slug);
 export const storiesForTopic = (slug: string) => getStories().filter((s) => s.topics.includes(slug));
 
-// ---------- newsletter issues (사건 발생일 기준 묶음) ----------
+// ---------- newsletter issues (날짜별 브리핑 묶음) ----------
+//
+// 2026-12-06부터 발행한 기사는 '발행일'(publishedAt, 한국 날짜) 호로 묶는다 — 매일 아침 "오늘의 AI마중"이 오늘 날짜로 나가게.
+// 그 전에 발행한 기사는 예전처럼 '발표일'(eventDate) 호에 둔다 — 이미 공개된 /newsletters/<날짜>/ 주소를 바꾸지 않기 위해.
+// scripts/newsletter/lib.mjs의 issueDateOf와 같은 규칙.
+export const ISSUE_BY_PUBLISH_FROM = "2026-12-06";
+export const issueDateOf = (s: Pick<Story, "eventDate" | "publishedAt">) =>
+  s.publishedAt && s.publishedAt >= ISSUE_BY_PUBLISH_FROM ? s.publishedAt.slice(0, 10) : s.eventDate;
 
 let issueCache: Issue[] | null = null;
 export function getIssues(): Issue[] {
   if (issueCache) return issueCache;
   const map = new Map<string, Story[]>();
   for (const s of getStories()) {
-    if (!map.has(s.eventDate)) map.set(s.eventDate, []);
-    map.get(s.eventDate)!.push(s);
+    const d = issueDateOf(s);
+    if (!map.has(d)) map.set(d, []);
+    map.get(d)!.push(s);
   }
   issueCache = [...map.entries()]
     .sort((a, b) => b[0].localeCompare(a[0]))
@@ -309,7 +317,7 @@ export function getEditions(): Edition[] {
   return editionCache;
 }
 export const getEdition = (id: string) => getEditions().find((e) => e.id === id);
-export const issueOfStory = (s: Story) => getIssue(s.eventDate);
+export const issueOfStory = (s: Story) => getIssue(issueDateOf(s));
 
 // ---------- charts ----------
 

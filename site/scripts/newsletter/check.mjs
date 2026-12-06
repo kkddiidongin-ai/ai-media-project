@@ -776,6 +776,21 @@ await t("정적 산출물·저장소에 비밀값이 없음", async () => {
   eq(bad, []);
 });
 
+// ---------- 3.5) 브리핑 호 날짜: 2026-12-06부터 발행일 기준 ----------
+{
+  const { issueDateOf, loadIssues: li } = await import("./lib.mjs");
+  await t("호 날짜: 2026-12-06 이전 발행 기사는 발표일 호 (기존 주소 유지)", async () => {
+    eq(issueDateOf({ eventDate: "2026-10-13", publishedAt: "2026-10-20" }), "2026-10-13");
+  });
+  await t("호 날짜: 2026-12-06부터 발행한 기사는 발행일 호", async () => {
+    eq(issueDateOf({ eventDate: "2026-11-09", publishedAt: "2026-12-06" }), "2026-12-06");
+  });
+  await t("호 묶기: 같은 날 발행한 기사는 발표일이 달라도 한 호", async () => {
+    const is = li([{ slug: "a", eventDate: "2026-11-09", publishedAt: "2026-12-07" }, { slug: "b", eventDate: "2026-12-05", publishedAt: "2026-12-07" }, { slug: "c", eventDate: "2026-10-01", publishedAt: "2026-10-02" }]);
+    eq(is.map((i) => [i.date, i.stories.length]), [["2026-12-07", 2], ["2026-10-01", 1]]);
+  });
+}
+
 // ---------- 4) 데일리 브리핑 자동 발송: 보낼 호 고르기 (외부 호출 없음) ----------
 {
   const { pickDailyIssue, kstToday } = await import("./daily-auto.mjs");
