@@ -791,6 +791,42 @@ await t("정적 산출물·저장소에 비밀값이 없음", async () => {
   });
 }
 
+// ---------- 3.6) 데일리 브리핑 메일 (2026-12 개편) ----------
+{
+  const D = await import("./daily-email.mjs");
+  const L = await import("./lib.mjs");
+  const cfg = await L.loadConfig();
+  const st = L.loadStories();
+  const is = L.loadIssues(st);
+  await t("데일리 메일: 기사 데이터에 없는 문장을 만들지 않음 (본문 단락 = 요약·사실·왜 중요한가·그래서 나한테는)", async () => {
+    const m = D.renderDailyEmail(is[0], { mode: "test", allStories: st, config: cfg, today: is[0].date });
+    for (const s of is[0].stories.slice(0, 5)) {
+      ok(m.text.includes(s.summary), "요약 포함");
+      for (const f of (s.facts ?? []).slice(0, 4)) ok(m.text.includes(f), "사실 포함");
+      ok(m.text.includes(s.sourceUrl), "공식 원문 링크 포함");
+    }
+  });
+  await t("데일리 메일: 실제 발송은 Resend 수신거부 링크, 테스트는 안내 페이지", async () => {
+    const b = D.renderDailyEmail(is[0], { mode: "broadcast", allStories: st, config: cfg });
+    const tt = D.renderDailyEmail(is[0], { mode: "test", allStories: st, config: cfg });
+    ok(b.html.includes("{{{RESEND_UNSUBSCRIBE_URL}}}") && b.text.includes("{{{RESEND_UNSUBSCRIBE_URL}}}"), "발송용 수신거부");
+    ok(!tt.html.includes("{{{RESEND_UNSUBSCRIBE_URL}}}") && tt.html.includes("/newsletter/unsubscribe/"), "테스트용 수신거부");
+  });
+  await t("데일리 메일: 본문 최대 5건, 라운드업은 이 호 나머지 + 이전 기사 (최대 6건, 중복 없음)", async () => {
+    const big = is.find((i) => i.stories.length >= 6);
+    const { main, roundup } = D.composeDaily(big, st);
+    eq(main.length, 5);
+    ok(roundup.length <= 6, "라운드업 6건 이하");
+    ok(roundup.slice(0, big.stories.length - 5).every((s, i) => s.slug === big.stories[5 + i].slug), "이 호 나머지가 먼저");
+    ok(new Set([...main, ...roundup].map((s) => s.slug)).size === main.length + roundup.length, "중복 없음");
+  });
+  await t("데일리 메일: AI 트래커 숫자는 실제 기사 수", async () => {
+    const rows = D.trackerRows(st, "2026-10-31");
+    const openai = rows.find((r) => r.label === "OpenAI");
+    eq(openai.total, st.filter((s) => s.companies.includes("OpenAI")).length);
+  });
+}
+
 // ---------- 4) 데일리 브리핑 자동 발송: 보낼 호 고르기 (외부 호출 없음) ----------
 {
   const { pickDailyIssue, kstToday } = await import("./daily-auto.mjs");

@@ -16,11 +16,14 @@ on:
     - cron: "37 23 * * 0-4" # 일~목 23:37 UTC = 월~금 08:37 KST
   workflow_dispatch:
     inputs:
-      dry_run:
-        description: "점검만 (보내지 않음)"
-        required: false
-        type: boolean
-        default: true
+      action:
+        description: "check(점검만, 보내지 않음) · test(NEWSLETTER_TEST_TO 주소에만 [테스트] 발송, 구독자에게는 안 감)"
+        required: true
+        type: choice
+        default: check
+        options:
+          - check
+          - test
 
 permissions:
   contents: write # automation/newsletter-state 브랜치에만 push
@@ -31,7 +34,8 @@ concurrency:
 
 jobs:
   send:
-    if: ${{ vars.NEWSLETTER_DAILY_AUTO_ENABLED == 'true' && github.ref_name == github.event.repository.default_branch }}
+    # 예약 실행(실제 발송)은 master에서 스위치가 켜져 있을 때만. 수동 check·test는 구독자에게 보내지 않으므로 어느 브랜치에서나 (원고 미리 확인용)
+    if: ${{ (github.event_name == 'workflow_dispatch') || (vars.NEWSLETTER_DAILY_AUTO_ENABLED == 'true' && github.ref_name == github.event.repository.default_branch) }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: newsletter-send
@@ -72,12 +76,21 @@ jobs:
           RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
           NEWSLETTER_REPLY_TO: ${{ vars.NEWSLETTER_REPLY_TO }}
           NEWSLETTER_OPERATOR_INFO: ${{ vars.NEWSLETTER_OPERATOR_INFO }}
-          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          NEWSLETTER_TEST_TO: ${{ secrets.NEWSLETTER_TEST_TO }}
+          EVENT: ${{ github.event_name }}
+          ACTION: ${{ inputs.action }}
         run: |
-          if [ "$DRY" = "true" ]; then node scripts/newsletter/daily-auto.mjs --dry-run; else node scripts/newsletter/daily-auto.mjs; fi
+          if [ "$EVENT" != "workflow_dispatch" ]; then
+            node scripts/newsletter/daily-auto.mjs
+          elif [ "$ACTION" = "test" ]; then
+            # 가장 최근 호를 테스트 주소에만 보낸다 (발송 기록 없음, 구독자 목록 사용 안 함)
+            node scripts/newsletter/test-send.mjs
+          else
+            node scripts/newsletter/daily-auto.mjs --dry-run
+          fi
 
       - name: Save send record (branch)
-        if: always()
+        if: always() && github.event_name != 'workflow_dispatch'
         continue-on-error: true
         run: |
           set -euo pipefail
