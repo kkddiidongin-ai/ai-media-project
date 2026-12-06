@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T07:56:14.656Z",
+  "generatedAt": "2026-12-06T15:00:00.241Z",
   "status": "draft_for_editor_review",
   "source": "2026-12-06",
   "drafts": [
@@ -231,7 +231,7 @@
     },
     {
       "rank": 4,
-      "verdict": "PUBLISHABLE",
+      "verdict": "REVIEW",
       "handsOn": false,
       "relatedStory": null,
       "story": {
@@ -315,10 +315,92 @@
         "generatedAt": "2026-12-06T07:54:50.470Z"
       },
       "draftQa": "PASS",
-      "reviewReasons": []
+      "reviewReasons": [
+        "원고 점검 FAIL: 이미 있는 slug nvidia-dynamo-recipes-bring-korea-s-leading · 기존 기사와 중복: nvidia-dynamo-recipes-bring-korea-s-leading (같은 원문으로 쓴 기사가 있음)"
+      ]
     },
     {
       "rank": 5,
+      "verdict": "PUBLISHABLE",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "copilot-code-review-dependency-vulnerability-license-complia",
+        "title": "GitHub Copilot, 코드 리뷰 시 의존성 취약점 및 라이선스 검사 기능 공개",
+        "summary": "GitHub Copilot 코드 리뷰 기능에 오픈소스 의존성의 취약점을 탐지하고 라이선스 준수 여부를 확인하는 기능이 추가되었습니다.",
+        "category": "AI_CODING",
+        "topics": [
+          "copilot",
+          "ai-coding",
+          "ai-security"
+        ],
+        "companies": [
+          "GitHub"
+        ],
+        "products": [
+          "GitHub Copilot"
+        ],
+        "facts": [
+          "GitHub Copilot 코드 리뷰는 풀 리퀘스트에서 의존성을 추가할 때 위험 요소를 탐지하여 병합 전 수정을 지원합니다.",
+          "추가되거나 업데이트된 패키지의 라이선스를 내장된 오픈소스 라이선스 허용 목록과 대조하여 기준 외 라이선스일 경우 의견을 남깁니다.",
+          "조직 또는 저장소 설정의 Copilot 메뉴 내 코드 리뷰 섹션에서 의존성 취약점 및 라이선스 준수 검사 기능을 개별적으로 활성화할 수 있습니다."
+        ],
+        "whyItMatters": "개발자가 코드를 병합하기 전에 보안 및 라이선스 문제를 미리 인지하고 처리할 수 있게 함으로써 소프트웨어 공급망의 안정성을 높이는 데 기여할 것으로 보입니다.",
+        "whatChanges": "해당 기능은 현재 퍼블릭 프리미어 상태이며, Copilot Pro, Pro+, Max, Business, Enterprise 요금제 사용자는 조직 및 저장소 설정에서 기능을 켜서 이용할 수 있습니다.",
+        "priority": 2,
+        "secondarySources": [],
+        "editorialDepth": "standard",
+        "eventDate": "2026-12-03",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "GitHub Changelog",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "sourcePublishedAt": "2026-12-03T23:47:58.000Z",
+        "sourceTitle": "Copilot code review: Dependency vulnerability and license compliance scans",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "quote": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog . … Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge."
+        },
+        {
+          "fact": 2,
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "quote": "Copilot checks the license of each added or updated package against a built-in set of commonly allowed open source licenses, and comments when a license is outside that set."
+        },
+        {
+          "fact": 3,
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "quote": "In your organization or repository Settings , click Copilot , then Code review , and turn on Dependency vulnerabilities , License compliance , or both."
+        },
+        {
+          "fact": "why",
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "quote": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog . … Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge."
+        },
+        {
+          "fact": "change",
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "quote": "Both scans are in public preview and subject to change. … They're available to Copilot Pro, Pro+, Max, Business, and Enterprise plans, and add to the AI credits a review uses. … In your organization or repository Settings , click Copilot , then Code review , and turn on Dependency vulnerabilities , License compliance , or both."
+        }
+      ],
+      "unverified": [
+        "한국 시장을 포함한 특정 국가별 서비스 상세 범위",
+        "구체적인 이용 요금 정보"
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-06T14:58:32.524Z"
+      },
+      "draftQa": "PASS",
+      "reviewReasons": []
+    },
+    {
+      "rank": 6,
       "verdict": "REVIEW",
       "handsOn": false,
       "relatedStory": null,
@@ -404,6 +486,258 @@
       "draftQa": "PASS",
       "reviewReasons": [
         "원고 점검 FAIL: 근거에 없는 숫자 10 — \"네이버가 다양한 모델과 모달리티를 하나의 인터페이스로 통합 평가할 수 있는 OmniEval…\""
+      ]
+    },
+    {
+      "rank": 7,
+      "verdict": "PUBLISHABLE",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "juicefs-p2p",
+        "title": "네이버, JuiceFS P2P 워밍업 기술 소개",
+        "summary": "네이버 테크 플랫폼에서 GPU 노드 간 캐시를 공유하여 효율을 높이는 JuiceFS P2P 워밍업 기술을 공유했습니다.",
+        "category": "CHIPS_INFRA",
+        "topics": [
+          "ai-research"
+        ],
+        "companies": [
+          "네이버"
+        ],
+        "products": [
+          "JuiceFS"
+        ],
+        "facts": [
+          "JuiceFS P2P 워밍업은 GPU 노드들이 서로 캐시를 나누어 채울 수 있도록 지원하는 기술입니다.",
+          "JuiceFS는 오브젝트 스토리지를 백엔드로 사용하여 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성에 활용됩니다."
+        ],
+        "whyItMatters": "AI 모델 학습 및 서빙 시 여러 노드가 같은 데이터를 읽는 환경에서 데이터 접근 효율을 개선하기 위한 기술로 보입니다.",
+        "whatChanges": "해당 기술을 통해 분산 환경에서 GPU 노드들의 데이터 캐싱 효율을 높일 수 있을 것으로 기대됩니다.",
+        "priority": 3,
+        "secondarySources": [],
+        "editorialDepth": "short",
+        "eventDate": "2026-12-04",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "NAVER D2",
+        "sourceUrl": "https://d2.naver.com/helloworld/9583491",
+        "sourcePublishedAt": "2026-12-04T05:25:14.000Z",
+        "sourceTitle": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://d2.naver.com/helloworld/9583491",
+          "quote": "• • • • • • • JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기 • • … JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기"
+        },
+        {
+          "fact": 2,
+          "url": "https://d2.naver.com/helloworld/9583491",
+          "quote": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산 "
+        },
+        {
+          "fact": "why",
+          "url": "https://d2.naver.com/helloworld/9583491",
+          "quote": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산  … • • • • • • • JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기 • •"
+        },
+        {
+          "fact": "change",
+          "url": "https://d2.naver.com/helloworld/9583491",
+          "quote": "• • • • • • • JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기 • •"
+        }
+      ],
+      "unverified": [
+        "해당 기술의 구체적인 구현 방식 및 배포 상세",
+        "일반 사용자 대상 제공 여부"
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-06T14:59:54.888Z"
+      },
+      "draftQa": "PASS",
+      "reviewReasons": []
+    },
+    {
+      "rank": 8,
+      "verdict": "PUBLISHABLE",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "connect-azure-devops-trello-cypress-more-copilot",
+        "title": "GitHub Copilot, Azure DevOps·Trello 등 17개 서비스 연동 지원",
+        "summary": "GitHub Copilot이 MCP 서버를 통해 Azure DevOps, Trello, Cypress 등 17개 외부 서비스를 추가로 지원합니다.",
+        "category": "AI_CODING",
+        "topics": [
+          "copilot",
+          "ai-coding",
+          "ai-work"
+        ],
+        "companies": [
+          "GitHub",
+          "Microsoft"
+        ],
+        "products": [
+          "GitHub Copilot",
+          "Azure DevOps",
+          "Trello",
+          "Cypress",
+          "Slack",
+          "Figma",
+          "Sentry",
+          "Supabase",
+          "Box",
+          "Calendly"
+        ],
+        "facts": [
+          "GitHub Copilot이 GitHub 검증을 거친 MCP 서버 커넥터를 통해 17개 서비스를 추가로 연동할 수 있게 되었습니다.",
+          "새로운 커넥터들은 현재 퍼블릭 프리뷰로 제공되며, 기존에 연동 가능했던 30개 이상의 서비스와 함께 사용할 수 있습니다.",
+          "Azure DevOps 연동을 통해 작업 항목, 보드, 리포지토리, 파이프라인에 접근하고 Copilot에게 특정 작업 항목 구현을 요청할 수 있습니다.",
+          "Cypress Cloud와 연동하여 테스트 실패 원인을 파악하고 동일 세션에서 코드를 수정하는 작업이 가능해졌습니다."
+        ],
+        "whyItMatters": "다양한 외부 도구와 데이터를 Copilot에 직접 연결함으로써 개발자가 창을 전환하지 않고도 워크플로우 내에서 실시간 문제 해결 및 코드 수정이 가능해졌습니다.",
+        "whatChanges": "Copilot Business 또는 Copilot Enterprise 사용자는 관리자가 에디터 프리뷰 기능 정책을 활성화해야 새로운 커넥터를 이용할 수 있습니다.",
+        "priority": 3,
+        "secondarySources": [],
+        "editorialDepth": "standard",
+        "eventDate": "2026-12-03",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "GitHub Changelog",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+        "sourcePublishedAt": "2026-12-03T20:05:47.000Z",
+        "sourceTitle": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "quote": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Bl … You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers."
+        },
+        {
+          "fact": 2,
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "quote": "The new connectors are available in public preview and join more than 30 services you can already connect, like Slack, Figma, and Sentry."
+        },
+        {
+          "fact": 3,
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "quote": "Azure DevOps : Access work items, boards, repositories, and pipelines. … For example, you can ask Copilot to implement an Azure DevOps work item, or have it find out why a test failed in Cypress Cloud and fix the code in the same session."
+        },
+        {
+          "fact": 4,
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "quote": "For example, you can ask Copilot to implement an Azure DevOps work item, or have it find out why a test failed in Cypress Cloud and fix the code in the same session."
+        },
+        {
+          "fact": "why",
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "quote": "For example, you can ask Copilot to implement an Azure DevOps work item, or have it find out why a test failed in Cypress Cloud and fix the code in the same session."
+        },
+        {
+          "fact": "change",
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "quote": "With Copilot Business or Copilot Enterprise, an admin needs to enable the Editor preview features policy."
+        }
+      ],
+      "unverified": [
+        "한국 내 서비스 제공 여부",
+        "추가 서비스 이용에 따른 별도 요금 발생 여부"
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-06T14:58:55.457Z"
+      },
+      "draftQa": "PASS",
+      "reviewReasons": []
+    },
+    {
+      "rank": 9,
+      "verdict": "REVIEW",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "molmo-3-bringing-3d-understanding-grounding-open",
+        "title": "오픈 모델 Molmo 3 공개…3D 공간 이해와 시각적 접지 기능 강화",
+        "summary": "가중치와 데이터, 코드가 공개된 비전-언어 모델 Molmo 3가 발표되었습니다. 3D 공간 기하학 이해와 시각적 접지 능력을 통합한 것이 특징입니다.",
+        "category": "MODEL_RELEASE",
+        "topics": [
+          "open-models",
+          "ai-research"
+        ],
+        "companies": [
+          "Allen Institute for AI"
+        ],
+        "products": [
+          "Molmo 3",
+          "Molmo 2",
+          "Gemini 4 Argon",
+          "GPT-6 Astra"
+        ],
+        "facts": [
+          "Allen Institute for AI는 3D 기하학 이해, 3D 접지, 공간 및 체화된 추론을 지원하는 비전-언어 모델 Molmo 3를 공개했습니다.",
+          "Molmo 3는 네이티브 세그멘테이션을 지원하여 별도의 세그멘테이션 모델 없이 이미지 내 객체나 영역을 식별하고 윤곽을 그릴 수 있습니다.",
+          "평가 결과, Molmo 3는 포인트 투 깊이 및 포인트 투 노멀 예측 항목에서 Gemini 4 Argon과 GPT-6 Astra보다 우수한 성능을 보였습니다."
+        ],
+        "whyItMatters": "기존 비전-언어 모델들이 이미지 설명에는 능숙하지만 거리감이나 각도에 따른 가시성 같은 3D 공간 기하학 이해에 어려움을 겪던 문제를 해결하기 위해 개발되었습니다.",
+        "whatChanges": "연구자들은 공개된 가중치와 데이터, 코드를 활용해 3D 공간 이해 능력이 통합된 모델을 검토하고 이를 기반으로 새로운 응용 기술을 개발할 수 있습니다.",
+        "priority": 3,
+        "secondarySources": [],
+        "editorialDepth": "short",
+        "eventDate": "2026-12-03",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "Hugging Face Blog",
+        "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+        "sourcePublishedAt": "2026-12-03T15:55:32.000Z",
+        "sourceTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "quote": "We're introducing Molmo 3 , a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning while retaining Molmo 2 's general image and video understanding capabilities. … Molmo 3 brings geometric perception, visual grounding, and spatial and embodied reasoning together in a model with open weights, data, and code that researchers can inspect, adapt, and build on."
+        },
+        {
+          "fact": 2,
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "quote": "We extended this architecture to support native segmentation, allowing Molmo 3 to identify and outline entire objects or regions in an image without relying on a separate segmentation model."
+        },
+        {
+          "fact": 3,
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "quote": "In our evaluations, Molmo 3 outperforms closed models including Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction, and leads the evaluated vision-language models on our 2D and 3D multi-view pointing benchmarks."
+        },
+        {
+          "fact": "why",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "quote": "A vision-language model can accurately describe an image but still struggle to understand its 3D geometry—how far away an object is, for example, or whether a point is visible from another angle. … Another challenge is helping Molmo 3 apply its 3D understanding to a wider variety of images and descriptions than those found in existing 3D datasets."
+        },
+        {
+          "fact": "change",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "quote": "Molmo 3 brings geometric perception, visual grounding, and spatial and embodied reasoning together in a model with open weights, data, and code that researchers can inspect, adapt, and build on."
+        }
+      ],
+      "unverified": [
+        "한국어 지원 여부 및 한국 내 공식 출시 일정은 확인되지 않았습니다."
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-06T14:59:14.493Z"
+      },
+      "draftQa": "REVIEW",
+      "reviewReasons": [
+        "초안 QA REVIEW",
+        "확인 필요: length_out_of_range, unverified_term"
       ]
     }
   ]

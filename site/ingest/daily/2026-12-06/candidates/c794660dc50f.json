@@ -2,9 +2,9 @@
   "id": "c794660dc50f",
   "date": "2026-12-06",
   "proposedSlug": "molmo-3-bringing-3d-understanding-grounding-open",
-  "title": null,
+  "title": "오픈 모델 Molmo 3 공개…3D 공간 이해와 시각적 접지 기능 강화",
   "sourceTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-  "depth": null,
+  "depth": "SHORT",
   "suggestedDepth": "SHORT",
   "depthAssessment": {
     "sufficiency": "SUFFICIENT_STANDARD",
@@ -27,12 +27,57 @@
   },
   "company": "Hugging Face",
   "alsoAt": [],
-  "category": null,
-  "summary": null,
-  "body": null,
-  "topics": [],
-  "companies": [],
-  "products": [],
+  "category": "MODEL_RELEASE",
+  "summary": "가중치와 데이터, 코드가 공개된 비전-언어 모델 Molmo 3가 발표되었습니다. 3D 공간 기하학 이해와 시각적 접지 능력을 통합한 것이 특징입니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "Allen Institute for AI는 3D 기하학 이해, 3D 접지, 공간 및 체화된 추론을 지원하는 비전-언어 모델 Molmo 3를 공개했습니다.",
+        "evidence": [
+          "E2",
+          "E11"
+        ]
+      },
+      {
+        "text": "Molmo 3는 네이티브 세그멘테이션을 지원하여 별도의 세그멘테이션 모델 없이 이미지 내 객체나 영역을 식별하고 윤곽을 그릴 수 있습니다.",
+        "evidence": [
+          "E6"
+        ]
+      },
+      {
+        "text": "평가 결과, Molmo 3는 포인트 투 깊이 및 포인트 투 노멀 예측 항목에서 Gemini 4 Argon과 GPT-6 Astra보다 우수한 성능을 보였습니다.",
+        "evidence": [
+          "E5"
+        ]
+      }
+    ],
+    "why": {
+      "text": "기존 비전-언어 모델들이 이미지 설명에는 능숙하지만 거리감이나 각도에 따른 가시성 같은 3D 공간 기하학 이해에 어려움을 겪던 문제를 해결하기 위해 개발되었습니다.",
+      "evidence": [
+        "E4",
+        "E7"
+      ]
+    },
+    "change": {
+      "text": "연구자들은 공개된 가중치와 데이터, 코드를 활용해 3D 공간 이해 능력이 통합된 모델을 검토하고 이를 기반으로 새로운 응용 기술을 개발할 수 있습니다.",
+      "evidence": [
+        "E11"
+      ]
+    }
+  },
+  "topics": [
+    "open-models",
+    "ai-research"
+  ],
+  "companies": [
+    "Allen Institute for AI"
+  ],
+  "products": [
+    "Molmo 3",
+    "Molmo 2",
+    "Gemini 4 Argon",
+    "GPT-6 Astra"
+  ],
   "sources": [
     {
       "url": "https://huggingface.co/blog/allenai/molmo3",
@@ -54,7 +99,7 @@
     "tier": 1,
     "fetchMode": "rss",
     "discoveredVia": "https://huggingface.co/blog/feed.xml",
-    "fetchedAt": "2026-12-06T07:53:01.051Z"
+    "fetchedAt": "2026-12-06T14:56:43.579Z"
   },
   "evidence": {
     "status": "OK",
@@ -193,7 +238,10 @@
     "사건 신호 MODEL (우선순위 6)",
     "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
   ],
-  "needsReview": [],
+  "needsReview": [
+    "length_out_of_range",
+    "unverified_term"
+  ],
   "duplicate": {
     "result": "NEW",
     "reason": "기존 기사·후보와 겹치지 않음"
@@ -201,23 +249,136 @@
   "generation": {
     "provider": "gemini",
     "model": "gemini-3.1-flash-lite",
-    "status": "skipped",
-    "error": "이번 실행 원고 작성 배치 소진 — 다음 실행에서 작성",
-    "promptVersion": "draft-v3",
-    "at": "2026-12-06T07:56:10.395Z",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2652,
+      "outputTokens": 620,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-06T14:59:14.493Z",
     "evidenceHash": "cc7d834498e7"
   },
-  "draft": null,
-  "validation": null,
-  "draftQa": null,
+  "draft": {
+    "title": "오픈 모델 Molmo 3 공개…3D 공간 이해와 시각적 접지 기능 강화",
+    "summary": "가중치와 데이터, 코드가 공개된 비전-언어 모델 Molmo 3가 발표되었습니다. 3D 공간 기하학 이해와 시각적 접지 능력을 통합한 것이 특징입니다.",
+    "category": "MODEL_RELEASE",
+    "topics": [
+      "open-models",
+      "ai-research"
+    ],
+    "companies": [
+      "Allen Institute for AI"
+    ],
+    "products": [
+      "Molmo 3",
+      "Molmo 2",
+      "Gemini 4 Argon",
+      "GPT-6 Astra"
+    ],
+    "facts": [
+      {
+        "text": "Allen Institute for AI는 3D 기하학 이해, 3D 접지, 공간 및 체화된 추론을 지원하는 비전-언어 모델 Molmo 3를 공개했습니다.",
+        "evidence": [
+          "E2",
+          "E11"
+        ]
+      },
+      {
+        "text": "Molmo 3는 네이티브 세그멘테이션을 지원하여 별도의 세그멘테이션 모델 없이 이미지 내 객체나 영역을 식별하고 윤곽을 그릴 수 있습니다.",
+        "evidence": [
+          "E6"
+        ]
+      },
+      {
+        "text": "평가 결과, Molmo 3는 포인트 투 깊이 및 포인트 투 노멀 예측 항목에서 Gemini 4 Argon과 GPT-6 Astra보다 우수한 성능을 보였습니다.",
+        "evidence": [
+          "E5"
+        ]
+      }
+    ],
+    "why": {
+      "text": "기존 비전-언어 모델들이 이미지 설명에는 능숙하지만 거리감이나 각도에 따른 가시성 같은 3D 공간 기하학 이해에 어려움을 겪던 문제를 해결하기 위해 개발되었습니다.",
+      "evidence": [
+        "E4",
+        "E7"
+      ]
+    },
+    "change": {
+      "text": "연구자들은 공개된 가중치와 데이터, 코드를 활용해 3D 공간 이해 능력이 통합된 모델을 검토하고 이를 기반으로 새로운 응용 기술을 개발할 수 있습니다.",
+      "evidence": [
+        "E11"
+      ]
+    },
+    "checks": [
+      {
+        "text": "Molmo 3 8B 모델은 3D 인식, 시각적 접지, 공간 추론 작업에서 일반 모델 및 전문 모델과 비교한 성능 수치를 제공합니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국어 지원 여부 및 한국 내 공식 출시 일정은 확인되지 않았습니다."
+    ],
+    "editorialDepth": "SHORT",
+    "insufficient": false,
+    "notes": "편집자가 확인할 점"
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": []
+  },
+  "draftQa": {
+    "verdict": "REVIEW",
+    "checks": {
+      "FACT": {
+        "result": "REVIEW",
+        "issues": [
+          "근거에서 찾지 못한 영문 이름 'Institute'"
+        ]
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "REVIEW",
+        "issues": [
+          "본문 587자 — SHORT 기준 약 150~350자 (정보 밀도 확인)"
+        ]
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [
+      "[STRUCTURE/REVIEW] 본문 587자 — SHORT 기준 약 150~350자 (정보 밀도 확인)",
+      "[FACT/REVIEW] 근거에서 찾지 못한 영문 이름 'Institute'"
+    ],
+    "stats": {
+      "bodyChars": 587,
+      "depth": "SHORT",
+      "suggestedDepth": "SHORT"
+    }
+  },
   "draftGate": {
     "ok": true,
     "reasons": []
   },
-  "draftFile": null,
+  "draftFile": "drafts/c794660dc50f.md",
   "newsletterCandidate": false,
   "capStage": null,
-  "draftPending": true,
   "approval": {
     "status": "pending"
   }

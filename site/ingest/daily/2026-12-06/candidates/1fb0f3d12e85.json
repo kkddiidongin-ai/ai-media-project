@@ -2,9 +2,9 @@
   "id": "1fb0f3d12e85",
   "date": "2026-12-06",
   "proposedSlug": "juicefs-p2p",
-  "title": null,
+  "title": "네이버, JuiceFS P2P 워밍업 기술 소개",
   "sourceTitle": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
-  "depth": null,
+  "depth": "SHORT",
   "suggestedDepth": "SHORT",
   "depthAssessment": {
     "sufficiency": "SUFFICIENT_SHORT",
@@ -28,12 +28,47 @@
   },
   "company": "NAVER D2",
   "alsoAt": [],
-  "category": null,
-  "summary": null,
-  "body": null,
-  "topics": [],
-  "companies": [],
-  "products": [],
+  "category": "CHIPS_INFRA",
+  "summary": "네이버 테크 플랫폼에서 GPU 노드 간 캐시를 공유하여 효율을 높이는 JuiceFS P2P 워밍업 기술을 공유했습니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "JuiceFS P2P 워밍업은 GPU 노드들이 서로 캐시를 나누어 채울 수 있도록 지원하는 기술입니다.",
+        "evidence": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "text": "JuiceFS는 오브젝트 스토리지를 백엔드로 사용하여 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성에 활용됩니다.",
+        "evidence": [
+          "E0"
+        ]
+      }
+    ],
+    "why": {
+      "text": "AI 모델 학습 및 서빙 시 여러 노드가 같은 데이터를 읽는 환경에서 데이터 접근 효율을 개선하기 위한 기술로 보입니다.",
+      "evidence": [
+        "E0",
+        "E1"
+      ]
+    },
+    "change": {
+      "text": "해당 기술을 통해 분산 환경에서 GPU 노드들의 데이터 캐싱 효율을 높일 수 있을 것으로 기대됩니다.",
+      "evidence": [
+        "E1"
+      ]
+    }
+  },
+  "topics": [
+    "ai-research"
+  ],
+  "companies": [
+    "네이버"
+  ],
+  "products": [
+    "JuiceFS"
+  ],
   "sources": [
     {
       "url": "https://d2.naver.com/helloworld/9583491",
@@ -55,7 +90,7 @@
     "tier": 2,
     "fetchMode": "rss",
     "discoveredVia": "https://d2.naver.com/d2.atom",
-    "fetchedAt": "2026-12-06T07:53:01.051Z"
+    "fetchedAt": "2026-12-06T14:56:43.579Z"
   },
   "evidence": {
     "status": "OK",
@@ -131,23 +166,120 @@
   "generation": {
     "provider": "gemini",
     "model": "gemini-3.1-flash-lite",
-    "status": "skipped",
-    "error": "이번 실행 원고 작성 배치 소진 — 다음 실행에서 작성",
-    "promptVersion": "draft-v3",
-    "at": "2026-12-06T07:56:10.395Z",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2192,
+      "outputTokens": 508,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-06T14:59:54.888Z",
     "evidenceHash": "9eafcd192218"
   },
-  "draft": null,
-  "validation": null,
-  "draftQa": null,
+  "draft": {
+    "title": "네이버, JuiceFS P2P 워밍업 기술 소개",
+    "summary": "네이버 테크 플랫폼에서 GPU 노드 간 캐시를 공유하여 효율을 높이는 JuiceFS P2P 워밍업 기술을 공유했습니다.",
+    "category": "CHIPS_INFRA",
+    "topics": [
+      "ai-research"
+    ],
+    "companies": [
+      "네이버"
+    ],
+    "products": [
+      "JuiceFS"
+    ],
+    "facts": [
+      {
+        "text": "JuiceFS P2P 워밍업은 GPU 노드들이 서로 캐시를 나누어 채울 수 있도록 지원하는 기술입니다.",
+        "evidence": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "text": "JuiceFS는 오브젝트 스토리지를 백엔드로 사용하여 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성에 활용됩니다.",
+        "evidence": [
+          "E0"
+        ]
+      }
+    ],
+    "why": {
+      "text": "AI 모델 학습 및 서빙 시 여러 노드가 같은 데이터를 읽는 환경에서 데이터 접근 효율을 개선하기 위한 기술로 보입니다.",
+      "evidence": [
+        "E0",
+        "E1"
+      ]
+    },
+    "change": {
+      "text": "해당 기술을 통해 분산 환경에서 GPU 노드들의 데이터 캐싱 효율을 높일 수 있을 것으로 기대됩니다.",
+      "evidence": [
+        "E1"
+      ]
+    },
+    "checks": [
+      {
+        "text": "본 기술은 오브젝트 스토리지를 백엔드로 사용하는 파일 시스템 환경에서 적용 가능합니다.",
+        "evidence": [
+          "E0"
+        ]
+      }
+    ],
+    "unknowns": [
+      "해당 기술의 구체적인 구현 방식 및 배포 상세",
+      "일반 사용자 대상 제공 여부"
+    ],
+    "editorialDepth": "SHORT",
+    "insufficient": false,
+    "notes": "2026년 12월 4일 작성된 NAVER D2 기술 블로그 내용을 바탕으로 작성했습니다."
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": []
+  },
+  "draftQa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [],
+    "stats": {
+      "bodyChars": 365,
+      "depth": "SHORT",
+      "suggestedDepth": "SHORT"
+    }
+  },
   "draftGate": {
     "ok": true,
     "reasons": []
   },
-  "draftFile": null,
+  "draftFile": "drafts/1fb0f3d12e85.md",
   "newsletterCandidate": false,
   "capStage": null,
-  "draftPending": true,
   "approval": {
     "status": "pending"
   }

@@ -1,0 +1,223 @@
+{
+  "candidateId": "98f0ee3b52a6",
+  "date": "2026-12-06",
+  "status": "draft_for_editor_review",
+  "title": "GitHub Copilot, 서버 간 인증 기능 정식 출시",
+  "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "title": "GitHub Copilot server-to-server authentication is now generally available",
+    "publishedAt": "2026-12-04T01:29:34.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "LIMITED",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 9,
+    "checkedAt": "2026-12-05T18:47:12.511Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first o"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "GitHub Copilot server-to-server authentication is now generally available - GitHub Changelog • • • • • • • • • • • Back to changelog"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Improvement December 3, 2026 • 1 minute read"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "GitHub Copilot server-to-server authentication is now generally available"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Server-to-server authentication for GitHub Copilot is now generally available."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Introduced in public preview in October , this capability lets services and agents built with the Copilot SDK use short-lived GitHub App installation tokens to make requests on behalf of an organization without relying on a signed-in user’s credentials."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "If you’re already using the public preview, no changes to your existing setup are required."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "To get started, see server-to-server authentication for the Copilot SDK and managing GitHub App access to your organization’s Copilot ."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Copilot usage metrics API adds user pull request activity"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "GitHub Copilot in VS Code, November 2026 releases"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Copilot code review: Dependency vulnerability and license compliance scans"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Claude Opus 4.8 (fast) deprecated on November 30, 2026"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Automation and more in GitHub Copilot for JetBrains"
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "GitHub Copilot, 서버 간 인증 기능 정식 출시",
+    "summary": "GitHub Copilot SDK로 구축된 서비스와 에이전트에서 사용자 자격 증명 없이 요청을 처리할 수 있는 서버 간 인증 기능이 정식 출시되었습니다.",
+    "category": "AI_CODING",
+    "topics": [
+      "copilot",
+      "ai-coding"
+    ],
+    "companies": [
+      "GitHub"
+    ],
+    "products": [
+      "GitHub Copilot",
+      "Copilot SDK"
+    ],
+    "facts": [
+      {
+        "text": "GitHub Copilot 서버 간 인증 기능이 정식 출시되었습니다.",
+        "evidence": [
+          "E0",
+          "E4"
+        ]
+      },
+      {
+        "text": "이 기능은 2026년 10월 공개 프리뷰를 통해 처음 도입되었습니다.",
+        "evidence": [
+          "E0",
+          "E5"
+        ]
+      },
+      {
+        "text": "Copilot SDK로 구축된 서비스와 에이전트는 이제 사용자가 로그인한 자격 증명에 의존하지 않고, 깃허브 앱 설치 토큰을 사용하여 조직을 대신해 요청을 보낼 수 있습니다.",
+        "evidence": [
+          "E5"
+        ]
+      },
+      {
+        "text": "기존에 공개 프리뷰를 이용하던 사용자는 별도의 설정 변경 없이 그대로 사용할 수 있습니다.",
+        "evidence": [
+          "E6"
+        ]
+      }
+    ],
+    "why": {
+      "text": "사용자가 직접 로그인하지 않아도 서비스와 에이전트가 GitHub Copilot 기능을 활용할 수 있게 되어, 자동화된 작업 환경에서의 운영 편의성과 유연성이 향상됩니다.",
+      "evidence": [
+        "E5"
+      ]
+    },
+    "change": {
+      "text": "공개 프리뷰를 이미 사용 중인 개발자는 추가적인 작업 없이 서비스를 이용할 수 있습니다.",
+      "evidence": [
+        "E6"
+      ]
+    },
+    "checks": [
+      {
+        "text": "기능 사용을 위해서는 Copilot SDK를 위한 서버 간 인증 가이드와 조직 내 깃허브 앱 접근 권한 관리 설정을 확인해야 합니다.",
+        "evidence": [
+          "E7"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 시장 정식 제공 여부",
+      "해당 기능을 포함하는 구체적인 요금제 정보"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "정식 출시 사실과 기존 프리뷰 사용자 대상 안내를 중심으로 작성했습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "FAIL",
+    "checks": {
+      "FACT": {
+        "result": "FAIL",
+        "issues": [
+          "근거에 없는 수치 '10' — \"이 기능은 2026년 10월 공개 프리뷰를 통해 처음 도입되었습니다.\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[1])",
+          "근거에 없는 날짜 '2026년 10월' (facts[1])"
+        ]
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 532,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [
+    "[FACT/FAIL] 근거에 없는 수치 '10' — \"이 기능은 2026년 10월 공개 프리뷰를 통해 처음 도입되었습니다.\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[1])",
+    "[FACT/FAIL] 근거에 없는 날짜 '2026년 10월' (facts[1])"
+  ],
+  "approvable": false,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2533,
+      "outputTokens": 557,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-06T14:57:51.870Z",
+    "evidenceHash": "2365d55d8a14"
+  }
+}

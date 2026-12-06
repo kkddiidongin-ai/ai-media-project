@@ -2,9 +2,9 @@
   "id": "9c6b57554732",
   "date": "2026-12-06",
   "proposedSlug": "copilot-code-review-dependency-vulnerability-license-complia",
-  "title": null,
+  "title": "GitHub Copilot, 코드 리뷰 시 의존성 취약점 및 라이선스 검사 기능 공개",
   "sourceTitle": "Copilot code review: Dependency vulnerability and license compliance scans",
-  "depth": null,
+  "depth": "STANDARD",
   "suggestedDepth": "STANDARD",
   "depthAssessment": {
     "sufficiency": "SUFFICIENT_STANDARD",
@@ -26,12 +26,57 @@
   },
   "company": "GitHub",
   "alsoAt": [],
-  "category": null,
-  "summary": null,
-  "body": null,
-  "topics": [],
-  "companies": [],
-  "products": [],
+  "category": "AI_CODING",
+  "summary": "GitHub Copilot 코드 리뷰 기능에 오픈소스 의존성의 취약점을 탐지하고 라이선스 준수 여부를 확인하는 기능이 추가되었습니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "GitHub Copilot 코드 리뷰는 풀 리퀘스트에서 의존성을 추가할 때 위험 요소를 탐지하여 병합 전 수정을 지원합니다.",
+        "evidence": [
+          "E0",
+          "E4"
+        ]
+      },
+      {
+        "text": "추가되거나 업데이트된 패키지의 라이선스를 내장된 오픈소스 라이선스 허용 목록과 대조하여 기준 외 라이선스일 경우 의견을 남깁니다.",
+        "evidence": [
+          "E7"
+        ]
+      },
+      {
+        "text": "조직 또는 저장소 설정의 Copilot 메뉴 내 코드 리뷰 섹션에서 의존성 취약점 및 라이선스 준수 검사 기능을 개별적으로 활성화할 수 있습니다.",
+        "evidence": [
+          "E9"
+        ]
+      }
+    ],
+    "why": {
+      "text": "개발자가 코드를 병합하기 전에 보안 및 라이선스 문제를 미리 인지하고 처리할 수 있게 함으로써 소프트웨어 공급망의 안정성을 높이는 데 기여할 것으로 보입니다.",
+      "evidence": [
+        "E0",
+        "E4"
+      ]
+    },
+    "change": {
+      "text": "해당 기능은 현재 퍼블릭 프리미어 상태이며, Copilot Pro, Pro+, Max, Business, Enterprise 요금제 사용자는 조직 및 저장소 설정에서 기능을 켜서 이용할 수 있습니다.",
+      "evidence": [
+        "E5",
+        "E6",
+        "E9"
+      ]
+    }
+  },
+  "topics": [
+    "copilot",
+    "ai-coding",
+    "ai-security"
+  ],
+  "companies": [
+    "GitHub"
+  ],
+  "products": [
+    "GitHub Copilot"
+  ],
   "sources": [
     {
       "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
@@ -53,7 +98,7 @@
     "tier": 1,
     "fetchMode": "rss-paged",
     "discoveredVia": "https://github.blog/changelog/feed/",
-    "fetchedAt": "2026-12-06T07:53:01.051Z"
+    "fetchedAt": "2026-12-06T14:56:43.579Z"
   },
   "evidence": {
     "status": "OK",
@@ -211,23 +256,131 @@
   "generation": {
     "provider": "gemini",
     "model": "gemini-3.1-flash-lite",
-    "status": "skipped",
-    "error": "이번 실행 원고 작성 배치 소진 — 다음 실행에서 작성",
-    "promptVersion": "draft-v3",
-    "at": "2026-12-06T07:56:10.395Z",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2514,
+      "outputTokens": 583,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-06T14:58:32.524Z",
     "evidenceHash": "0b3235fa1898"
   },
-  "draft": null,
-  "validation": null,
-  "draftQa": null,
+  "draft": {
+    "title": "GitHub Copilot, 코드 리뷰 시 의존성 취약점 및 라이선스 검사 기능 공개",
+    "summary": "GitHub Copilot 코드 리뷰 기능에 오픈소스 의존성의 취약점을 탐지하고 라이선스 준수 여부를 확인하는 기능이 추가되었습니다.",
+    "category": "AI_CODING",
+    "topics": [
+      "copilot",
+      "ai-coding",
+      "ai-security"
+    ],
+    "companies": [
+      "GitHub"
+    ],
+    "products": [
+      "GitHub Copilot"
+    ],
+    "facts": [
+      {
+        "text": "GitHub Copilot 코드 리뷰는 풀 리퀘스트에서 의존성을 추가할 때 위험 요소를 탐지하여 병합 전 수정을 지원합니다.",
+        "evidence": [
+          "E0",
+          "E4"
+        ]
+      },
+      {
+        "text": "추가되거나 업데이트된 패키지의 라이선스를 내장된 오픈소스 라이선스 허용 목록과 대조하여 기준 외 라이선스일 경우 의견을 남깁니다.",
+        "evidence": [
+          "E7"
+        ]
+      },
+      {
+        "text": "조직 또는 저장소 설정의 Copilot 메뉴 내 코드 리뷰 섹션에서 의존성 취약점 및 라이선스 준수 검사 기능을 개별적으로 활성화할 수 있습니다.",
+        "evidence": [
+          "E9"
+        ]
+      }
+    ],
+    "why": {
+      "text": "개발자가 코드를 병합하기 전에 보안 및 라이선스 문제를 미리 인지하고 처리할 수 있게 함으로써 소프트웨어 공급망의 안정성을 높이는 데 기여할 것으로 보입니다.",
+      "evidence": [
+        "E0",
+        "E4"
+      ]
+    },
+    "change": {
+      "text": "해당 기능은 현재 퍼블릭 프리미어 상태이며, Copilot Pro, Pro+, Max, Business, Enterprise 요금제 사용자는 조직 및 저장소 설정에서 기능을 켜서 이용할 수 있습니다.",
+      "evidence": [
+        "E5",
+        "E6",
+        "E9"
+      ]
+    },
+    "checks": [
+      {
+        "text": "기능 사용 시 AI 크레딧이 차감되며, 비용은 조직 계정을 기본으로 청구됩니다.",
+        "evidence": [
+          "E6",
+          "E12"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 시장을 포함한 특정 국가별 서비스 상세 범위",
+      "구체적인 이용 요금 정보"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "기능이 퍼블릭 프리미어 단계이므로 향후 변경될 수 있다는 점을 강조했습니다."
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": []
+  },
+  "draftQa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [],
+    "stats": {
+      "bodyChars": 545,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
   "draftGate": {
     "ok": true,
     "reasons": []
   },
-  "draftFile": null,
+  "draftFile": "drafts/9c6b57554732.md",
   "newsletterCandidate": true,
   "capStage": null,
-  "draftPending": true,
   "approval": {
     "status": "pending"
   }

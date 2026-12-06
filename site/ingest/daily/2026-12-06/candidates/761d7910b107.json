@@ -210,24 +210,26 @@
   },
   "generation": {
     "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "model": null,
     "status": "skipped",
-    "error": "이번 실행 원고 작성 배치 소진 — 다음 실행에서 작성",
-    "promptVersion": "draft-v3",
-    "at": "2026-12-06T07:56:10.395Z",
+    "error": "초안 생성 대상 아님: 원문이 3일 전 발표(2026-12-03) — 자동 원고는 2일 이내 발표만 (편집자 판단)",
+    "gated": true,
+    "promptVersion": "draft-v4",
+    "at": "2026-12-06T14:57:51.895Z",
     "evidenceHash": "449b89c092b9"
   },
   "draft": null,
   "validation": null,
   "draftQa": null,
   "draftGate": {
-    "ok": true,
-    "reasons": []
+    "ok": false,
+    "reasons": [
+      "원문이 3일 전 발표(2026-12-03) — 자동 원고는 2일 이내 발표만 (편집자 판단)"
+    ]
   },
   "draftFile": null,
   "newsletterCandidate": true,
   "capStage": null,
-  "draftPending": true,
   "approval": {
     "status": "pending"
   }
