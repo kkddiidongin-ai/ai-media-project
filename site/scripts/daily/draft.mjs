@@ -21,7 +21,7 @@ import { mentionsProduct, titleSimilarity, validateDraft } from "./lib.mjs";
  * 모두 충족해야 LLM을 부른다: 최종 PUBLISH · 중복 NEW 또는 확인된 UPDATE_EXISTING · 원문 근거 OK ·
  * 확인 사실 2개 이상 · 원문 주소·발표일(일자) 확인 · 공식 출처 · DEEP 아님(사람 승인 없이 자동 작성 금지)
  */
-export function draftEligibility(r, { today = null, maxAgeDays = 2 } = {}) {
+export function draftEligibility(r, { today = null, maxAgeDays = 4 } = {}) {
   const reasons = [];
   // 신선도 (2026-12-06 운영자 결정): 원문 발표일이 실행일(한국 시간)로부터 maxAgeDays일보다 오래되면 자동 원고를 만들지 않는다.
   // 며칠 지난 발표를 오늘 기사로 올리면 날짜가 어긋나 보이므로 — 편집자가 따로 판단한다 (Gemini 예산도 아낌)

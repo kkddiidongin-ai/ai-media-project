@@ -7,7 +7,7 @@
  * 하는 일 (GitHub Actions newsletter-daily.yml이 평일 아침에 부른다):
  *   1) 켜기 스위치 NEWSLETTER_DAILY_AUTO_ENABLED=true 가 아니면 아무것도 하지 않는다.
  *   2) 보낼 호를 고른다: 아직 이 Segment에 보내지 않은 가장 최근 호(사건 날짜 기준) 중
- *      오늘(한국 시간)로부터 NEWSLETTER_DAILY_MAX_AGE_DAYS일(기본 3일) 이내인 것.
+ *      오늘(한국 시간)로부터 NEWSLETTER_DAILY_MAX_AGE_DAYS일(기본 5일) 이내인 것.
  *      없으면 "보낼 새 브리핑 없음"으로 정상 종료한다 (오래된 소식을 뒤늦게 보내지 않음).
  *   3) 같은 한국 날짜에 자동 브리핑을 이미 보냈으면 보내지 않는다 (하루 1통).
  *   4) 저장된 연락처 수(구독 해지자 포함)를 실제 목록으로 세고, NEWSLETTER_DAILY_MAX_RECIPIENTS(기본 1,000)를 넘으면 멈춘다
@@ -40,7 +40,7 @@ const dayDiff = (a, b) => Math.round((Date.parse(`${a}T00:00:00Z`) - Date.parse(
  * 보낼 호 고르기 (순수 함수 — 테스트용)
  * @returns {{ issue: object|null, reason: string }}
  */
-export function pickDailyIssue({ issues, sent, segmentId, today, maxAgeDays = 3 }) {
+export function pickDailyIssue({ issues, sent, segmentId, today, maxAgeDays = 5 }) {
   if (sent.some((r) => r.status === "sent" && r.kind === "daily-auto" && r.segmentId === segmentId && kstToday(new Date(r.at)) === today)) {
     return { issue: null, reason: `오늘(${today}) 자동 브리핑을 이미 보냈습니다` };
   }
@@ -67,7 +67,7 @@ async function main() {
   const sent = fs.existsSync(SENT) ? JSON.parse(fs.readFileSync(SENT, "utf8")) : [];
   const settings = sendSettings(process.env, config.newsletterConfig);
   const today = typeof args.today === "string" ? args.today : kstToday();
-  const maxAge = Number(process.env.NEWSLETTER_DAILY_MAX_AGE_DAYS || 3);
+  const maxAge = Number(process.env.NEWSLETTER_DAILY_MAX_AGE_DAYS || 5);
   const maxRecipients = Number(process.env.NEWSLETTER_DAILY_MAX_RECIPIENTS || 1000);
 
   const stories = loadStories();
