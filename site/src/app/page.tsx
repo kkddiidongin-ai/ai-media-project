@@ -3,12 +3,12 @@ import { SubscribeCta } from "@/components/newsletter/SubscribeCta";
 import { SubscriberCountCard } from "@/components/newsletter/SubscriberCountCard";
 import { subscriberCountForDisplay } from "@/config/subscribers";
 import { ChartVisual } from "@/components/news/ChartView";
-import { CategoryTag, StoryRow } from "@/components/news/Story";
+import { StoryBody, StoryBrief, StoryRow } from "@/components/news/Story";
 import { DarkCard, PaperCard, SectionLabel, WideLink, Wrap } from "@/components/ui";
 import { chartCategoryLabels } from "@/config/labels";
 import { siteConfig } from "@/config/site";
 import { getCharts, getIssues, topicCounts } from "@/lib/news";
-import { chartHref, formatDate, formatShortDate, issueHref, storyHref, topicHref } from "@/lib/format";
+import { chartHref, formatDate, formatLongDate, formatShortDate, issueHref, storyHref, topicHref } from "@/lib/format";
 import { pageMetadata } from "@/lib/seo";
 
 // 홈 설명은 검색 결과용으로 80자 이내 (네이버 서치어드바이저 권장). 다른 페이지 기본 설명은 siteConfig.description 그대로
@@ -18,8 +18,8 @@ export const metadata = pageMetadata({
 });
 
 /**
- * 홈 (Phase 6.3): 오늘의 AI 뉴스레터 → 오늘 주요 story → AI차트 → 최근 AI 뉴스 → 지난 뉴스레터 → 주요 Topic.
- * 첫 화면 골격(라벨 → 카드 → 전체 보기)은 Phase 6.2-A에서 Reference 실측으로 맞춘 치수를 그대로 쓴다.
+ * 홈 (2026-12 데일리 브리핑 개편): 오늘의 AI마중(날짜 → AI 모닝 한 줄 요약·목차 → 메일 구독 → 브리핑 전문 → MORE)
+ * → AI차트 → 최근 AI 뉴스 → 지난 브리핑 → 주요 Topic.
  */
 export default function HomePage() {
   const issues = getIssues();
@@ -27,6 +27,10 @@ export default function HomePage() {
   const charts = getCharts();
   const leadChart = charts.find((c) => c.type === "bar") ?? charts[0];
   const shownSlugs = new Set(latest?.stories.map((s) => s.slug));
+  // 기사가 많은 날(6건 이상)은 상위 5건을 '오늘의 꼭지'로 전문을 싣고, 나머지는 MORE로 짧게 (뉴스레터 상세와 같은 기준)
+  const all = latest?.stories ?? [];
+  const main = all.length >= 6 ? all.slice(0, 5) : all;
+  const more = all.length >= 6 ? all.slice(5) : [];
   const recent = issues
     .slice(1)
     .flatMap((i) => i.stories)
@@ -37,7 +41,7 @@ export default function HomePage() {
 
   return (
     <>
-      <h1 className="sr-only">{siteConfig.name} — 최신 AI 뉴스레터</h1>
+      <h1 className="sr-only">{siteConfig.name} — 오늘의 AI 데일리 브리핑</h1>
 
       {/* 브랜드 소개 한 줄: 왜 '마중'인지 (헤더의 브랜드명·메시지 바로 아래) */}
       <Wrap className="pt-[22px]">
@@ -48,69 +52,82 @@ export default function HomePage() {
 
       {latest ? (
         <Wrap className="pt-[26px]">
-          {/* 오늘의 AI 뉴스레터 */}
-          <h2 className="mb-3 flex items-baseline gap-2 text-[11.5px] font-extrabold leading-5 tracking-[0.1em] text-night-accent">
-            최신 AI 뉴스레터
-            <time dateTime={latest.date} className="text-[12.5px] font-semibold tracking-normal text-night-muted">
-              {formatShortDate(latest.date)}
-            </time>
-          </h2>
-
-          <PaperCard className="relative max-h-[745px]">
-            {/* 오늘의 주요 내용 */}
-            <div className="border-b border-line bg-surface px-9 py-5 max-sm:px-5">
-              <p className="mb-2.5 text-[11px] font-bold leading-[19px] tracking-[1px] text-muted">
-                AI NEWSLETTER · {formatDate(latest.date)} · {latest.stories.length}건
+          {/* 오늘의 AI마중 — 하루 한 편 데일리 브리핑 (2026-12: AI순살식 홈. 목차 → 구독 → 브리핑 전문) */}
+          <PaperCard>
+            <header className="bg-ink px-6 py-7 text-paper sm:px-9">
+              <p className="text-[12px] font-extrabold tracking-[0.12em] text-night-accent">오늘의 AI마중 · DAILY BRIEFING</p>
+              <h2 className="mt-1 text-[24px] font-bold tracking-[-0.02em] text-white sm:text-[28px]">
+                <time dateTime={latest.date}>{formatLongDate(latest.date)}</time>
+              </h2>
+              <p className="mt-2 text-[14px] leading-relaxed text-night-muted">
+                매일 아침 5분, 꼭 알아야 할 AI 소식만 공식 발표로 확인해 정리합니다 · 오늘 {latest.stories.length}건
               </p>
-              <ol className="text-[13.5px] leading-[22px]">
-                {(latest.stories.length >= 6 ? latest.stories.slice(0, 5) : latest.stories).map((s, i) => (
-                  <li key={s.slug} className="grid min-h-[33px] grid-cols-[2rem_minmax(0,1fr)_auto] items-center gap-3 border-b border-line py-1">
-                    <span className="font-mono text-[12px] text-muted">{String(i + 1).padStart(2, "0")}</span>
-                    <Link href={`${issueHref(latest.date)}#${s.slug}`} className="font-bold text-ink hover:underline hover:underline-offset-4">
-                      {s.title}
-                    </Link>
-                    <span className="hidden sm:inline">
-                      <CategoryTag category={s.category} tone="paper" />
-                    </span>
+            </header>
+
+            {/* AI 모닝: 한 줄 요약 = 목차 (누르면 아래 본문으로) */}
+            <nav aria-labelledby="home-morning" className="border-b border-line bg-surface px-6 py-5 sm:px-9">
+              <h3 id="home-morning" className="mb-3 text-[11px] font-extrabold tracking-[0.1em] text-accent">
+                AI 모닝 · 오늘의 {main.length}꼭지
+              </h3>
+              <ol className="space-y-3">
+                {main.map((s, i) => (
+                  <li key={s.slug} className="grid grid-cols-[1.75rem_minmax(0,1fr)] text-[14px] leading-[1.65]">
+                    <span className="font-mono text-[12px] leading-[23px] text-muted">{String(i + 1).padStart(2, "0")}</span>
+                    <p>
+                      <a href={`#${s.slug}`} className="font-bold text-ink hover:underline hover:underline-offset-4">
+                        {s.title}
+                      </a>
+                      <span className="mt-0.5 block text-[13px] text-ink-soft">{s.summary}</span>
+                    </p>
                   </li>
                 ))}
               </ol>
-              {latest.stories.length >= 6 ? (
-                <p className="mt-2 text-[12.5px] leading-[20px] text-ink-soft">
-                  <Link href={`${issueHref(latest.date)}#issue-more`} className="font-semibold hover:underline hover:underline-offset-4">
-                    MORE · 같은 날 다른 소식 {latest.stories.length - 5}건 짧게 보기 →
-                  </Link>
+              {more.length > 0 ? (
+                <p className="mt-3 text-[12.5px] text-ink-soft">
+                  <a href="#home-more" className="font-semibold hover:underline hover:underline-offset-4">
+                    + 같은 날 다른 소식 {more.length}건 →
+                  </a>
                 </p>
               ) : null}
               {latest.backfilled ? (
-                <p className="mt-3 text-[11.5px] leading-[18px] text-muted">
-                  이 호는 {formatDate(latest.compiledAt)}에 공식 원문을 확인해 정리했습니다.
-                </p>
+                <p className="mt-3 text-[11.5px] leading-[18px] text-muted">이 호는 {formatDate(latest.compiledAt)}에 공식 원문을 확인해 정리했습니다.</p>
               ) : null}
+            </nav>
+
+            <div className="border-b border-line px-6 py-5 sm:px-9">
+              <Link
+                href="/newsletter/subscribe/"
+                className="flex items-center justify-between gap-3 rounded-[8px] bg-ink px-5 py-4 text-paper hover:opacity-90"
+              >
+                <span>
+                  <span className="block text-[15px] font-extrabold">매일 아침 메일로 받기</span>
+                  <span className="mt-0.5 block text-[12.5px] text-night-muted">평일 아침, 이 브리핑을 그대로 보내드립니다 · 무료</span>
+                </span>
+                <span aria-hidden className="text-[18px]">→</span>
+              </Link>
             </div>
 
-            {/* 오늘 주요 story */}
-            <div className="px-9 py-[30px] max-sm:px-5">
-              <div className="rounded-[6px] border border-line bg-surface px-6 py-5 max-sm:px-4">
-                <h3 className="border-b border-line pb-3 text-[16px] font-bold leading-[26px] text-ink">오늘의 주요 story</h3>
-                <ol className="mt-4 space-y-4">
-                  {latest.stories.slice(0, 4).map((s, i) => (
-                    <li key={s.slug} className="grid grid-cols-[1.75rem_minmax(0,1fr)] text-[14px] leading-[23.8px] tracking-[-0.2px]">
-                      <span className="font-mono text-[12px] leading-[23.8px] text-muted">{String(i + 1).padStart(2, "0")}</span>
-                      <p>
-                        <Link href={storyHref(s.slug)} className="font-bold text-ink hover:underline hover:underline-offset-4">
-                          {s.title}
-                        </Link>{" "}
-                        <span className="text-ink-soft">{s.summary}</span>
-                      </p>
-                    </li>
-                  ))}
-                </ol>
-              </div>
+            {/* 브리핑 전문 */}
+            <p className="px-6 pt-6 text-[11px] font-extrabold tracking-[0.12em] text-accent sm:px-9">브리핑 전문</p>
+            <div className="divide-y divide-line">
+              {main.map((s, i) => (
+                <StoryBody key={s.slug} s={s} number={i + 1} linkTitle preview />
+              ))}
             </div>
-            <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-[120px] bg-gradient-to-b from-paper/0 to-paper" />
+            {more.length > 0 ? (
+              <section aria-labelledby="home-more" className="border-t-4 border-line bg-surface">
+                <h3 id="home-more" className="scroll-mt-28 px-6 pt-6 text-[11px] font-extrabold tracking-[0.12em] text-accent sm:px-9">
+                  MORE <span className="font-semibold tracking-normal text-muted">· 같은 날 나온 다른 소식 {more.length}건</span>
+                </h3>
+                <div className="divide-y divide-line">
+                  {more.map((s, i) => (
+                    <StoryBrief key={s.slug} s={s} number={main.length + i + 1} />
+                  ))}
+                </div>
+              </section>
+            ) : null}
           </PaperCard>
-          <WideLink href={issueHref(latest.date)}>전체 보기 ↓</WideLink>
+          <WideLink href={issueHref(latest.date)}>이 브리핑 따로 보기 · 공유하기</WideLink>
           {/* 구독 영역: 구독자 수 카드는 표시할 수 있을 때만(확인된 값 · 개발 미리보기) 옆에 둔다. 모바일은 아래로 */}
           {subscriberCountForDisplay() !== null ? (
             <div className="mt-6 grid gap-3 sm:grid-cols-[minmax(0,1fr)_220px] sm:items-stretch">
@@ -167,7 +184,7 @@ export default function HomePage() {
         {past.length > 0 ? (
           <section aria-labelledby="home-past">
             <SectionLabel href="/newsletters/" more="전체 보기">
-              <span id="home-past">지난 뉴스레터</span>
+              <span id="home-past">지난 브리핑</span>
             </SectionLabel>
             <DarkCard className="divide-y divide-night-line">
               {past.map((issue) => (
