@@ -101,10 +101,10 @@ const daysBetween = (a, b) => Math.round((Date.parse(`${a}T00:00:00Z`) - Date.pa
 
 /**
  * 자동 발행 대상: 원고 판정 PUBLISHABLE + 점검 PASS, 또는 REVIEW라도 사유가 모두 가벼운 품질 권고뿐인 원고. 같은 slug는 하나도 고르지 않음.
- * 신선도(2026-12-06 운영자 결정): 원문 발표일(eventDate)이 오늘(한국 시간)로부터 maxAgeDays일 이내인 원고만.
+ * 신선도(2026-12-06 운영자 결정): 원문 발표일(eventDate)이 오늘(한국 시간)로부터 maxAgeDays일(기본 5일, 2026-12-07 2일→5일) 이내인 원고만. 기사는 원문 발표일 날짜로 실리므로 날짜는 어긋나지 않는다.
  * 며칠 지난 발표를 오늘 올리면 '올린 날'과 '원문 날짜'가 어긋나 보여 신뢰가 떨어지므로, 오래된 원고는 PR에 남겨 사람이 판단한다.
  */
-export function autoSelect(doc, existing, { today = kstToday(), maxAgeDays = 2 } = {}) {
+export function autoSelect(doc, existing, { today = kstToday(), maxAgeDays = 5 } = {}) {
   const count = new Map();
   for (const d of doc.drafts ?? []) count.set(d.story?.slug, (count.get(d.story?.slug) ?? 0) + 1);
   return (doc.drafts ?? [])
@@ -171,7 +171,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const selI = argv.indexOf("--auto-select");
   if (selI >= 0) {
     const out = argv[selI + 1];
-    const maxAgeDays = Number(process.env.AUTO_PUBLISH_MAX_AGE_DAYS || 2);
+    const maxAgeDays = Number(process.env.AUTO_PUBLISH_MAX_AGE_DAYS || 5);
     const today = kstToday();
     const picked = autoSelect(doc, existing, { today, maxAgeDays });
     const stale = (doc.drafts ?? []).filter((d) => d.verdict === "PUBLISHABLE" && d.story?.eventDate && daysBetween(today, d.story.eventDate) > maxAgeDays);
