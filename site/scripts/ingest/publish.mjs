@@ -145,6 +145,8 @@ for (const file of fs.readdirSync(EDITORIAL_DIR).filter((f) => f.endsWith(".json
       publishedAt: prev?.publishedAt ?? now,
       updatedAt: changed ? now : (prev?.updatedAt ?? now),
       ...sourceOf(c),
+      // 발표일을 원문 페이지 게시일로 정정한 기사(편집 항목 eventDate 지정)는 원문 게시일 표시도 같은 날로 맞춘다 (2026-12-06 날짜 정정)
+      ...(d.eventDate && d.eventDate !== String(c.publishedAt).slice(0, 10) ? { sourcePublishedAt: `${d.eventDate}T00:00:00.000Z` } : {}),
       contentType: "NEWS",
       status: "published",
       backfilled: prev?.backfilled ?? eventDate < now,
