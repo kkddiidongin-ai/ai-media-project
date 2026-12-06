@@ -3,7 +3,7 @@
 # 매주 월~금 아침(한국 시간 08:37 예약, GitHub 예약 실행은 늦어질 수 있음)에 가장 최근 발행된 호를 구독자에게 보낸다.
 # 하는 일: scripts/newsletter/daily-auto.mjs (보낼 호 고르기 → 받는 사람 수 확인 → Resend Broadcast 발송 → 기록)
 #   - 하루 1통, 같은 호는 두 번 보내지 않음, 최근 3일 안의 새 호가 없으면 보내지 않음
-#   - 받는 사람이 NEWSLETTER_DAILY_MAX_RECIPIENTS(기본 95명)를 넘으면 멈춤 (Resend 무료 요금제 하루 100통)
+#   - 저장된 연락처가 NEWSLETTER_DAILY_MAX_RECIPIENTS(기본 1,000명)를 넘으면 멈춤 (Resend 무료 요금제: 단체 발송은 연락처 1,000명까지 무제한)
 # 켜기/끄기: Settings → Secrets and variables → Actions → Variables → NEWSLETTER_DAILY_AUTO_ENABLED = true
 # 발송 Secret은 기존 'newsletter-send' Environment의 것을 쓴다 (RESEND_API_KEY · RESEND_AUDIENCE_ID).
 #   그 Environment에 Required reviewers가 걸려 있으면 매일 승인을 눌러야 보내진다 — 완전 자동으로 하려면 해제한다.
