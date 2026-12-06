@@ -40,7 +40,7 @@ export const DEFAULTS = {
   maxItemsPerSource: 60, // 소스당 한 실행에서 새로 여는 글 페이지 수(배치). 남은 주소는 다음 실행으로 이월
   maxPublishPerDay: 0, // 0 = 발행 추천 총량 상한 없음 (Phase 7.2). 양수로 주면 예전처럼 상한 + 회사 다양성 규칙
   maxEvidenceFetches: 40, // 한 실행의 근거 확인 배치. 남은 후보는 대기열로 이월 (버리지 않음)
-  maxLlmCalls: 6, // 한 실행의 원고 생성 배치. 남은 추천은 '작성 대기'로 이월
+  maxLlmCalls: 12, // 한 실행의 원고 생성 배치 (2026-12-06: 6 → 12, 하루 2회 실행 = 최대 24건). 남은 추천은 '작성 대기'로 이월
   timeBudgetMs: 20 * 60_000, // 한 실행의 처리 시간 예산. 넘으면 남은 작업을 대기열에 두고 멈춘다 (Actions 시간 제한 대비)
   maxOutputTokens: 3000, // 사고(thinking) 토큰도 여기에 포함된다
   llmTimeoutMs: 60_000,

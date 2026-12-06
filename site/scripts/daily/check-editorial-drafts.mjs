@@ -86,16 +86,27 @@ export function checkDraft(d, existing) {
   if ((dup.result === "UNCERTAIN" || dup.result === "UPDATE_EXISTING") && dup.matchSlug !== d.relatedStory?.slug) fail.push(`기존 기사 ${dup.matchSlug}와 관련 — relatedStory로 관계를 밝혀야 함`);
   for (const x of s.secondarySources ?? [])
     if (existing.stories.some((st) => aliasUrl(canonicalUrl(st.sourceUrl)) === aliasUrl(canonicalUrl(x.sourceUrl)))) fail.push(`추가 출처가 기존 기사 원문과 같음: ${x.sourceUrl}`);
-  return { slug: s.slug, verdict: fail.length ? "FAIL" : review.length ? "REVIEW" : "PASS", quality: q.status, duplicate: dup.result, matchSlug: dup.matchSlug ?? null, fail, review };
+  return { slug: s.slug, verdict: fail.length ? "FAIL" : review.length ? "REVIEW" : "PASS", quality: q.status, qualityReasons: q.reasons ?? [], duplicate: dup.result, matchSlug: dup.matchSlug ?? null, fail, review };
 }
 
-/** 자동 발행 대상: 원고 판정 PUBLISHABLE + 점검 PASS (REVIEW·FAIL은 제외), 같은 slug는 하나도 고르지 않음 */
+/**
+ * 자동 발행에서 받아 주는 '가벼운' 품질 REVIEW 사유 (2026-12-06 운영자 요청: 하루 발행량을 적정 수준으로).
+ * 사실 정확도와 무관한 문체·분량 권고만 해당한다. 숫자·근거·중복·사실 수 부족·제목 반복·영향 설명 부족은 여전히 제외.
+ */
+export const SOFT_QUALITY_REVIEWS = new Set(["일반 기사 권장 분량(400자) 미달", "이전 상태·변화 맥락 약함", "단신 권장 분량(150자) 미달"]);
+
+/** 자동 발행 대상: 원고 판정 PUBLISHABLE + 점검 PASS, 또는 REVIEW라도 사유가 모두 가벼운 품질 권고뿐인 원고. 같은 slug는 하나도 고르지 않음 */
 export function autoSelect(doc, existing) {
   const count = new Map();
   for (const d of doc.drafts ?? []) count.set(d.story?.slug, (count.get(d.story?.slug) ?? 0) + 1);
   return (doc.drafts ?? [])
-    .filter((d) => d.verdict === "PUBLISHABLE" && count.get(d.story?.slug) === 1 && /^[a-z0-9-]+$/.test(d.story?.slug ?? ""))
-    .filter((d) => checkDraft(d, existing).verdict === "PASS")
+    // 주소가 될 slug는 두 단어 이상 (예: 'gpu' 한 단어는 너무 일반적이라 사람이 고쳐서 발행)
+    .filter((d) => d.verdict === "PUBLISHABLE" && count.get(d.story?.slug) === 1 && /^[a-z0-9]+(?:-[a-z0-9]+)+$/.test(d.story?.slug ?? ""))
+    .filter((d) => {
+      const r = checkDraft(d, existing);
+      if (r.verdict === "PASS") return true;
+      return r.verdict === "REVIEW" && r.fail.length === 0 && r.qualityReasons.length > 0 && r.qualityReasons.every((x) => SOFT_QUALITY_REVIEWS.has(x));
+    })
     .map((d) => d.story.slug);
 }
 

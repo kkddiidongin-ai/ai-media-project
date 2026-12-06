@@ -21,7 +21,7 @@ import { checkGeminiBudget, geminiTierBlocker, isQuotaError, recordGeminiCall } 
 /** 프롬프트·출력 형식 버전: 바뀌면 같은 후보라도 새로 만든다 (그 전엔 재사용) */
 // draft-v2 (2026-11-15): 본문 속 근거 표시 금지 · 합니다체 · 범위 확대 금지 · 근거에 답이 있는 것은 unknowns에 쓰지 않음
 // draft-v3 (2026-11-15): 이름을 세거나 계산한 숫자 금지 · 발표/완료/계획/협의 구분 · 제목·요약도 같은 기준 · 고유명사 원문 대조 · 의미 축소·확대 번역 금지
-export const PROMPT_VERSION = "draft-v3";
+export const PROMPT_VERSION = "draft-v4";
 
 /**
  * 확인한 모델만 쓴다. 출처: https://platform.claude.com/docs/en/about-claude/models/overview ·
@@ -89,7 +89,7 @@ export const SYSTEM = `당신은 한국어 AI 뉴스 미디어 'AI마중'의 편
 17. 원문의 의미를 좁히거나 넓혀 옮기지 않습니다: 'all other formats'를 '대부분'으로, 'some'을 '모든'으로, 'highlight text to ask questions'를 '강조해 수정 요청'으로 바꾸지 않습니다. 원문의 조건·대상·동작을 그대로 옮깁니다.
 출력은 JSON 하나만 (설명 문장·코드 블록 없이).`;
 
-const LENGTH = { SHORT: "본문 약 150~350자", STANDARD: "본문 약 400~800자" };
+const LENGTH = { SHORT: "본문 약 150~350자, 확인 사실(facts) 2개 이상", STANDARD: "본문 약 450~800자, 확인 사실(facts)은 근거가 있는 만큼 3개 이상, 근거에 이전 상태·기존 방식이 있으면 무엇이 달라졌는지 함께" };
 
 export function buildPrompt(candidate, evidence, { categories, topics, suggestedDepth }) {
   const ev = evidence.ledger.map((e) => `[${e.id}] (${e.kind}, ${e.source}, ${e.publishedAt?.slice(0, 10) ?? "날짜 없음"}) ${e.text}`).join("\n");

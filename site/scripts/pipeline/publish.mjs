@@ -27,6 +27,12 @@ export function savePublications(list, file = PUBLICATIONS_FILE) {
   fs.writeFileSync(file, JSON.stringify(list, null, 2) + "\n");
 }
 
+/** next/font/google가 빌드 중 글꼴을 못 받아 실패한 경우 (네트워크 일시 오류) */
+export const FONT_FETCH_FAIL = /next\/font|font\/google|fonts\.(?:googleapis|gstatic)\.com|Failed to fetch[^\n]*font/i;
+const sleepMs = (ms) => {
+  if (ms > 0) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+};
+
 const npmRun = (script) => {
   const r = spawnSync(process.platform === "win32" ? "npm.cmd" : "npm", ["run", "-s", script], { cwd: ROOT, encoding: "utf8", shell: process.platform === "win32" });
   return { ok: r.status === 0, out: `${r.stdout ?? ""}${r.stderr ?? ""}`.slice(-4000) };
@@ -65,7 +71,15 @@ export function publishApproved(o) {
   };
   writePackage(pkg);
   log(`편집 항목 ${pkg.editorial.length}건 · 후보 ${pkg.candidates.length}건 반영 → npm run publish:daily`);
-  const step = runStep("publish:daily");
+  let step = runStep("publish:daily");
+  // 빌드 중 Google 글꼴(next/font/google) 내려받기가 일시적으로 실패하면 build·qa:routes만 다시 한다 (최대 2번, 30초 간격).
+  // publish:stories·qa:content·tsc·lint는 이미 통과했으므로 다시 돌리지 않는다. 2026-12-06 첫 자동 발행에서 실제로 발생.
+  for (let i = 0; !step.ok && FONT_FETCH_FAIL.test(step.out) && i < 2; i++) {
+    log(`글꼴 내려받기 실패로 빌드 재시도 ${i + 1}/2`);
+    sleepMs(o.retryDelayMs ?? 30000);
+    const b = runStep("build");
+    step = b.ok ? runStep("qa:routes") : b;
+  }
   if (!step.ok) {
     restore();
     return { ok: false, stage: "publish:daily", problems: ["publish:daily 실패 — 반영한 ingest 파일을 되돌렸습니다", step.out.slice(-800)] };

@@ -2,14 +2,14 @@
  * Gemini 무료 등급 안전장치 (Phase 7.3) — 무료 여부가 불확실하면 부르지 않는다
  *
  *   - 결제 등급: DAILY_GEMINI_BILLING_TIER=free 로 운영자가 직접 확인해 표시해야만 호출 (paid·빈 값·그 밖은 차단)
- *   - AI마중 자체 예산: 하루 최대 8회 · 요청 간격 20초 이상 · 동시에 1개. 실패한 요청도 1회로 센다 (호출 '전'에 기록)
+ *   - AI마중 자체 예산: 하루 최대 24회(2026-12-06: 8 → 24, 하루 2회 실행 × 12건) · 요청 간격 20초 이상 · 동시에 1개. 실패한 요청도 1회로 센다 (호출 '전'에 기록)
  *   - 429 · RESOURCE_EXHAUSTED: 다시 시도하지 않고 그날(태평양 시간 기준) 남은 호출을 모두 멈춘다
  *   - 사용 기록은 처리 대기열 파일(pipeline-queue.json)의 gemini 칸에 남아 DAILY 실행끼리 같은 예산을 쓴다
  *     (workflow concurrency 'aimajung-daily'로 DAILY 실행은 한 번에 하나). 이 예산은 AI마중 자동화 몫일 뿐이고,
  *     같은 Google 프로젝트의 다른 사용량은 여기서 알 수 없다 — 프로젝트 전체 무료 잔여량을 보장하지 않는다.
  * 무료 한도는 Google AI Studio 기준 태평양 시간 자정에 초기화되므로 하루 구분도 태평양 시간으로 한다.
  */
-export const GEMINI_SAFE = { maxPerDay: 8, minIntervalMs: 20_000 };
+export const GEMINI_SAFE = { maxPerDay: 24, minIntervalMs: 20_000 };
 
 export const pacificDay = (ms) =>
   new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(ms));
