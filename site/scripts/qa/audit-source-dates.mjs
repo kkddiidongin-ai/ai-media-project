@@ -49,6 +49,11 @@ export function extractPublished(html) {
     const content = /\bcontent=["']([^"']+)["']/i.exec(tag)?.[1];
     if (content && metaNames.includes(key)) tries.push({ value: content, method: `meta ${key}` });
   }
+  // 2.5) 페이지에 실린 데이터(JSON)의 게시일 필드 (Next.js 등 — openai.com은 JSON-LD·meta가 없음)
+  for (const key of ["datePublished", "publishedAt", "publicationDate", "publishDate", "published_at", "publishedDate", "firstPublishedAt"]) {
+    const m = new RegExp(`\\\\?"${key}\\\\?"\\s*:\\s*\\\\?"(\\d{4}-\\d{2}-\\d{2}[^"\\\\]*)`).exec(html);
+    if (m) tries.push({ value: m[1], method: `data ${key}` });
+  }
   // 3) <time datetime>
   const t = /<time\b[^>]*\bdatetime=["']([^"']+)["']/i.exec(html);
   if (t) tries.push({ value: t[1], method: "time datetime" });
