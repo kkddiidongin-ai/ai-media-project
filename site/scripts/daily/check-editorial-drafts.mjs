@@ -89,10 +89,21 @@ export function checkDraft(d, existing) {
   return { slug: s.slug, verdict: fail.length ? "FAIL" : review.length ? "REVIEW" : "PASS", quality: q.status, duplicate: dup.result, matchSlug: dup.matchSlug ?? null, fail, review };
 }
 
+/** 자동 발행 대상: 원고 판정 PUBLISHABLE + 점검 PASS (REVIEW·FAIL은 제외), 같은 slug는 하나도 고르지 않음 */
+export function autoSelect(doc, existing) {
+  const count = new Map();
+  for (const d of doc.drafts ?? []) count.set(d.story?.slug, (count.get(d.story?.slug) ?? 0) + 1);
+  return (doc.drafts ?? [])
+    .filter((d) => d.verdict === "PUBLISHABLE" && count.get(d.story?.slug) === 1 && /^[a-z0-9-]+$/.test(d.story?.slug ?? ""))
+    .filter((d) => checkDraft(d, existing).verdict === "PASS")
+    .map((d) => d.story.slug);
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const argv = process.argv.slice(2);
   const onlyI = argv.indexOf("--only");
-  const file = argv.find((a, i) => !a.startsWith("--") && (onlyI < 0 || i !== onlyI + 1));
+  const selArgI = argv.indexOf("--auto-select");
+  const file = argv.find((a, i) => !a.startsWith("--") && (onlyI < 0 || i !== onlyI + 1) && (selArgI < 0 || i !== selArgI + 1));
   if (!file || !fs.existsSync(file)) {
     console.error("사용법: npm run daily:check-drafts -- <editorial-drafts.json> [--only slug,slug]");
     process.exit(1);
@@ -130,6 +141,17 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     console.log(`${r.verdict.padEnd(6)} ${r.slug} · 품질 ${r.quality} · 중복 판정 ${r.duplicate}${r.matchSlug ? ` (${r.matchSlug})` : ""}`);
     for (const x of [...r.fail, ...r.review]) console.log(`   - ${x}`);
   }
-  console.log(bad ? `실패 — 원고 ${bad}건 수정 필요` : `OK — 원고 ${doc.drafts.length}건 점검 통과`);
-  if (bad) process.exitCode = 1;
+  // --auto-select <파일>: 자동 발행용. 원고 파일에서 PUBLISHABLE이고 이 점검도 PASS인 원고만 골라 slug를 쉼표로 적는다.
+  // 하나라도 FAIL이면 전부 멈추는 대신 통과한 원고만 발행하고, 나머지는 PR에 남겨 사람이 판단한다.
+  const selI = argv.indexOf("--auto-select");
+  if (selI >= 0) {
+    const out = argv[selI + 1];
+    const picked = autoSelect(doc, existing);
+    fs.writeFileSync(out, picked.join(","));
+    console.log(picked.length ? `자동 발행 대상 ${picked.length}건: ${picked.join(", ")}` : "자동 발행 대상 없음 (PUBLISHABLE이면서 점검 PASS인 원고가 없음)");
+    process.exitCode = 0;
+  } else {
+    console.log(bad ? `실패 — 원고 ${bad}건 수정 필요` : `OK — 원고 ${doc.drafts.length}건 점검 통과`);
+    if (bad) process.exitCode = 1;
+  }
 }
