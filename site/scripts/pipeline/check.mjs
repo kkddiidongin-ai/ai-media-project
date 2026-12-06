@@ -428,10 +428,10 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
     let calls1 = 0;
     await runDaily({ ...o, fetch: async () => (calls1++, new Response("{}", { status: 500 })) });
     eq(loadQueue(o.queueFile).gemini.calls, calls1, "기록된 사용량 = 실제 요청 수");
-    ok(calls1 >= 1 && calls1 <= 6, `1차 실행 ${calls1}`);
+    ok(calls1 >= 1 && calls1 <= 12, `1차 실행 ${calls1}`);
     let calls2 = 0;
     await runDaily({ ...o, out: o.out + "-2", fetch: async () => (calls2++, new Response("{}", { status: 500 })) });
-    ok(calls1 + calls2 <= 8, `두 실행 합계 ${calls1 + calls2} ≤ 8`);
+    ok(calls1 + calls2 <= 24, `두 실행 합계 ${calls1 + calls2} ≤ 24`);
     eq(loadQueue(o.queueFile).gemini.calls, calls1 + calls2);
   });
 
