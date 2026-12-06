@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "mode": "shadow",
-  "startedAt": "2026-12-06T03:11:00.277Z",
+  "mode": "draft",
+  "startedAt": "2026-12-06T07:53:01.050Z",
   "status": "INCOMPLETE",
   "limits": {
     "windowDays": 3,
@@ -15,8 +15,8 @@
     "llmRetries": 1,
     "maxCostUsd": 0.5
   },
-  "provider": "none",
-  "model": null,
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
   "window": {
     "since": "2026-12-03",
     "until": "2026-12-06",
@@ -962,8 +962,8 @@
       "parsed": 30,
       "matched": 30,
       "found": 30,
-      "inWindow": 13,
-      "kept": 13,
+      "inWindow": 16,
+      "kept": 16,
       "since": "2026-12-03",
       "coverage": {
         "complete": false,
@@ -990,8 +990,8 @@
       "parsed": 30,
       "matched": 30,
       "found": 30,
-      "inWindow": 9,
-      "kept": 9,
+      "inWindow": 7,
+      "kept": 7,
       "since": "2026-12-03",
       "coverage": {
         "complete": false,
@@ -1042,39 +1042,39 @@
     "SKIPPED": 9
   },
   "counts": {
-    "collected": 111,
-    "carriedFromQueue": 54,
-    "NEW": 164,
+    "collected": 112,
+    "carriedFromQueue": 182,
+    "NEW": 292,
     "UPDATE_EXISTING": 0,
-    "DUPLICATE": 1,
+    "DUPLICATE": 2,
     "UNCERTAIN": 0,
-    "PUBLISH": 10,
-    "HOLD": 122,
-    "EXCLUDE": 33,
-    "shortlisted": 19,
-    "evidenceChecked": 19,
-    "drafts": 0,
+    "PUBLISH": 48,
+    "HOLD": 210,
+    "EXCLUDE": 36,
+    "shortlisted": 146,
+    "evidenceChecked": 59,
+    "drafts": 6,
     "draftQa": {
-      "PASS": 0,
-      "REVIEW": 0,
-      "FAIL": 0
+      "PASS": 4,
+      "REVIEW": 1,
+      "FAIL": 1
     },
     "validationFailures": 0,
-    "generationSkippedOrFailed": 0
+    "generationSkippedOrFailed": 43
   },
   "llm": {
-    "provider": "none",
-    "model": null,
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "calls": 6,
+    "inputTokens": 15811,
+    "outputTokens": 3720,
     "estimatedCostUsd": 0,
     "generation": {
-      "attempted": 0,
-      "ok": 0,
+      "attempted": 6,
+      "ok": 6,
       "failed": 0,
-      "skipped": 10,
-      "successRate": null,
+      "skipped": 43,
+      "successRate": 1,
       "quotaHit": false
     },
     "maxCalls": 6,
@@ -1083,19 +1083,19 @@
   "pipeline": {
     "complete": false,
     "pending": {
-      "evidence": 54,
-      "draft": 138,
+      "evidence": 141,
+      "draft": 44,
       "meta": 0,
       "retrySources": 0
     },
     "carriedIn": {
       "evidence": 54,
-      "draft": 0
+      "draft": 128
     },
     "resolvedFromQueue": 0,
     "processed": {
-      "evidenceFetches": 0,
-      "drafted": 0
+      "evidenceFetches": 40,
+      "drafted": 6
     },
     "coverageGaps": [
       {
@@ -2173,6 +2173,96 @@
       "suggestedDepth": "SHORT"
     },
     {
+      "id": "76fdcd435352",
+      "title": "중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-06T16:14:32.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218154",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·MODEL_MENTION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "069de3ce8704",
+      "title": "영국 MI6 국장 \"AI 전례 없는 위험 초래…중국과 위기 핫라인 구축해야\"",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-06T16:07:35.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218148",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "194694d41528",
+      "title": "유튜브, AI로만 만든 음악에 구독 수익 지급 중단…광고 수익은 허용",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-06T16:00:50.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218161",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "ff782ab02a2d",
+      "title": "오픈AI \"최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔\"",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-06T14:55:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218157",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
       "id": "cafb7a2ab7bd",
       "title": "KT, 임원 25% 줄이고 AX 조직 재편…\"젊은 리더·실행 중심 확실 성장\" 추진",
       "source": "AI타임스",
@@ -3207,11 +3297,33 @@
       "stage": "metadata"
     },
     {
-      "id": "598f5c70b71c",
-      "title": "NC AI, 게임 플랫폼 '버스8'에 사운드 생성 AI '바르코' 연동",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-04T14:30:00.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218101",
+      "id": "a8d530ef3f92",
+      "title": "AI 가상 주민이 대피 문자 미리 읽는다…행안부 재난안전 해커톤 대상",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T06:49:47.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261206154617",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "23da87273e6b",
+      "title": "행안부, 방재 자격시험서 AI 안경 부정행위 차단…전파탐지기 도입",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T06:38:51.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261206153844",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "EXCLUDE",
@@ -3223,74 +3335,174 @@
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "163e0d9658de",
-      "title": "딥노이드, '뉴립스'에 병리영상 생성 등 논문 3편 채택",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-04T14:27:58.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218103",
+      "id": "0a210555d1b3",
+      "title": "공무원이 AI로 만든 폭발 사고 분석 도구…행안부 경진대회 최우수상",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T06:18:19.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261206151811",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·MODEL_MENTION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "23cc668b27c5",
+      "title": "행안부·세계은행, 개발도상국 공무원에 공공 AI 도입 교육",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T06:03:03.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261206150246",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "fd760b77f43d",
+      "title": "지희정 그룹장 \"AI가 미디어아트 제작 생산성 10배↑\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T05:29:42.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261206142942",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "84a66e09142b",
+      "title": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T03:39:22.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "273f287028cc",
+      "title": "KISA \"피지컬AI 보안모델 곧 선봬...AI기반 SECaaS 내년 시행\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T03:00:03.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261205212132",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY_MENTION)"
       ],
       "score": 4,
       "importance": 1,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "MODEL_MENTION"
+        "SECURITY_MENTION"
       ],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "32a6512ac244",
-      "title": "뤼튼, IPO 주관사에 모건스탠리 추가...범용 AI 서비스 존속 '미정'",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-04T14:24:57.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218099",
+      "id": "5a2f6217ab67",
+      "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T02:41:32.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261206105702",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)"
       ],
-      "score": 9,
-      "importance": 3,
+      "score": 7,
+      "importance": 2,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "PRODUCT_LAUNCH",
-        "ACQ_INVEST"
+        "PRICING"
       ],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "2b224b8e9397",
-      "title": "메타, AI 기기 '뮤즈 참' 판매 기대 이상...후속 제품 개발 검토",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-04T14:19:21.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218115",
+      "id": "2e53b1354404",
+      "title": "[영상] \"험준한 산길 초속 5m로 달려\"…AI 자율주행 두발 로봇 등장",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T02:21:33.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261205074910",
       "duplicate": "NEW",
       "matchSlug": null,
-      "decision": "HOLD",
+      "decision": "EXCLUDE",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
       ],
-      "score": 5,
-      "importance": 1,
+      "score": 2,
+      "importance": 0,
       "contentType": "NEWS",
       "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH"
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "c0bfc1d61eee",
+      "title": "AI도 SNS도 싫다…美 Z세대가 다시 꺼내 든 폴더폰",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-06T02:20:37.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261205142037",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
       ],
-      "company": "AI타임스",
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
@@ -3428,155 +3640,48 @@
       "stage": "metadata"
     },
     {
-      "id": "e1b998c2a93e",
-      "title": "[르포] 챗봇 넘어 현실 세계로…라스베이거스서 만난 피지컬 AI",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-05T23:18:05.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261205142213",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "b38850d25af3",
-      "title": "고려대, '뉴립스 2026' 개막 행사서 AI 월드 모델 연구 논의",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-05T23:00:02.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261205205111",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "47f9929afc39",
-      "title": "코그니션, 3조 9,527억 원 유치…기업가치 102조 원",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-05T22:28:11.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261206072811",
+      "id": "8ab0a06d4167",
+      "title": "내년 3월부터 대학생 생성형 AI 공동구독…미래대응기금 200억 투입",
+      "source": "전자신문",
+      "publishedAt": "2026-12-06T03:55:48.000Z",
+      "url": "https://www.etnews.com/20261206000075",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 ACQ_INVEST)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·MODEL_MENTION)"
       ],
       "score": 6,
       "importance": 2,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "ACQ_INVEST"
+        "REGULATION",
+        "MODEL_MENTION"
       ],
-      "company": "지디넷코리아",
+      "company": "전자신문",
       "stage": "metadata"
     },
     {
-      "id": "51e5f52818fb",
-      "title": "로블록스 멀티 로그인 해준다더니…신용카드 정보·암호화폐 지갑 털린다",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-05T13:32:22.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261205164939",
+      "id": "3ddcda14a0eb",
+      "title": "비트코인 4만달러선까지 급락…양자컴퓨터發 보안 공포 확산",
+      "source": "전자신문",
+      "publishedAt": "2026-12-06T03:55:26.000Z",
+      "url": "https://www.etnews.com/20261206000074",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)"
       ],
-      "score": 5,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "d72608e78aea",
-      "title": "\"삼성전자, 美냉각업체 모덱서스 인수 막바지\"…역대 최대 규모 M&A",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-05T12:25:48.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261205163358",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 ACQ_INVEST)"
-      ],
-      "score": 6,
+      "score": 7,
       "importance": 2,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "ACQ_INVEST"
+        "PRICING"
       ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "7cfc5ee97572",
-      "title": "AI+국방 의료·온톨로지·클러스터·데이터센터 구축 방안 모색",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-05T07:18:08.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261205161808",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·INFRA)"
-      ],
-      "score": 6,
-      "importance": 2,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PARTNERSHIP",
-        "INFRA"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "b26fa67623aa",
-      "title": "\"젠슨 황, 연간 50~100개 기업 투자 검토…직접 관여 잦아\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-05T03:57:04.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261205114720",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)"
-      ],
-      "score": 9,
-      "importance": 3,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH",
-        "ACQ_INVEST"
-      ],
-      "company": "지디넷코리아",
+      "company": "전자신문",
       "stage": "metadata"
     },
     {
@@ -3686,16 +3791,17 @@
       "stage": "metadata"
     },
     {
-      "id": "4dc3de600365",
-      "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
-      "source": "전자신문",
-      "publishedAt": "2026-12-05T10:48:35.000Z",
-      "url": "https://www.etnews.com/20261205000119",
+      "id": "f2bde108f64c",
+      "title": "Singapore office and government MOU | Anthropic",
+      "source": "Anthropic",
+      "publishedAt": "2026-10-14T08:30:00.000Z",
+      "url": "https://www.anthropic.com/news/singapore-office-opening",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)"
+        "사건 신호 REGULATION·SECURITY_MENTION·PARTNERSHIP (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
       ],
       "score": 8,
       "importance": 3,
@@ -3703,77 +3809,41 @@
       "typePenalty": 0,
       "signals": [
         "REGULATION",
-        "INFRA"
+        "SECURITY_MENTION",
+        "PARTNERSHIP"
       ],
-      "company": "전자신문",
-      "stage": "metadata"
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
     },
     {
-      "id": "2fc15c5a8607",
-      "title": "고점 대비 '30% 뚝' 엔비디아 1조 넘게 사들인 서학개미…청문회 후 변동성은 예측 불가",
-      "source": "전자신문",
-      "publishedAt": "2026-12-05T09:23:18.000Z",
-      "url": "https://www.etnews.com/20261205000110",
+      "id": "116eea760bcf",
+      "title": "HydraFusion updates and new Max option",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-10-14T20:01:35.000Z",
+      "url": "https://github.blog/changelog/2026-10-14-hydrafusion-updates-and-new-max-option",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)"
+        "사건 신호 PRODUCT_LAUNCH·CONSUMER (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
       ],
       "score": 8,
-      "importance": 3,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "REGULATION",
-        "INFRA"
-      ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "e53cc265eb69",
-      "title": "젠슨 황도 청문회선 '모르쇠'…“기억 안 난다” 138번, “모른다” 122번",
-      "source": "전자신문",
-      "publishedAt": "2026-12-05T09:06:56.000Z",
-      "url": "https://www.etnews.com/20261205000109",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY·INFRA)"
-      ],
-      "score": 9,
-      "importance": 3,
+      "importance": 2,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
         "PRODUCT_LAUNCH",
-        "SECURITY",
-        "INFRA"
+        "CONSUMER"
       ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "338b31dda206",
-      "title": "네이버, AI탭에도 광고 넣는다…AI 수익화 박차",
-      "source": "전자신문",
-      "publishedAt": "2026-12-05T08:09:30.000Z",
-      "url": "https://www.etnews.com/20261205000099",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "전자신문",
-      "stage": "metadata"
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
     },
     {
       "id": "0fff098609ae",
@@ -3976,6 +4046,33 @@
       "fromQueue": "evidence"
     },
     {
+      "id": "abedaf2dbb11",
+      "title": "Advancing digital sovereignty with greater control and choice",
+      "source": "Microsoft (Official Blog)",
+      "publishedAt": "2026-10-20T08:20:02.000Z",
+      "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 REGULATION·INFRA (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "INFRA"
+      ],
+      "company": "Microsoft",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
       "id": "4bdfa4285ba8",
       "title": "New Gemini tools for small business owners",
       "source": "Google (The Keyword · AI)",
@@ -3998,6 +4095,40 @@
       "stage": "metadata",
       "carriedFrom": "2026-10-21",
       "fromQueue": "evidence"
+    },
+    {
+      "id": "147a52922e17",
+      "title": "NVIDIA cuDSS Now Generally Available to Accelerate Engineering and Scientific Simulations",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-10-21T10:30:25.000Z",
+      "url": "https://blogs.nvidia.com/blog/cudss-generally-available-engineering-scientific-simulation/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·INFRA (우선순위 10)",
+        "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
     },
     {
       "id": "753fc98bb47c",
@@ -4302,6 +4433,68 @@
       "fromQueue": "evidence"
     },
     {
+      "id": "418ae447f600",
+      "title": "Announcing new ways to customize models with SageMaker AI, without managing GPUs",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-10-22T18:00:04.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·AVAILABILITY·INFRA (우선순위 11)",
+        "근거 확인 통과 (확인 사실 9개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "AVAILABILITY",
+        "INFRA"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "userImpact"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "416b0e09bace",
+      "title": "AWS Continuum for code vulnerabilities is now generally available",
+      "source": "AWS News Blog",
+      "publishedAt": "2026-10-22T20:33:10.000Z",
+      "url": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 AVAILABILITY·SECURITY·SECURITY_MENTION (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY",
+        "SECURITY",
+        "SECURITY_MENTION"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
       "id": "251516e27a00",
       "title": "Stop guessing auto scaling targets for TTS on Amazon SageMaker AI",
       "source": "AWS Machine Learning Blog",
@@ -4449,6 +4642,76 @@
       "fromQueue": "evidence"
     },
     {
+      "id": "45a374d069fd",
+      "title": "Muse Is Now Available in Singapore: The World’s First Personal AI Agent Built for Everyone",
+      "source": "Meta Newsroom",
+      "publishedAt": "2026-10-28T00:00:03.000Z",
+      "url": "https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·CONSUMER (우선순위 11)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "CONSUMER"
+      ],
+      "company": "Meta",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "31f854764086",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "source": "Anthropic",
+      "publishedAt": "2026-10-27T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PARTNERSHIP·REGULATION·SECURITY_MENTION (우선순위 10)",
+        "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 10,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP",
+        "REGULATION",
+        "SECURITY_MENTION"
+      ],
+      "company": "Anthropic",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "userImpact"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
       "id": "747b76bde702",
       "title": "GitHub Copilot supports server-to-server authentication",
       "source": "GitHub Changelog",
@@ -4545,6 +4808,33 @@
       "stage": "metadata",
       "carriedFrom": "2026-10-28",
       "fromQueue": "evidence"
+    },
+    {
+      "id": "3cfd7e486253",
+      "title": "Introducing artifacts for legal work with Claude",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-10-28T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
     },
     {
       "id": "f3aa6dba8d09",
@@ -4674,6 +4964,89 @@
       "fromQueue": "evidence"
     },
     {
+      "id": "4b9ad4180246",
+      "title": "Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work",
+      "source": "Microsoft (Official Blog)",
+      "publishedAt": "2026-10-28T16:51:35.000Z",
+      "url": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Microsoft",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "cc7dd1039630",
+      "title": "AI Scan for repositories in public preview",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-10-28T15:30:00.000Z",
+      "url": "https://github.blog/changelog/2026-10-28-ai-scan-for-repositories-in-public-preview",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PREVIEW·SECURITY (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW",
+        "SECURITY"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "c54e1656c97a",
+      "title": "Code scanning for AI applications in public preview",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-10-28T15:30:00.000Z",
+      "url": "https://github.blog/changelog/2026-10-28-code-scanning-for-ai-applications-in-public-preview",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PREVIEW·SECURITY (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW",
+        "SECURITY"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
       "id": "c07c1c081e78",
       "title": "Dive into new topics with immersive explorations in the Gemini app.",
       "source": "Google (The Keyword · AI)",
@@ -4747,6 +5120,34 @@
       "stage": "metadata",
       "carriedFrom": "2026-10-29",
       "fromQueue": "evidence"
+    },
+    {
+      "id": "85d975255b4f",
+      "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-29T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/anydecisionmodel",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·MODEL_MENTION·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Hugging Face",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
     },
     {
       "id": "c8e557921c23",
@@ -4848,6 +5249,79 @@
       "fromQueue": "evidence"
     },
     {
+      "id": "cabe8a08dfb8",
+      "title": "Configure the ChatGPT desktop app with Amazon Bedrock in AWS GovCloud (US)",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-10-30T17:27:45.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/configure-the-chatgpt-desktop-app-with-amazon-bedrock-in-aws-govcloud-us/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·API_PLATFORM·CONSUMER (우선순위 11)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "API_PLATFORM",
+        "CONSUMER"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "d2dcc5433b77",
+      "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
+      "source": "AWS News Blog",
+      "publishedAt": "2026-11-02T16:45:48.000Z",
+      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·API_PLATFORM (우선순위 10)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
       "id": "4d836f21a02f",
       "title": "Cities Worldwide Build and Scale AI Services With NVIDIA Physical and Agentic AI",
       "source": "NVIDIA Blog",
@@ -4896,6 +5370,97 @@
       "stage": "metadata",
       "carriedFrom": "2026-11-04",
       "fromQueue": "evidence"
+    },
+    {
+      "id": "a05548ef29e1",
+      "title": "GitHub Copilot is now available in Xcode’s coding assistant",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-04T19:10:40.000Z",
+      "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·PREVIEW (우선순위 10)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "PREVIEW"
+      ],
+      "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "00183b004892",
+      "title": "Introducing Personal Finance in Claude",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-05T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "3df4d68063a5",
+      "title": "More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-05T16:00:00.000Z",
+      "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRICING·INFRA (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
     },
     {
       "id": "d7e9e3e89ee7",
@@ -4972,6 +5537,239 @@
       "fromQueue": "evidence"
     },
     {
+      "id": "c5536f6e1237",
+      "title": "NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-09T05:00:00.000Z",
+      "url": "https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·MODEL_MENTION·INFRA·KOREA (우선순위 13)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 13,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION",
+        "INFRA",
+        "KOREA"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "2e186972ef6c",
+      "title": "Introducing Claude Fable 5.2 on AWS",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-09T20:04:37.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-fable-5-2-on-aws/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·AVAILABILITY·API_PLATFORM (우선순위 13)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)",
+        "초안 QA FAIL: 근거에 없는 수치 '9' — \"2026년 11월 9일, Claude Fable 5.2와 Claude Mytho…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열)"
+      ],
+      "score": 13,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "51fd6bae6a94",
+      "title": "NVIDIA Nemotron 3.5 Super VL is now available in Amazon SageMaker JumpStart",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-09T20:01:20.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/nvidia-nemotron-3-5-super-vl-is-now-available-in-amazon-sagemaker-jumpstart/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·AVAILABILITY (우선순위 12)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "51bc8200bfc7",
+      "title": "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-09T05:00:39.000Z",
+      "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL_MENTION·SECURITY_MENTION·KOREA (우선순위 11)",
+        "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION",
+        "SECURITY_MENTION",
+        "KOREA"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "60900222ede9",
+      "title": "From Chips to Skills, NVIDIA and Korea Expand Sovereign AI Collaboration",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-09T05:00:04.000Z",
+      "url": "https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 SECURITY_MENTION·INFRA·KOREA (우선순위 11)",
+        "근거 확인 통과 (확인 사실 9개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY_MENTION",
+        "INFRA",
+        "KOREA"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "5e5a52dee6ef",
+      "title": "NVIDIA, Rebellions and SK Telecom Announce Collaboration to Advance Sovereign AI Infrastructure With NVIDIA NVLink Fusion",
+      "source": "NVIDIA Newsroom (Press Releases)",
+      "publishedAt": "2026-11-09T05:00:00.000Z",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 INFRA·KOREA (우선순위 11)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "KOREA"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "38995d3fca35",
+      "title": "Korea Advances Physical AI Across Industries With NVIDIA",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-09T05:00:40.000Z",
+      "url": "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 KOREA (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
       "id": "81bf65c7110b",
       "title": "Expanding Teen Account Protections to Teens Around the World",
       "source": "Meta Newsroom",
@@ -4994,6 +5792,96 @@
       "stage": "metadata",
       "carriedFrom": "2026-11-10",
       "fromQueue": "evidence"
+    },
+    {
+      "id": "15706f35e993",
+      "title": "Gemini 4 Carbon is now available for developers.",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·SECURITY_MENTION (우선순위 10)",
+        "근거 확인 통과 (확인 사실 6개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "SECURITY_MENTION"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 6,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "45561964eabb",
+      "title": "Working with Claude Sheets, Whiteboards, and Interactive Connectors",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "02e4a20d191a",
+      "title": "Google Cloud launches Gemini for healthcare.",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
     },
     {
       "id": "f8c1a7370c13",
@@ -5046,6 +5934,42 @@
       "fromQueue": "evidence"
     },
     {
+      "id": "52c1a0c9377c",
+      "title": "Introducing Kimi K3.1 Pro on Amazon Bedrock",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-11T01:07:19.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-kimi-k3-1-pro-on-amazon-bedrock/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·API_PLATFORM (우선순위 11)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
       "id": "0fe8b882dbb9",
       "title": "Gemini 4 Carbon in GitHub Copilot",
       "source": "GitHub Changelog",
@@ -5069,6 +5993,33 @@
       "stage": "metadata",
       "carriedFrom": "2026-11-11",
       "fromQueue": "evidence"
+    },
+    {
+      "id": "3bb3af59874a",
+      "title": "Introducing usage-based pricing for Amazon SageMaker AI bidirectional streaming",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-11T15:10:23.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-usage-based-pricing-for-amazon-sagemaker-ai-bidirectional-streaming/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PRICING (우선순위 10)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PRICING"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
     },
     {
       "id": "d6f0075961b7",
@@ -5096,6 +6047,61 @@
       "fromQueue": "evidence"
     },
     {
+      "id": "0566809c6575",
+      "title": "OpenAI Codex on Amazon Bedrock",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-11T23:35:47.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·SECURITY_MENTION·API_PLATFORM (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "SECURITY_MENTION",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "263d7dc4e1e2",
+      "title": "Introducing the Web Search API on Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-11T23:13:16.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-web-search-api-on-amazon-bedrock-agentcore/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·API_PLATFORM (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
       "id": "cce714811b51",
       "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
       "source": "Google (The Keyword · AI)",
@@ -5119,7 +6125,2813 @@
       "stage": "metadata",
       "carriedFrom": "2026-11-12",
       "fromQueue": "evidence"
+    },
+    {
+      "id": "85bacafff424",
+      "title": "Run agents securely and efficiently with the next generation AgentCore runtime",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-12T17:59:59.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/run-agents-securely-and-efficiently-with-the-next-generation-agentcore-runtime/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRICING·SECURITY_MENTION·API_PLATFORM (우선순위 10)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING",
+        "SECURITY_MENTION",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "5b59c75a11e5",
+      "title": "Operate Claude Managed Agents inside your security perimeter",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-12T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·PREVIEW·SECURITY_MENTION (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "PREVIEW",
+        "SECURITY_MENTION"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "a8d5fa7d24b3",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-11-12T18:00:50.000Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "21ab7432dba4",
+      "title": "Introducing Claude Meetings, now in beta",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-12T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/claude-meetings",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·PREVIEW (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "PREVIEW"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "8f2daa11c505",
+      "title": "When One GPU Isn’t Enough: Serving GLM-5.3 Across Two NVIDIA DGX Stations with vLLM",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-11-13T17:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 INFRA·MODEL_MENTION (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "MODEL_MENTION"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "18a36c2817e7",
+      "title": "GitHub Enterprise Server support in the GitHub Copilot app",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-13T18:27:13.000Z",
+      "url": "https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·CONSUMER (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "17e30fb78274",
+      "title": "Claim your Google Cloud Credits in Google AI Studio",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-13T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-cloud-credits-gdp-ai-studio/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRICING (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "94d8e8d36570",
+      "title": "Route coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-13T22:30:12.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRICING·API_PLATFORM·MODEL_MENTION (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 3,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "PRICING",
+        "API_PLATFORM",
+        "MODEL_MENTION"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "41b9d660ec27",
+      "title": "OpenFold3 on Amazon SageMaker JumpStart: Predict biomolecular structures",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-13T21:53:40.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PREVIEW·INFRA (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PREVIEW",
+        "INFRA"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "8f0be0dad7c5",
+      "title": "Publish a Sheets canvas as a standalone link",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-11-11T21:58:56.335Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 3,
+      "contentType": "CUSTOMER_STORY",
+      "typePenalty": -3,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "86a8847fe78f",
+      "title": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way To See the World",
+      "source": "Samsung Newsroom",
+      "publishedAt": "2026-11-12T23:00:00.000Z",
+      "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "KOREA"
+      ],
+      "company": "Samsung",
+      "stage": "evidence",
+      "evidenceStatus": "TIMEOUT",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "cfc794051fa7",
+      "title": "Finding the Perfect TV: A Guide to Samsung TVs",
+      "source": "Samsung Newsroom",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "url": "https://news.samsung.com/global/finding-the-perfect-tv-a-guide-to-samsung-tvs",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 KOREA (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "Samsung",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "46b48e728e81",
+      "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-16T00:00:28.000Z",
+      "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 KOREA (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "4cd283f18910",
+      "title": "NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents",
+      "source": "NVIDIA Newsroom (Press Releases)",
+      "publishedAt": "2026-11-16T16:00:00.000Z",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·MODEL_MENTION·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "f757626f23d5",
+      "title": "Regional voices are rolling out in the Gemini app.",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-16T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·CONSUMER (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "1a45a81e9082",
+      "title": "New AI training performance benchmarks for Google TPUs",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-16T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 RESEARCH_RESULT·INFRA (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "RESEARCH_RESULT",
+        "INFRA"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "2799af16e9a0",
+      "title": "Bulk start AI Scan for repositories",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-16T15:50:22.000Z",
+      "url": "https://github.blog/changelog/2026-11-16-bulk-start-ai-scan-for-repositories",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 SECURITY·SECURITY_MENTION (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY",
+        "SECURITY_MENTION"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "6f916eab7b0f",
+      "title": "NVIDIA Expands Vera CPU Platform to Accelerate Scientific Discovery",
+      "source": "NVIDIA Newsroom (Press Releases)",
+      "publishedAt": "2026-11-16T16:00:00.000Z",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-expands-vera-cpu-platform-to-accelerate-scientific-discovery",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 RESEARCH_RESULT·INFRA (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "RESEARCH_RESULT",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "2f7ff3d5ef40",
+      "title": "Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone",
+      "source": "Meta Newsroom",
+      "publishedAt": "2026-11-17T18:00:31.000Z",
+      "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/",
+      "duplicate": "DUPLICATE",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "중복: 같은 날 다른 출처의 같은 발표 (Meta Newsroom)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "CONSUMER"
+      ],
+      "company": "Meta",
+      "stage": "metadata",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "0f81d901dab5",
+      "title": "Reason over time-series data with OpenTSLM on Amazon SageMaker JumpStart",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-17T18:06:44.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reason-over-time-series-data-with-opentslm-on-amazon-sagemaker-jumpstart/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·API_PLATFORM (우선순위 11)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "3574711074a4",
+      "title": "Linked billing on the Claude Platform",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRICING·PREVIEW·API_PLATFORM (우선순위 10)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING",
+        "PREVIEW",
+        "API_PLATFORM"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "1fae7e83ee21",
+      "title": "MAI Code 2 and MAI Code 2 Flash in GitHub Copilot",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-17T18:01:45.000Z",
+      "url": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "dec08682255b",
+      "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-17T14:00:10.000Z",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·INFRA (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "2b90807377a9",
+      "title": "GitHub Copilot Evals is now in public preview",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-17T18:00:33.000Z",
+      "url": "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PREVIEW (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "1e308b5aafc0",
+      "title": "Getting AI out of the demo and into businesses globally",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-17T19:05:22.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/getting-ai-out-of-the-demo-and-into-businesses-globally/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 AVAILABILITY (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "96ff71f54c6e",
+      "title": "OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-17T20:20:29.000Z",
+      "url": "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·AVAILABILITY (우선순위 12)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "contextNeed",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "66e881bc1bed",
+      "title": "Let GitHub Copilot interact with your browser",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-17T18:00:00.000Z",
+      "url": "https://github.blog/changelog/2026-11-17-let-github-copilot-interact-with-your-browser",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·PREVIEW·CONSUMER (우선순위 11)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "PREVIEW",
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "e65aea8e9b4d",
+      "title": "NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout",
+      "source": "NVIDIA Newsroom (Press Releases)",
+      "publishedAt": "2026-11-17T22:18:00.000Z",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 INFRA·KOREA (우선순위 11)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "KOREA"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "a0b577be525f",
+      "title": "같은 GPU로 더 많은 AI 요청을 처리할 수 있을까? ― KV 캐시 오프로딩 × EPP 라우팅: 계산 결과를 오래 남기고, 다음 요청이 그 결과를 찾아가게 하기",
+      "source": "Kakao Tech",
+      "publishedAt": "2026-11-17T15:00:00.000Z",
+      "url": "https://tech.kakao.com/posts/848",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 INFRA·MODEL_MENTION (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "MODEL_MENTION"
+      ],
+      "company": "Kakao Tech",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "8e6075d168e0",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·CONSUMER (우선순위 11)",
+        "근거 확인 통과 (확인 사실 6개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "CONSUMER"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 6,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "73cbb6e1d85f",
+      "title": "if(kakao)26 현장 스케치",
+      "source": "Kakao Tech",
+      "publishedAt": "2026-11-16T15:00:00.000Z",
+      "url": "https://tech.kakao.com/posts/849",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 KOREA (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "Kakao Tech",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "4fa9b68dcd97",
+      "title": "Share skills and add files from Google Drive, Gemini Notebook and Google Photos to your skills in the Gemini app",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-11-16T21:25:28.725Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·CONSUMER (우선순위 10)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "b898a1b2127c",
+      "title": "Introducing Gemini 4 Neon",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "663fa60cff59",
+      "title": "Introducing the Amazon SageMaker JumpStart Model Leaderboard",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-18T22:31:04.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "f9b17ed5db16",
+      "title": "Customize GitHub Copilot for your team",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-18T16:00:13.000Z",
+      "url": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "25c96fa5a216",
+      "title": "Anthropic prices initial public offering",
+      "source": "Anthropic",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRICING (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "eacbd26a911f",
+      "title": "Introducing workload recovery and expanded infrastructure checks on Amazon SageMaker HyperPod",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-18T23:03:29.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-workload-recovery-and-expanded-infrastructure-checks-on-amazon-sagemaker-hyperpod/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·INFRA (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "cc3b86f9d99d",
+      "title": "Connect Supabase, Box, Calendly, and more to Copilot",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-18T22:04:50.000Z",
+      "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PREVIEW (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "2f744659d905",
+      "title": "Genie 4 is now available on the Gemini API.",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·AVAILABILITY·API_PLATFORM (우선순위 13)",
+        "근거 확인 통과 (확인 사실 5개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 13,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "API_PLATFORM"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 5,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "contextNeed",
+        "distinctFacts",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "b00f82b6db94",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·PREVIEW·API_PLATFORM (우선순위 10)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "PREVIEW",
+        "API_PLATFORM"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "b4c1c8bf4549",
+      "title": "We’re partnering with Blue Origin on our first heavy-lift Project Suncatcher launch.",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PARTNERSHIP·INFRA (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PARTNERSHIP",
+        "INFRA"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "7d178e69df61",
+      "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-11-19T17:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 ACQ_INVEST·INFRA (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "ACQ_INVEST",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "58ab887d6a72",
+      "title": "PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-19T17:28:47.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/polyai-dialog-rsn-1-is-now-on-amazon-sagemaker-jumpstart/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL_MENTION·SECURITY_MENTION·API_PLATFORM (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION",
+        "SECURITY_MENTION",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "1993e3871a44",
+      "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-20T18:24:06.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·INFRA (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "d47187ac7d51",
+      "title": "Amazon SageMaker Inference: 2026 launches in review, part 2",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-20T00:34:07.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·INFRA (우선순위 11)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "userImpact"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "2fc66815c5be",
+      "title": "Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-19T21:28:18.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 RESEARCH_RESULT·INFRA·API_PLATFORM (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "RESEARCH_RESULT",
+        "INFRA",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "5590d4d47ed2",
+      "title": "Amazon Polly launches voice cloning: A unique voice for your brand",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-19T19:53:32.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "1a7867b3a729",
+      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-19T20:00:15.000Z",
+      "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 AVAILABILITY·INFRA (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "211fbe8009a4",
+      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Hugging Face",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "e7354365dbd8",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+      "source": "Anthropic",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRICING (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "668baa710142",
+      "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-20T23:07:03.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·API_PLATFORM (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "5259c7996b79",
+      "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-20T22:35:24.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·API_PLATFORM (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "26e2979e9c83",
+      "title": "Meta ads is now available in AWS Quick",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-22T01:59:13.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "559786d9ff93",
+      "title": "GPU 노드 검증 자동화: 상시 점검부터 부하 검증까지",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-23T05:33:36.000Z",
+      "url": "https://d2.naver.com/helloworld/7131556",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 INFRA·KOREA·PRODUCT_LAUNCH (우선순위 14)",
+        "근거 확인 통과 (확인 사실 6개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 14,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "KOREA",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 6,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "93b6db033cfa",
+      "title": "AI 신입사원을 뉴스 데이터 시니어로 키우는 레포, news-data",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-23T07:51:06.000Z",
+      "url": "https://d2.naver.com/helloworld/3284900",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH (우선순위 12)",
+        "근거 확인 통과 (확인 사실 9개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "229117d49884",
+      "title": "새벽 3시 54분, Agent가 먼저 분석하고 처리했습니다",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-23T07:03:24.000Z",
+      "url": "https://d2.naver.com/helloworld/1126768",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH (우선순위 12)",
+        "근거 확인 통과 (확인 사실 6개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 6,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "b07cdca96dde",
+      "title": "뇌를 닮은 세컨드 브레인: 토큰 낭비 없는 RAG",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-23T06:19:13.000Z",
+      "url": "https://d2.naver.com/helloworld/5087915",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH (우선순위 12)",
+        "근거 확인 통과 (확인 사실 5개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 5,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "dd57df53947d",
+      "title": "Spark 배치 파이프라인 Distributed Tracing 도입",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-23T05:02:11.000Z",
+      "url": "https://d2.naver.com/helloworld/2526679",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH (우선순위 12)",
+        "근거 확인 통과 (확인 사실 6개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 6,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "1edc7c7aab15",
+      "title": "온톨로지, 구축에서 활용까지. 질문이 답을 설계한다.",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-19T06:57:02.000Z",
+      "url": "https://d2.naver.com/helloworld/5037527",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH (우선순위 12)",
+        "근거 확인 통과 (확인 사실 7개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 7,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "bf72f4a50b82",
+      "title": "Devops Agent 리포트 오이데~ 평가 야호~",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-19T06:47:44.000Z",
+      "url": "https://d2.naver.com/helloworld/0118355",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH·MODEL_MENTION (우선순위 12)",
+        "근거 확인 통과 (확인 사실 5개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 5,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "5b50dfc018bd",
+      "title": "부족한 건 모델이 아니라 팀 문서였다: 팀 공유 지식층 Third Brain 구축기",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-19T05:36:19.000Z",
+      "url": "https://d2.naver.com/helloworld/2622882",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH (우선순위 12)",
+        "근거 확인 통과 (확인 사실 6개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 6,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "1fa47c423ba1",
+      "title": "Introducing file slicing controls in the Gemini API",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·API_PLATFORM (우선순위 10)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "e277391e1ad3",
+      "title": "Introducing Claude Ship",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "541e4e5d4292",
+      "title": "Issue statuses and repository boards are in public preview",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-23T20:37:11.000Z",
+      "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PREVIEW (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "7f47a4932182",
+      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PREVIEW·SECURITY (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PREVIEW",
+        "SECURITY"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "f3f6304a8cca",
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-24T05:01:14.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PREVIEW·API_PLATFORM (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "44f76c8bfa0f",
+      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·PREVIEW (우선순위 10)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "PREVIEW"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "bdeaaf77ada1",
+      "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+      "source": "Meta Newsroom",
+      "publishedAt": "2026-11-24T06:00:04.000Z",
+      "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "Meta",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "38f3d822d564",
+      "title": "Turn artifacts into Mac and Windows apps",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PREVIEW (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "eba0144b322c",
+      "title": "OmniEvaluator: AI 모델과 에이전트를 위한 통합 평가 프레임워크",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-25T04:38:18.000Z",
+      "url": "https://d2.naver.com/helloworld/4331341",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 API_PLATFORM·KOREA·PRODUCT_LAUNCH·MODEL_MENTION (우선순위 13)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 13,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "API_PLATFORM",
+        "KOREA",
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "6c34d3344f21",
+      "title": "운영자의 시간을 아끼는 AI 에이전트 2부 - MCP 부터 Agent 설계까지",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-25T07:01:41.000Z",
+      "url": "https://d2.naver.com/helloworld/5073599",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH (우선순위 12)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "37be35428811",
+      "title": "운영자의 시간을 아끼는 AI 에이전트 1부 - RCA·Q&A 운영 지식그래프",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-25T06:35:15.000Z",
+      "url": "https://d2.naver.com/helloworld/6934862",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH·MODEL_MENTION (우선순위 12)",
+        "근거 확인 통과 (확인 사실 8개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 8,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "b620991c7368",
+      "title": "AI가 만든 결과를 그대로 믿고 계신가요?",
+      "source": "NAVER D2",
+      "publishedAt": "2026-11-25T05:19:42.000Z",
+      "url": "https://d2.naver.com/helloworld/5512498",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 KOREA·PRODUCT_LAUNCH (우선순위 12)",
+        "근거 확인 통과 (확인 사실 5개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NAVER D2",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 5,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "c0d40e212e2d",
+      "title": "Copilot code review billing will default to the organization",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-25T22:18:03.000Z",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRICING (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "02a088434703",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-11-26T11:37:17.000Z",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·RESEARCH_RESULT (우선순위 11)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "RESEARCH_RESULT"
+      ],
+      "company": "Hugging Face",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "74bd35bb1a96",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·SECURITY·SECURITY_MENTION (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "SECURITY",
+        "SECURITY_MENTION"
+      ],
+      "company": "Anthropic",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "4dbb5820bd85",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-11-30T16:17:39.000Z",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Hugging Face",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "4c2f3d837df9",
+      "title": "Introducing Mistral Multimodal Embed",
+      "source": "Mistral AI",
+      "publishedAt": "2026-11-30T12:00:18.000Z",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·MODEL_MENTION·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Mistral",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "ab032c4e5037",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-30T18:55:54.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 REGULATION·API_PLATFORM·MODEL_MENTION (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 3,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "REGULATION",
+        "API_PLATFORM",
+        "MODEL_MENTION"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "f0ae51f431b7",
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "source": "NVIDIA Newsroom (Press Releases)",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PARTNERSHIP·INFRA (우선순위 11)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PARTNERSHIP",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "userImpact"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "63c1a6bc3418",
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-12-01T10:00:04.000Z",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·SECURITY_MENTION (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "SECURITY_MENTION"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "ce6342e30610",
+      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+      "source": "NVIDIA Newsroom (Press Releases)",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·MODEL_MENTION (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "91fae2cb0a63",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-12-02T01:19:00.000Z",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·MODEL_MENTION·SECURITY_MENTION·INFRA (우선순위 8)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION",
+        "SECURITY_MENTION",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "bc4d7480165c",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-12-01T22:12:59.000Z",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·INFRA (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "14b2335164c8",
+      "title": "AWS builds for more ambitious agents",
+      "source": "AWS News Blog",
+      "publishedAt": "2026-12-01T17:52:24.000Z",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 INFRA·API_PLATFORM (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "abc56a89d57e",
+      "title": "AWS is making a higher standard of security possible",
+      "source": "AWS News Blog",
+      "publishedAt": "2026-12-01T16:32:44.000Z",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·SECURITY_MENTION (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "SECURITY_MENTION"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "574d73863e27",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PARTNERSHIP·SECURITY_MENTION (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP",
+        "SECURITY_MENTION"
+      ],
+      "company": "OpenAI",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "24416d2f30db",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-12-01T22:23:50.000Z",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 SECURITY_MENTION·INFRA (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY_MENTION",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "472e764eb88a",
+      "title": "Bringing dots to more people in ChatGPT",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY·CONSUMER (우선순위 12)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "7a06834cd28c",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "source": "Mistral AI",
+      "publishedAt": "2026-12-02T05:19:19.000Z",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·AVAILABILITY (우선순위 12)",
+        "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 12,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "Mistral",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "contextNeed",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "bef04c4cd1bf",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "761d7910b107",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-02T18:22:05.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·PRICING·API_PLATFORM (우선순위 11)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 11,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PRICING",
+        "API_PLATFORM"
+      ],
+      "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "evidenceQuality"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true,
+      "fromQueue": "draft"
+    },
+    {
+      "id": "a7ba952ed867",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PARTNERSHIP·CONSUMER (우선순위 7)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP",
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "36c7f1e7a273",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·API_PLATFORM (우선순위 10)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "ade2913cb681",
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·MODEL_MENTION·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
+    },
+    {
+      "id": "d451cda2ff9c",
+      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 REGULATION (우선순위 6)",
+        "근거 확인 대기 — 이번 실행 배치(40건)을 넘어 다음 실행으로 이월"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "capStage": "evidence",
+      "queued": "evidence",
+      "fromQueue": "draft"
     }
   ],
-  "finishedAt": "2026-12-06T03:12:05.482Z"
+  "finishedAt": "2026-12-06T07:56:10.418Z"
 }
