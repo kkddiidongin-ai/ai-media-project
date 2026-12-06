@@ -6,7 +6,7 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 108 | 161 | 0 | 1 | 0 | 10 | 123 | 29 | 0 |
+| 111 | 164 | 0 | 1 | 0 | 10 | 122 | 33 | 0 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
@@ -92,7 +92,7 @@
 - 검증: 확인 필요 없음
 - 원고: 없음 — Shadow Mode — 원고를 만들지 않음
 
-## 보류 (123)
+## 보류 (122)
 
 - **FastFrames: Video Generation at Interactive Latency** (Apple Machine Learning Research, 2026-12-03) — 사건 신호 PRODUCT_LAUNCH (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Joint statement from Anthropic and OpenAI on recent advances in cryptography** (Anthropic, 2026-12-05) — 사건 신호 SECURITY_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
@@ -103,6 +103,11 @@
 - **Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile** (NVIDIA Technical Blog, 2026-12-03) — 사건 신호 INFRA (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo** (NVIDIA Technical Blog, 2026-12-03) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - **실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기** (Kakao Tech, 2026-12-03) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
+- 앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
+- EU 인버터 규제에 태양광·ESS 시스템 비용 최대 10% 상승 전망 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
+- 중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·SECURITY)
+- 오픈AI·앤트로픽, 암호화 취약점 인정..."즉각적 위협 없다" 불안 진화 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·SECURITY·MODEL_MENTION)
+- 젠슨 황 의회 조사 녹취록 공개..."모른다·기억 안 난다" 260회 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
 - 구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
 - 삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 ACQ_INVEST·INFRA)
 - AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
@@ -118,17 +123,12 @@
 - 젠슨 황, 청문회로 사태 키웠다…회계·이사회·미 정부까지 조사 확대 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·INFRA)
 - SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)
 - 앤트로픽, 21일 나스닥100 지수 편입 확정 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)
-- 오픈AI 매출 부진에 글로벌 AI주 급락…반도체·네오클라우드 직격탄 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
-- 페루 태양광 설비 1.24GW 중 97% 남부 집중…장관 "북부행 송전망 포화" (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
-- 중국 태양에너지 발전설비 1.33TW…장쑤성, 태양광 입찰가격 하한 20% 인하 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)
-- 오픈AI, IPO 앞두고 경영 전략 전환…"사용자 수보다 매출" (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)
-- [12월4일] 알트먼이 예고한 2027년 'AI 르네상스'…누구나 '우주 최고의 지능' 활용 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- … 외 94건 (run.json)
+- … 외 93건 (run.json)
 
-## 제외 (29)
+## 제외 (33)
 
 - 중복 1건: Joint statement from OpenAI and Anthropic on recen
-- 가치 낮음 28건: Expanding AI access for California’s public servan · Sierra completes 3 months of work in 2 days with C · How we measure alignment · Pillsbury is rethinking access to its collective l · NVIDIA’s Sam Stanwyck: Super Intelligence, Simulat · NVIDIA’s Rory Kelleher: In Healthcare, AI Agents H · Ash: a leading Physical AI model built for the edg · Welcome Qwen 4: Cutting-edge intelligence on-devic …
+- 가치 낮음 32건: Expanding AI access for California’s public servan · Sierra completes 3 months of work in 2 days with C · How we measure alignment · Pillsbury is rethinking access to its collective l · NVIDIA’s Sam Stanwyck: Super Intelligence, Simulat · NVIDIA’s Rory Kelleher: In Healthcare, AI Agents H · Ash: a leading Physical AI model built for the edg · Welcome Qwen 4: Cutting-edge intelligence on-devic …
 
 ## 소스 상태 (정상 20, 그중 기간 안 새 글 0건 6 · 경고 6 · 저하 5 · 실패 0 · 비활성 9)
 
@@ -150,7 +150,7 @@
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 19건 · 원고 작성 0건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 0건 · 원고 작성 0건
 - 지난 실행에서 넘어온 일: 근거 확인 54건 · 원고 작성 0건
 - 남은 일 (다음 실행으로 이월): 근거 확인 대기 **54**건 · 원고 작성 대기 **138**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
   - 원고 작성 대기: 발행 추천은 났지만 원고 생성 수단이 없거나(무료 생성 미설정·Shadow) 배치를 넘은 항목입니다. 근거는 후보 파일에 보존했고, 빈 원고나 허위 원고는 만들지 않습니다.
@@ -163,15 +163,15 @@
 
 **메타데이터 상위 10** (원문을 열기 전 점수 · 유형 · 사건 신호 → 결과)
 - 11 · 소식 · PRODUCT_LAUNCH·AVAILABILITY·PREVIEW·API_PLATFORM — GitHub Copilot server-to-server authentication is now gener… → **PUBLISH**
+- 11 · 소식 · PRODUCT_LAUNCH·REGULATION·SECURITY — 중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹 → **HOLD**
+- 11 · 소식 · PRODUCT_LAUNCH·REGULATION·SECURITY·MODEL_MENTION — 오픈AI·앤트로픽, 암호화 취약점 인정..."즉각적 위협 없다" 불안 진화 → **HOLD**
 - 11 · 소식 · PRODUCT_LAUNCH·REGULATION·INFRA — 젠슨 황, 청문회로 사태 키웠다…회계·이사회·미 정부까지 조사 확대 → **HOLD**
 - 11 · 소식 · INFRA·PRODUCT_LAUNCH·REGULATION — 미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개 → **HOLD**
+- 11 · 소식 · PRODUCT_LAUNCH·REGULATION·SECURITY — 앤트로픽·오픈AI, 양자내성암호 전환 내년 상반기로 앞당긴다 → **HOLD**
+- 10 · 소식 · PRODUCT_LAUNCH·PRICING — AI가 다 만든 노래, 유튜브서 구독료 못 받는다 → **HOLD**
 - 9 · 소식 · MODEL·PRODUCT_LAUNCH — Introducing Mistral Crash Dynamics. → **PUBLISH**
 - 9 · 소식 · PRODUCT_LAUNCH·PREVIEW·SECURITY — Copilot code review: Dependency vulnerability and license c… → **PUBLISH**
 - 9 · 소식 · MODEL·MODEL_MENTION·PRODUCT_LAUNCH — Introducing MedGemma 2: Our most capable open model for hea… → **PUBLISH**
-- 9 · 소식 · PRODUCT_LAUNCH·REGULATION — 영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…"통제권과 책임은 인간에게" → **HOLD**
-- 9 · 소식 · PRODUCT_LAUNCH·ACQ_INVEST — 앤트로픽, 21일 나스닥100 지수 편입 확정 → **HOLD**
-- 9 · 소식 · PRODUCT_LAUNCH·ACQ_INVEST — 오픈AI, IPO 앞두고 경영 전략 전환…"사용자 수보다 매출" → **HOLD**
-- 9 · 소식 · PRODUCT_LAUNCH·REGULATION — 네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한 → **HOLD**
 
 **근거 확인 명단 19건** (원문 요청 상한 40, 최종 추천 상한 0)
 - GitHub Copilot server-to-server authentication is now gener… — 원문 OK · 확인 사실 9 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
@@ -205,10 +205,10 @@
 - Copilot code review: Dependency vulnerability and license c… → STANDARD (DEEP 아님: 중요도 4+, 사용자 영향, 근거 PASS)
 - Introducing MedGemma 2: Our most capable open model for hea… → STANDARD (DEEP 아님: 중요도 4+, 사용자 영향, 배경 설명 필요, STANDARD로는 맥락 누락)
 
-**보류 이유 (123건)**: 언론 보도 60 · N-N-N DAILY에서 이미 추천함 54 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 9
+**보류 이유 (122건)**: 언론 보도 59 · N-N-N DAILY에서 이미 추천함 54 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 9
 
 ## 비용
 
 원고 생성 none · 호출 0/6 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-12-05T18:46:07.758Z → 2026-12-05T18:47:25.423Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-12-06T03:11:00.277Z → 2026-12-06T03:12:05.482Z · 상세: run.json, candidates/*.json</sub>
