@@ -120,6 +120,14 @@ const TERM_WHITELIST = new Set(["API", "APIs", "SDK", "GPU", "CPU", "CEO", "CTO"
 
 const splitSentences = (t) => String(t ?? "").split(/(?<=[.!?다요])\s+/).map((s) => s.trim()).filter(Boolean);
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/** 오류 메시지용 문장 조각: 문제 숫자 주변 약 40자 (긴 문장은 앞뒤를 …로 줄인다) */
+const snippet = (sent, needle) => {
+  const s = String(sent ?? "").trim();
+  if (s.length <= 48) return s;
+  const at = Math.max(0, s.indexOf(String(needle)));
+  const from = Math.max(0, at - 20);
+  return `${from > 0 ? "…" : ""}${s.slice(from, from + 44)}${from + 44 < s.length ? "…" : ""}`;
+};
 
 // ---------- 3) 초안 QA ----------
 
@@ -194,7 +202,8 @@ export function reviewDraft(draft, { item, evidence, existing, dup, suggestedDep
         const citedNums = sec.cite ? ledgerFacts([citedText], pub).nums : null;
         for (const n of numbersIn(sent)) {
           if (!L.nums.has(n)) {
-            if (once("unsupported_number", n)) add("FACT", "FAIL", "unsupported_number", `근거에 없는 수치 '${n}'`, sec.where);
+            // 같은 숫자라도 칸마다 따로 보고한다 (6d49d7349281: 제목과 요약 둘 다 '4곳'인데 제목만 보고됐음) — 편집자가 문장을 찾을 수 있게 앞부분을 붙인다
+            if (once("unsupported_number", `${n}@${sec.where}`)) add("FACT", "FAIL", "unsupported_number", `근거에 없는 수치 '${n}' — "${snippet(sent, n)}" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열)`, sec.where);
           } else if (citedNums && !citedNums.has(n) && once("citation_mismatch", `${sec.where}:${n}`)) add("EVIDENCE", "REVIEW", "citation_mismatch", `수치 '${n}'가 인용한 근거(${sec.cite.join(",")})에 없음 — 다른 근거 문장에 있음`, sec.where);
         }
         // 날짜: 월-일 조합이 근거·발표일에 있어야
