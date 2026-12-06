@@ -10,6 +10,7 @@
  * 제목 앞에 [테스트]가 붙고, 수신거부 링크는 사이트의 수신거부 안내 페이지로 들어간다.
  */
 import { Resend } from "resend";
+import { renderDailyEmail } from "./daily-email.mjs";
 import { loadConfig, loadEdition, loadEnvLocal, loadIssues, loadStories, maskEmail, parseArgs, renderEditionEmail, renderIssueEmail, sendSettings } from "./lib.mjs";
 
 loadEnvLocal();
@@ -34,7 +35,8 @@ if (!edition && !issue) {
   process.exit(1);
 }
 const renderOpts = { mode: "test", allStories: stories, config, subject: args.subject, preheader: args.preheader };
-const mail = edition ? renderEditionEmail(edition, renderOpts) : renderIssueEmail(issue, renderOpts);
+// 날짜별 호는 2026-12 데일리 브리핑 메일 형식으로 (--legacy를 주면 예전 형식)
+const mail = edition ? renderEditionEmail(edition, renderOpts) : args.legacy ? renderIssueEmail(issue, renderOpts) : renderDailyEmail(issue, renderOpts);
 const resend = new Resend(settings.apiKey);
 const { data, error } = await resend.emails.send({
   from: settings.from,

@@ -20,7 +20,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { Resend } from "resend";
-import { ROOT, alreadySent, listSegmentMembers, loadConfig, loadEnvLocal, loadIssues, loadStories, parseArgs, renderIssueEmail, resolveSegment, sendSettings } from "./lib.mjs";
+import { renderDailyEmail } from "./daily-email.mjs";
+import { ROOT, alreadySent, listSegmentMembers, loadConfig, loadEnvLocal, loadIssues, loadStories, parseArgs, resolveSegment, sendSettings } from "./lib.mjs";
 
 class Stop extends Error {}
 const stop = (msg) => {
@@ -74,7 +75,7 @@ async function main() {
     console.log(`보낼 새 브리핑 없음: ${reason}`);
     return;
   }
-  const mail = renderIssueEmail(issue, { mode: "broadcast", allStories: stories, config });
+  const mail = renderDailyEmail(issue, { mode: "broadcast", allStories: stories, config, today });
   const outDir = path.join(ROOT, "ingest/log/newsletter-preview");
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, `daily-${issue.date}.html`), mail.html);

@@ -791,6 +791,61 @@ await t("정적 산출물·저장소에 비밀값이 없음", async () => {
   });
 }
 
+// ---------- 3.6) 데일리 브리핑 메일 (2026-12 개편) ----------
+{
+  const D = await import("./daily-email.mjs");
+  const L = await import("./lib.mjs");
+  const cfg = await L.loadConfig();
+  const st = L.loadStories();
+  const is = L.loadIssues(st);
+  await t("데일리 메일: 기사 데이터에 없는 문장을 만들지 않음 (본문 단락 = 요약·사실·왜 중요한가·그래서 나한테는)", async () => {
+    const m = D.renderDailyEmail(is[0], { mode: "test", allStories: st, config: cfg, today: is[0].date });
+    for (const s of is[0].stories.slice(0, 5)) {
+      ok(m.text.includes(s.summary), "요약 포함");
+      for (const f of (s.facts ?? []).slice(0, 4)) ok(m.text.includes(f), "사실 포함");
+      ok(m.text.includes(s.sourceUrl), "공식 원문 링크 포함");
+    }
+  });
+  await t("데일리 메일: 실제 발송은 Resend 수신거부 링크, 테스트는 안내 페이지", async () => {
+    const b = D.renderDailyEmail(is[0], { mode: "broadcast", allStories: st, config: cfg });
+    const tt = D.renderDailyEmail(is[0], { mode: "test", allStories: st, config: cfg });
+    ok(b.html.includes("{{{RESEND_UNSUBSCRIBE_URL}}}") && b.text.includes("{{{RESEND_UNSUBSCRIBE_URL}}}"), "발송용 수신거부");
+    ok(!tt.html.includes("{{{RESEND_UNSUBSCRIBE_URL}}}") && tt.html.includes("/newsletter/unsubscribe/"), "테스트용 수신거부");
+  });
+  await t("데일리 메일: 본문 최대 5건, 라운드업은 이 호 나머지 + 이전 기사 (최대 6건, 중복 없음)", async () => {
+    const big = is.find((i) => i.stories.length >= 6);
+    const { main, roundup } = D.composeDaily(big, st);
+    eq(main.length, 5);
+    ok(roundup.length <= 6, "라운드업 6건 이하");
+    ok(roundup.slice(0, big.stories.length - 5).every((s, i) => s.slug === big.stories[5 + i].slug), "이 호 나머지가 먼저");
+    ok(new Set([...main, ...roundup].map((s) => s.slug)).size === main.length + roundup.length, "중복 없음");
+  });
+  await t("오늘의 AI 용어: 예문은 기사에 실제로 있는 문장, 최대 3개, 중복 없음", async () => {
+    const g = D.loadGlossary();
+    ok(g.length >= 30 && g.every((x) => x.term && x.meaning), "사전 형식");
+    for (const i of is.slice(0, 10)) {
+      const { main } = D.composeDaily(i, st);
+      const picked = D.pickTerms(main, g);
+      ok(picked.length <= 3, "최대 3개");
+      eq(new Set(picked.map((x) => x.term)).size, picked.length);
+      for (const x of picked) {
+        const txt = [x.story.summary, ...(x.story.facts ?? []), x.story.whyItMatters, x.story.whatChanges].join(" ");
+        ok(txt.includes(x.sentence) && x.sentence.includes(x.form), `실제 문장: ${x.term}`);
+      }
+    }
+  });
+  await t("오늘의 AI 용어: 더 구체적인 용어 우선 ('분산 추론'이 있으면 같은 문장의 '추론'은 빼기) · 영문은 단어 경계", async () => {
+    const g = [{ term: "추론", aliases: [], meaning: "a" }, { term: "분산 추론", aliases: [], meaning: "b" }, { term: "RAG", aliases: [], meaning: "c" }];
+    const s = { slug: "x", title: "t", summary: "분산 추론 서버를 공개했습니다. STORAGE 비용도 줄었습니다.", facts: [] };
+    eq(D.pickTerms([s], g).map((x) => x.term), ["분산 추론"]);
+  });
+  await t("데일리 메일: AI 트래커 숫자는 실제 기사 수", async () => {
+    const rows = D.trackerRows(st, "2026-10-31");
+    const openai = rows.find((r) => r.label === "OpenAI");
+    eq(openai.total, st.filter((s) => s.companies.includes("OpenAI")).length);
+  });
+}
+
 // ---------- 4) 데일리 브리핑 자동 발송: 보낼 호 고르기 (외부 호출 없음) ----------
 {
   const { pickDailyIssue, kstToday } = await import("./daily-auto.mjs");
