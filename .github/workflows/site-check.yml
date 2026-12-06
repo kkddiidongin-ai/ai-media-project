@@ -1,0 +1,72 @@
+# AI마중 PR 점검 — master로 들어가기 전에 빌드·QA를 한 번 돌린다 (배포·발행·발송 없음, Secret 없음)
+#
+# 실패하면 마지막 로그를 PR 댓글로 남긴다 (Actions 화면을 열지 않아도 원인을 볼 수 있게).
+
+name: AI마중 PR 점검
+
+on:
+  pull_request:
+    branches: [master]
+    paths:
+      - "site/**"
+      - ".github/workflows/**"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: site-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    # workflow가 만드는 automation/* · newsletter/* PR(기사 원고·뉴스레터 원고)은 이 점검에서 뺀다
+    if: ${{ !startsWith(github.head_ref, 'automation/') && !startsWith(github.head_ref, 'newsletter/') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Install
+        run: npm ci --no-audit --no-fund
+
+      - name: Checks
+        run: |
+          set -o pipefail
+          {
+            echo "== qa:daily" && npm run qa:daily &&
+            echo "== qa:newsletter" && npm run qa:newsletter &&
+            echo "== qa:weekly" && npm run qa:weekly &&
+            echo "== qa:pipeline" && npm run qa:pipeline &&
+            echo "== typegen" && npx next typegen &&
+            echo "== qa:content" && npm run qa:content &&
+            echo "== tsc" && npx tsc --noEmit &&
+            echo "== lint" && npm run lint &&
+            echo "== build" && npm run build &&
+            echo "== qa:routes" && npm run qa:routes
+          } 2>&1 | tee "$RUNNER_TEMP/check.log"
+
+      - name: Report failure on PR
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          {
+            echo "### AI마중 PR 점검 실패"
+            echo
+            echo '```'
+            tail -n 120 "$RUNNER_TEMP/check.log" 2>/dev/null || echo "(로그 없음)"
+            echo '```'
+          } > "$RUNNER_TEMP/comment.md"
+          gh pr comment "$PR" --repo "${{ github.repository }}" --body-file "$RUNNER_TEMP/comment.md"

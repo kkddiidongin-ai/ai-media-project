@@ -1,0 +1,101 @@
+# AI마중 데일리 브리핑 메일 — 평일 아침 자동 발송 (2026-12)
+#
+# 매주 월~금 아침(한국 시간 08:37 예약, GitHub 예약 실행은 늦어질 수 있음)에 가장 최근 발행된 호를 구독자에게 보낸다.
+# 하는 일: scripts/newsletter/daily-auto.mjs (보낼 호 고르기 → 받는 사람 수 확인 → Resend Broadcast 발송 → 기록)
+#   - 하루 1통, 같은 호는 두 번 보내지 않음, 최근 3일 안의 새 호가 없으면 보내지 않음
+#   - 받는 사람이 NEWSLETTER_DAILY_MAX_RECIPIENTS(기본 95명)를 넘으면 멈춤 (Resend 무료 요금제 하루 100통)
+# 켜기/끄기: Settings → Secrets and variables → Actions → Variables → NEWSLETTER_DAILY_AUTO_ENABLED = true
+# 발송 Secret은 기존 'newsletter-send' Environment의 것을 쓴다 (RESEND_API_KEY · RESEND_AUDIENCE_ID).
+#   그 Environment에 Required reviewers가 걸려 있으면 매일 승인을 눌러야 보내진다 — 완전 자동으로 하려면 해제한다.
+# 발송 기록은 automation/newsletter-state 브랜치의 site/ingest/newsletter-sent.json에 남긴다 (master에 쓰지 않음, force push 없음).
+
+name: AI마중 데일리 브리핑 메일
+
+on:
+  schedule:
+    - cron: "37 23 * * 0-4" # 일~목 23:37 UTC = 월~금 08:37 KST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "점검만 (보내지 않음)"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write # automation/newsletter-state 브랜치에만 push
+
+concurrency:
+  group: aimajung-newsletter-daily
+  cancel-in-progress: false
+
+jobs:
+  send:
+    if: ${{ vars.NEWSLETTER_DAILY_AUTO_ENABLED == 'true' && github.ref_name == github.event.repository.default_branch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: newsletter-send
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Install
+        run: npm ci --no-audit --no-fund
+
+      - name: Restore send record
+        run: |
+          mkdir -p "$RUNNER_TEMP/nl"
+          if git ls-remote --exit-code --heads origin automation/newsletter-state >/dev/null; then
+            git fetch origin automation/newsletter-state
+            git show "FETCH_HEAD:site/ingest/newsletter-sent.json" > "$RUNNER_TEMP/nl/sent.json" 2>/dev/null || cp ingest/newsletter-sent.json "$RUNNER_TEMP/nl/sent.json"
+          else
+            cp ingest/newsletter-sent.json "$RUNNER_TEMP/nl/sent.json"
+          fi
+
+      - name: Send daily briefing
+        env:
+          NEWSLETTER_DAILY_AUTO_ENABLED: ${{ vars.NEWSLETTER_DAILY_AUTO_ENABLED }}
+          NEWSLETTER_DAILY_MAX_RECIPIENTS: ${{ vars.NEWSLETTER_DAILY_MAX_RECIPIENTS }}
+          NEWSLETTER_DAILY_MAX_AGE_DAYS: ${{ vars.NEWSLETTER_DAILY_MAX_AGE_DAYS }}
+          NEWSLETTER_SENT_FILE: ${{ runner.temp }}/nl/sent.json
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
+          NEWSLETTER_REPLY_TO: ${{ vars.NEWSLETTER_REPLY_TO }}
+          NEWSLETTER_OPERATOR_INFO: ${{ vars.NEWSLETTER_OPERATOR_INFO }}
+          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          if [ "$DRY" = "true" ]; then node scripts/newsletter/daily-auto.mjs --dry-run; else node scripts/newsletter/daily-auto.mjs; fi
+
+      - name: Save send record (branch)
+        if: always()
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          F="$RUNNER_TEMP/nl/sent.json"
+          [ -f "$F" ] || exit 0
+          W="$RUNNER_TEMP/nl-wt"
+          git config user.name "aimajung-newsletter[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin automation/newsletter-state >/dev/null; then
+            git fetch origin automation/newsletter-state
+            git worktree add -B newsletter-state "$W" FETCH_HEAD
+          else
+            git worktree add --detach "$W"
+            git -C "$W" checkout --orphan newsletter-state
+            git -C "$W" rm -rfq .
+          fi
+          mkdir -p "$W/site/ingest"
+          cp "$F" "$W/site/ingest/newsletter-sent.json"
+          git -C "$W" add -f site/ingest/newsletter-sent.json
+          if git -C "$W" diff --cached --quiet; then echo "변경 없음"; else git -C "$W" commit -m "chore(newsletter): daily send record $(TZ=Asia/Seoul date +%F)" && git -C "$W" push origin HEAD:refs/heads/automation/newsletter-state; fi
+          git worktree remove --force "$W"

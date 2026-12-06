@@ -776,5 +776,29 @@ await t("정적 산출물·저장소에 비밀값이 없음", async () => {
   eq(bad, []);
 });
 
+// ---------- 4) 데일리 브리핑 자동 발송: 보낼 호 고르기 (외부 호출 없음) ----------
+{
+  const { pickDailyIssue, kstToday } = await import("./daily-auto.mjs");
+  const issues = [{ date: "2026-12-05", stories: [1] }, { date: "2026-12-04", stories: [1] }, { date: "2026-11-20", stories: [1] }];
+  const seg = "seg-1";
+  await t("데일리 자동: 아직 안 보낸 최신 호를 고름", async () => {
+    eq(pickDailyIssue({ issues, sent: [], segmentId: seg, today: "2026-12-07" }).issue?.date, "2026-12-05");
+  });
+  await t("데일리 자동: 최신 호를 이미 보냈으면 더 오래된 호를 보내지 않음", async () => {
+    const sent = [{ status: "sent", date: "2026-12-05", segmentId: seg, at: "2026-12-05T23:40:00Z" }];
+    eq(pickDailyIssue({ issues, sent, segmentId: seg, today: "2026-12-07" }).issue, null);
+  });
+  await t("데일리 자동: 3일보다 오래된 호는 보내지 않음", async () => {
+    eq(pickDailyIssue({ issues: [issues[2]], sent: [], segmentId: seg, today: "2026-12-07" }).issue, null);
+  });
+  await t("데일리 자동: 같은 한국 날짜에 두 번 보내지 않음", async () => {
+    const sent = [{ status: "sent", kind: "daily-auto", date: "2026-12-04", segmentId: seg, at: "2026-12-06T23:40:00Z" }];
+    eq(pickDailyIssue({ issues, sent, segmentId: seg, today: "2026-12-07" }).issue, null);
+  });
+  await t("데일리 자동: 한국 시간 날짜 계산", async () => {
+    eq(kstToday(new Date("2026-12-06T23:40:00Z")), "2026-12-07");
+  });
+}
+
 console.log(`${failed ? "FAIL" : "OK"} — 뉴스레터 점검 ${passed}/${passed + failed} 통과`);
 process.exit(failed ? 1 : 0);

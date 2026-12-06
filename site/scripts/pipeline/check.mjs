@@ -474,11 +474,17 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
     ok(!run.run.items.some((x) => x.generation?.provider === "anthropic" && x.generation?.status === "ok"), "유료 원고 없음");
   });
 
-  await t("7.3-8 Gemini 원고는 자동 발행 불가 (사람이 실행한 manual만)", async () => {
+  await t("7.3-8 Gemini 원고는 AUTO_PUBLISH_AI_DRAFTS가 꺼져 있으면 자동 발행 불가", async () => {
     const doc = { drafts: [{ verdict: "PUBLISHABLE", story: { slug: "g-1" }, generation: { provider: "gemini" } }] };
-    const r = pub.publishApproved({ doc, approvedBy: "auto-bot", mode: "auto", allowAuto: true, runId: "t", runStep: () => ({ ok: true, out: "" }), publicationsFile: path.join(tmp, `pub-${rid()}.json`) });
+    const r = pub.publishApproved({ doc, approvedBy: "auto-bot", mode: "auto", allowAuto: true, env: { AUTO_PUBLISH_AI_DRAFTS: "" }, runId: "t", runStep: () => ({ ok: true, out: "" }), publicationsFile: path.join(tmp, `pub-${rid()}.json`) });
     eq([r.ok, r.stage], [false, "approval"]);
     ok(/자동 발행 불가/.test(r.problems[0]), r.problems[0]);
+  });
+
+  await t("2026-12 AUTO_PUBLISH_AI_DRAFTS=true면 Gemini 원고도 승인 단계를 통과 (QA 통과분만)", async () => {
+    const doc = { drafts: [{ verdict: "PUBLISHABLE", story: { slug: "g-1" }, generation: { provider: "gemini" } }] };
+    const r = pub.publishApproved({ doc, approvedBy: "auto-bot", mode: "auto", allowAuto: true, env: { AUTO_PUBLISH_AI_DRAFTS: "true" }, runId: "t", runStep: () => ({ ok: true, out: "" }), publicationsFile: path.join(tmp, `pub-${rid()}.json`) });
+    ok(!(r.stage === "approval" && /자동 발행 불가/.test(r.problems?.[0] ?? "")), `승인 단계에서 막히면 안 됨: ${r.problems?.[0]}`);
   });
 
   await t("7.3-9 API 키가 결과·오류·기록·로그에 남지 않음", async () => {

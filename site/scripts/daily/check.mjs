@@ -1181,7 +1181,7 @@ await t("워크플로: master 직접 push 없음, automation/daily-* 브랜치·
   ok(!/^\s+- draft\s*$/m.test(wf) && /^\s+- free-draft\s*$/m.test(wf) && /^\s+- shadow\s*$/m.test(wf), "수동 메뉴: shadow · free-draft만 (draft 없음)");
   ok(/if \[ "\$P" = "none" \] && \[ "\$FREE_DRAFT" = "true" \] && \[ "\$BACKFILL" != "true" \]; then M=draft; P=gemini; fi/.test(wf), "무료 생성은 운영자가 켠 경우만");
   ok(/GEMINI_API_KEY: \$\{\{ steps\.m\.outputs\.provider == 'gemini' && steps\.ps\.outputs\.queue == 'true' && secrets\.GEMINI_API_KEY \|\| '' \}\}/.test(wf), "Gemini 키는 gemini이고 사용 기록을 되살렸을 때만");
-  ok(/AUTO_PUBLISH_ENABLED == 'true' && steps\.m\.outputs\.provider != 'gemini'/.test(wf), "Gemini 실행은 자동 발행하지 않음");
+  ok(/AUTO_PUBLISH_ENABLED == 'true' && \(steps\.m\.outputs\.provider != 'gemini' \|\| vars\.AUTO_PUBLISH_AI_DRAFTS == 'true'\)/.test(wf), "Gemini 실행은 AUTO_PUBLISH_AI_DRAFTS=true일 때만 자동 발행");
   ok(/DAILY_GEMINI_BILLING_TIER: \$\{\{ vars\.DAILY_GEMINI_BILLING_TIER \}\}/.test(wf), "결제 등급 확인 값 전달");
   ok(/name: Restore processed index\s+if: steps\.ps\.outputs\.queue != 'true'/.test(wf), "브랜치 기록을 캐시로 덮어쓰지 않음");
   ok((wf.match(/secrets\.GEMINI_API_KEY/g) ?? []).length === 1, "Gemini 키는 한 단계에만");
