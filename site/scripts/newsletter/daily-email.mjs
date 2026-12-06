@@ -3,7 +3,7 @@
  *
  *   검은 헤더(날짜·한 줄 소개) → 훅 카드(오늘의 첫 소식 + 같은 주제 지난 기록 수) → 📊 AI 트래커(회사별 기록 수)
  *   → ☀️ AI 모닝(오늘 소식 한 줄 요약) → 📈 오늘의 차트(가장 최근 확인한 AI차트) → 본문 기사(분류 꼬리표 · 제목 · ■ 단락 · 출처)
- *   → 📋 헤드라인 라운드업(최근 다른 소식 · 출처) → 푸터(수신거부 · 운영자 정보)
+ *   → 📋 헤드라인 라운드업(최근 다른 소식 · 출처) → 📚 오늘의 AI 용어(사전 뜻 + 오늘 기사 속 실제 문장) → 푸터(수신거부 · 운영자 정보)
  *
  * 원칙: 모든 문장·숫자는 기사·차트 데이터에 이미 있는 것만 쓴다 (새 사실·수치·인용을 만들지 않음).
  * HTML: 표 레이아웃 + 인라인 CSS, 폭 640px(모바일 100%), JavaScript·외부 이미지 없음.
@@ -72,6 +72,58 @@ function loadTopics() {
   } catch {
     return [];
   }
+}
+
+export function loadGlossary(file = path.join(ROOT, "content/glossary.json")) {
+  try {
+    return JSON.parse(fs.readFileSync(file, "utf8"));
+  } catch {
+    return [];
+  }
+}
+
+const isAscii = (w) => /^[\x20-\x7e]+$/.test(w);
+const reEsc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/** 용어 하나가 문장에 나오는지 (영문은 단어 경계, 한글은 그대로) → 처음 나온 위치·표기 */
+function findForm(text, forms) {
+  let best = null;
+  for (const f of forms) {
+    const re = isAscii(f) ? new RegExp(`(^|[^A-Za-z0-9])(${reEsc(f)})(?![A-Za-z0-9])`, "i") : new RegExp(`(${reEsc(f)})`);
+    const m = re.exec(text);
+    if (!m) continue;
+    const at = m.index + (isAscii(f) ? m[1].length : 0);
+    if (!best || at < best.at) best = { at, form: isAscii(f) ? m[2] : m[1] };
+  }
+  return best;
+}
+const sentencesOf = (s) => [s.summary, ...(s.facts ?? []), s.whyItMatters, s.whatChanges].filter(Boolean).flatMap((t) => String(t).split(/(?<=[.!?])\s+/));
+
+/**
+ * 오늘의 AI 용어 (순수 함수 — 테스트용): 오늘 본문 기사 문장에 실제로 나온 용어를 사전에서 찾아 최대 max개.
+ * 기사 순서대로, 한 기사 안에서는 더 구체적인(긴) 용어를 먼저. 다른 용어에 포함되는 짧은 용어는 같은 문장에서 빼고 (예: '분산 추론'이 있으면 '추론' 제외).
+ * 뜻은 사전(content/glossary.json), 예문은 그 기사에 실제로 있는 문장.
+ */
+export function pickTerms(stories, glossary, max = 3) {
+  const out = [];
+  const used = new Set();
+  for (const s of stories) {
+    const found = [];
+    for (const sentence of sentencesOf(s)) {
+      for (const g of glossary) {
+        if (used.has(g.term) || found.some((f) => f.g.term === g.term)) continue;
+        const hit = findForm(sentence, [g.term, ...(g.aliases ?? [])]);
+        if (hit) found.push({ g, sentence, form: hit.form });
+      }
+    }
+    const specific = found.filter((f) => !found.some((o) => o !== f && o.sentence === f.sentence && o.g.term.length > f.g.term.length && o.g.term.includes(f.g.term)));
+    specific.sort((a, b) => b.g.term.length - a.g.term.length);
+    for (const f of specific) {
+      if (out.length >= max) return out;
+      used.add(f.g.term);
+      out.push({ term: f.g.term, en: f.g.en, meaning: f.g.meaning, form: f.form, sentence: f.sentence, story: s });
+    }
+  }
+  return out;
 }
 
 /** 가장 최근에 확인한 막대형 차트 (항목 2개 이상) */
@@ -281,7 +333,29 @@ export function renderDailyEmail(issue, opts) {
     );
   }
 
-  // 8) 푸터
+  // 8) 오늘의 AI 용어 (순살 '오늘의 금융 영어' 자리)
+  const terms = pickTerms(main, opts.glossary ?? loadGlossary());
+  if (terms.length) {
+    parts.push(
+      box(
+        p(`📚 오늘의 AI 용어`, `font-size:15px;font-weight:800;color:${C.muted};margin:0 0 16px;`) +
+          terms
+            .map(
+              (t) =>
+                p(`<i>${esc(t.term)}</i>${t.en && t.en !== t.term ? ` <span style="font-weight:600;color:${C.muted};font-size:14px;">${esc(t.en)}</span>` : ""}`, `font-size:18px;font-weight:800;color:${C.ink};margin:0 0 4px;`) +
+                p(esc(t.meaning), `font-size:13.5px;line-height:1.65;color:${C.soft};margin:0 0 8px;`) +
+                `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 22px;"><tr><td style="padding:2px 0 2px 12px;border-left:3px solid #d6d4ce;">` +
+                p(a(storyUrl(t.story), esc(t.story.title), `color:${C.soft};text-decoration:none;`), `font-size:13px;line-height:1.6;color:${C.soft};margin:0 0 6px;`) +
+                p(`“${esc(t.sentence).replace(esc(t.form), `<b style="color:${C.ink};">${esc(t.form)}</b>`)}”`, `font-size:13.5px;line-height:1.7;font-style:italic;color:${C.soft};`) +
+                `</td></tr></table>`,
+            )
+            .join(""),
+        { bg: C.paper, border: C.paper, radius: "0", mt: "2px" },
+      ),
+    );
+  }
+
+  // 9) 푸터
   parts.push(
     `<tr><td style="padding:28px 8px 8px;border-top:2px solid ${C.black};margin-top:20px;">` +
       p(`매일 아침, 공식 발표로 확인한 AI 소식만 쉽게 정리해 보내드립니다. 이 메일에 답장하면 운영자에게 바로 전달됩니다.`, `font-size:12.5px;line-height:1.7;color:${C.muted};`) +
@@ -322,6 +396,10 @@ export function renderDailyEmail(issue, opts) {
   if (roundup.length) {
     L.push("", "📋 헤드라인 라운드업");
     for (const s of roundup) L.push(`· ${s.title} — ${firstSentence(s.summary)} — ${s.sourceName} ${storyUrl(s)}`);
+  }
+  if (terms.length) {
+    L.push("", "📚 오늘의 AI 용어");
+    for (const t of terms) L.push(`${t.term} (${t.en}) — ${t.meaning}`, `  “${t.sentence}” — ${t.story.title}`);
   }
   L.push("", "—", "AI마중", `웹사이트: ${site}/`, `지난 브리핑: ${archiveUrl}`, `수신 거부: ${unsubscribeUrl}`);
   if (operatorInfo) L.push(operatorInfo);
