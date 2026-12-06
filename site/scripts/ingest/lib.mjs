@@ -218,10 +218,21 @@ export function canonicalUrl(url) {
 
 export const candidateId = (url) => crypto.createHash("sha1").update(canonicalUrl(url)).digest("hex").slice(0, 12);
 
+/**
+ * 원문 게시일 → ISO. 시각이 없는 날짜('2026-03-13', 'March 13, 2026')는 그 날짜 그대로 UTC 자정으로 둔다.
+ * 2026-12-06 수정: 예전에는 시각 없는 날짜를 실행한 컴퓨터의 시간대(한국)로 읽어 '03-12T15:00Z'가 되고,
+ * 사이트 발표일이 원문보다 하루 빨라졌다 (claude.com 기사 44건).
+ */
 export function isoDate(s) {
   if (!s) return null;
-  const t = Date.parse(s);
-  return Number.isNaN(t) ? null : new Date(t).toISOString();
+  const str = String(s).trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(str)) return `${str}T00:00:00.000Z`;
+  const t = Date.parse(str);
+  if (Number.isNaN(t)) return null;
+  const hasTime = /\d{1,2}:\d{2}/.test(str) || /T\d{2}/.test(str);
+  if (hasTime) return new Date(t).toISOString();
+  const d = new Date(t); // 시각 없는 날짜: 해석된 달력 날짜를 그대로 쓴다 (시간대 영향 없음)
+  return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())).toISOString();
 }
 
 /** 일반 뉴스룸(마이크로소프트·메타 등)에서 AI 관련 글만 남기는 느슨한 필터 */
