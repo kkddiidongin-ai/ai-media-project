@@ -24,6 +24,7 @@
 | `DAILY_GEMINI_BILLING_TIER` | `free` | 결제 등급 확인 값 |
 | `AUTO_PUBLISH_ENABLED` | `true` | DAILY가 발행 workflow를 자동 호출 |
 | `AUTO_PUBLISH_AI_DRAFTS` | `true` | **Gemini가 쓴 원고도 자동 발행** (자동 QA 통과분만). 끄면 사람 승인 방식으로 돌아감 |
+| `AUTO_PUBLISH_MAX_AGE_DAYS` | (기본 5) | 원문 발표일이 오늘로부터 이 일수 이내인 원고만 자동 발행 (원고 생성은 4일 이내). 기사는 원문 발표일 날짜로 실림 |
 | `AUTO_DEPLOY_ENABLED` | `true` | 자동 발행 후 배포까지 |
 | `VERCEL_DEPLOY_ENABLED` | `true` | 배포 단계 실제 실행 |
 | `NEWSLETTER_DAILY_AUTO_ENABLED` | `true` | 평일 아침 메일 자동 발송 |
