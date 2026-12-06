@@ -843,6 +843,24 @@ await t("정적 산출물·저장소에 비밀값이 없음", async () => {
   });
 }
 
+// ---------- 3.7) 구독자 백업 CSV (외부 호출 없음) ----------
+{
+  const B = await import("./backup-contacts.mjs");
+  await t("구독자 백업 CSV: 상태·가입일·관심 분야, 엑셀용 BOM, 쉼표·따옴표 처리, 수식 주입 방지", async () => {
+    const csv = B.contactsCsv([
+      { email: "b@x.com", unsubscribed: true, created_at: "2026-11-02", properties: { interests: ["ai", "news"] } },
+      { email: "a@x.com", unsubscribed: false, created_at: "2026-10-01", first_name: '김,"동인"' },
+      { email: "=cmd@x.com", unsubscribed: false, created_at: "2026-12-01" },
+    ]);
+    ok(csv.startsWith("\uFEFFemail,status,created_at"), "머리글·BOM");
+    const lines = csv.trim().split("\r\n");
+    eq(lines.length, 4);
+    ok(lines[1].startsWith("a@x.com,subscribed,2026-10-01") && lines[1].includes('"김,""동인"""'), lines[1]);
+    ok(lines[2].startsWith("b@x.com,unsubscribed") && lines[2].endsWith("ai|news"), lines[2]);
+    ok(lines[3].startsWith("'=cmd@x.com"), "수식 주입 방지");
+  });
+}
+
 // ---------- 4) 데일리 브리핑 자동 발송: 보낼 호 고르기 (외부 호출 없음) ----------
 {
   const { pickDailyIssue, kstToday } = await import("./daily-auto.mjs");
