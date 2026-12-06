@@ -10,8 +10,9 @@
  *      오늘(한국 시간)로부터 NEWSLETTER_DAILY_MAX_AGE_DAYS일(기본 3일) 이내인 것.
  *      없으면 "보낼 새 브리핑 없음"으로 정상 종료한다 (오래된 소식을 뒤늦게 보내지 않음).
  *   3) 같은 한국 날짜에 자동 브리핑을 이미 보냈으면 보내지 않는다 (하루 1통).
- *   4) 받는 사람 수를 실제 목록으로 세고, NEWSLETTER_DAILY_MAX_RECIPIENTS(기본 95)를 넘으면 멈춘다
- *      — Resend 무료 요금제 하루 100통 한도를 넘기지 않기 위해서. 유료로 바꾸면 이 값을 올린다.
+ *   4) 저장된 연락처 수(구독 해지자 포함)를 실제 목록으로 세고, NEWSLETTER_DAILY_MAX_RECIPIENTS(기본 1,000)를 넘으면 멈춘다
+ *      — Resend 단체 발송(Broadcast)은 보낸 통수가 아니라 연락처 수로 요금이 정해진다. 무료 요금제는 연락처 1,000명까지 발송 무제한.
+ *        (하루 100통 한도는 개별 발송 /emails API에만 해당 — 2026-12-06 정정). Pro Marketing으로 올리면 이 값을 올린다.
  *   5) Reply-To·수신거부 링크·발신 도메인 등 기존 발송 규칙(send.mjs와 같은 검사)을 모두 통과해야 보낸다.
  *   6) 보낸 기록은 NEWSLETTER_SENT_FILE(기본 ingest/newsletter-sent.json)에 kind: "daily-auto"로 남긴다 (이메일 주소 없음).
  *
@@ -67,7 +68,7 @@ async function main() {
   const settings = sendSettings(process.env, config.newsletterConfig);
   const today = typeof args.today === "string" ? args.today : kstToday();
   const maxAge = Number(process.env.NEWSLETTER_DAILY_MAX_AGE_DAYS || 3);
-  const maxRecipients = Number(process.env.NEWSLETTER_DAILY_MAX_RECIPIENTS || 95);
+  const maxRecipients = Number(process.env.NEWSLETTER_DAILY_MAX_RECIPIENTS || 1000);
 
   const stories = loadStories();
   const { issue, reason } = pickDailyIssue({ issues: loadIssues(stories), sent, segmentId: settings.segmentId, today, maxAgeDays: maxAge });
@@ -93,12 +94,14 @@ async function main() {
 
   const resend = new Resend(settings.apiKey);
   const segment = await resolveSegment(resend, { fallbackId: settings.segmentId });
-  const members = (await listSegmentMembers(resend, segment.id)).filter((m) => !m.unsubscribed);
+  const allContacts = await listSegmentMembers(resend, segment.id);
+  const members = allContacts.filter((m) => !m.unsubscribed);
   if (members.length === 0) {
     console.log("구독 중인 받는 사람이 없어 보내지 않습니다.");
     return;
   }
-  if (members.length > maxRecipients) stop(`받는 사람 ${members.length}명이 하루 한도 ${maxRecipients}명을 넘습니다 (Resend 무료 요금제 하루 100통). 요금제를 올린 뒤 NEWSLETTER_DAILY_MAX_RECIPIENTS를 늘리세요.`);
+  // 요금 기준은 저장된 연락처 수 (구독 해지자도 연락처로 남아 있으면 셈)
+  if (allContacts.length > maxRecipients) stop(`저장된 연락처 ${allContacts.length}명이 한도 ${maxRecipients}명을 넘습니다 (Resend 무료 요금제: 연락처 1,000명). Pro Marketing으로 올린 뒤 NEWSLETTER_DAILY_MAX_RECIPIENTS를 늘리세요.`);
 
   const r = await resend.broadcasts.create({
     name: `AI마중 데일리 ${issue.date}`,

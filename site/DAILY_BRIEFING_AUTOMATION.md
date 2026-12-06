@@ -28,7 +28,7 @@
 | `VERCEL_DEPLOY_ENABLED` | `true` | 배포 단계 실제 실행 |
 | `NEWSLETTER_DAILY_AUTO_ENABLED` | `true` | 평일 아침 메일 자동 발송 |
 | `NEWSLETTER_REPLY_TO` | 실제 받은편지함 주소 | 없으면 메일을 보내지 않음 |
-| `NEWSLETTER_DAILY_MAX_RECIPIENTS` | (선택, 기본 95) | 받는 사람 한도. Resend 무료 요금제는 하루 100통 |
+| `NEWSLETTER_DAILY_MAX_RECIPIENTS` | (선택, 기본 1000) | 저장된 연락처 한도. Resend 무료 요금제는 단체 발송 연락처 1,000명까지 무제한 (하루 100통 제한은 개별 발송에만) |
 
 Secret: `GEMINI_API_KEY`(저장소), `VERCEL_TOKEN`·`VERCEL_ORG_ID`·`VERCEL_PROJECT_ID`(`production-publish` Environment), `RESEND_API_KEY`·`RESEND_AUDIENCE_ID`(`newsletter-send` Environment).
 
