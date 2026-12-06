@@ -9,9 +9,9 @@ export function SubscribeCta({ className = "" }: { className?: string }) {
       className={`flex flex-col gap-3 rounded-[10px] border border-night-accent/40 bg-night-raise px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-6 ${className}`}
     >
       <div>
-        <p className="text-[15px] font-bold text-night-text">AI마중을 이메일로 받아보세요</p>
+        <p className="text-[15px] font-bold text-night-text">매일 아침, AI마중 브리핑을 메일로 받아보세요</p>
         <p className="mt-1 text-[13.5px] leading-relaxed text-night-muted">
-          지금 알아야 할 AI 변화만 골라 쉽게 정리해 보내드립니다. {siteConfig.tagline}
+          평일 아침마다 지금 알아야 할 AI 변화만 골라 쉽게 정리해 보내드립니다. {siteConfig.tagline}
         </p>
       </div>
       <Link

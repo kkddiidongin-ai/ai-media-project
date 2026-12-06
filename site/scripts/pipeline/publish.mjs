@@ -43,7 +43,8 @@ export function publishApproved(o) {
   if (!o.approvedBy || !/^[\w.\- ]{2,60}$/.test(o.approvedBy)) return { ok: false, stage: "approval", problems: ["승인자(--approved-by)가 없음 — 승인 없이 발행하지 않는다"] };
   if (o.mode === "auto" && String(process.env.AUTO_PUBLISH_ENABLED ?? "") !== "true" && !o.allowAuto) return { ok: false, stage: "approval", problems: ["자동 발행이 꺼져 있음 (AUTO_PUBLISH_ENABLED=true가 아님)"] };
   // Phase 7.3: Gemini가 쓴 원고는 사람이 실행한 발행(manual)으로만 나간다 — 자동 발행 대상에서 뺀다
-  if (o.mode === "auto") {
+  // 2026-12: 운영자가 AUTO_PUBLISH_AI_DRAFTS=true로 켜면 자동 QA(PUBLISHABLE)를 통과한 Gemini 원고도 자동 발행한다
+  if (o.mode === "auto" && String(o.env?.AUTO_PUBLISH_AI_DRAFTS ?? process.env.AUTO_PUBLISH_AI_DRAFTS ?? "") !== "true") {
     const llm = (o.doc.drafts ?? []).filter((d) => (!o.only || o.only.includes(d.story?.slug)) && d.verdict === "PUBLISHABLE" && d.generation?.provider === "gemini");
     if (llm.length) return { ok: false, stage: "approval", problems: [`Gemini 자동 작성 원고 ${llm.length}건은 자동 발행 불가 — 편집자 검수 후 사람이 publish.yml(manual)을 실행해야 함`] };
   }

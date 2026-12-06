@@ -336,9 +336,10 @@ jobs:
           fi
 
       # 자동 발행: 운영자가 AUTO_PUBLISH_ENABLED=true로 켠 경우에만 발행 workflow를 부른다 (기본 꺼짐).
+      # Gemini가 쓴 원고는 AUTO_PUBLISH_AI_DRAFTS=true까지 켜야 자동 발행한다 (자동 QA를 통과한 PUBLISHABLE 원고만).
       # 발행 workflow는 'production-publish' Environment로 보호된다 (Required reviewers를 걸면 사람이 한 번 더 승인)
       - name: Auto publish (opt-in)
-        if: always() && vars.AUTO_PUBLISH_ENABLED == 'true' && steps.m.outputs.provider != 'gemini' && steps.exp.outputs.publishable != '' && steps.exp.outputs.publishable != '0'
+        if: always() && vars.AUTO_PUBLISH_ENABLED == 'true' && (steps.m.outputs.provider != 'gemini' || vars.AUTO_PUBLISH_AI_DRAFTS == 'true') && steps.exp.outputs.publishable != '' && steps.exp.outputs.publishable != '0'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}

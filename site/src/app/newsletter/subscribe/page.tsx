@@ -27,7 +27,7 @@ export default function SubscribePage() {
     <Wrap>
       <PageHead kicker="NEWSLETTER" title="AI마중 뉴스레터">
         <p className="text-[17px] font-bold text-night-text">{siteConfig.descriptor}</p>
-        <p className="mt-2">매일 쏟아지는 AI 소식 중 지금 알아야 할 변화만 골라 쉽게 정리해 보내드립니다.</p>
+        <p className="mt-2">매일 쏟아지는 AI 소식 중 지금 알아야 할 변화만 골라, 평일 아침마다 쉽게 정리해 보내드립니다.</p>
         <p className="mt-2 text-night-accent">{siteConfig.tagline}</p>
       </PageHead>
 

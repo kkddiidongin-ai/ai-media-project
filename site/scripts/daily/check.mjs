@@ -727,7 +727,7 @@ await t("초안 QA 경계: 근거 표시 형태 · 맨 글자 오탐 · 범위 �
     d.change.text = "Drive에 올릴 수 있다.";
   })).includes("REVIEW:style_mismatch"), "한다체 2문장");
 });
-await t("편집 원고 점검·프롬프트: 기사 글의 [E4]는 발행 전 점검에서 FAIL · 프롬프트 draft-v2 규칙", async () => {
+await t("편집 원고 점검·프롬프트: 기사 글의 [E4]는 발행 전 점검에서 FAIL · 프롬프트 draft-v2 규칙 유지", async () => {
   const cd = await import("./check-editorial-drafts.mjs");
   const ex = existing();
   const story = { slug: "fx-gws-files", title: "Gemini 앱에서 파일 편집", status: "draft", publishedAt: null, eventDate: "2026-10-29", editorialDepth: "short", summary: "Google이 Gemini 앱에서 파일을 편집하는 기능을 내놓았습니다.", facts: ["PDF는 웹과 모바일에서 편집할 수 있습니다."], whyItMatters: "작업 단계가 줄어듭니다.", whatChanges: "Drive에 올릴 수 있습니다.", sourceUrl: GWS_ITEM.url, sourceName: GWS_ITEM.sourceName, sourceTitle: GWS_ITEM.title, sourceType: "official", contentType: "NEWS", category: "PRODUCT_UPDATE", topics: ["gemini"], companies: ["Google"], products: ["Gemini"], secondarySources: [], priority: 2 };
@@ -739,13 +739,107 @@ await t("편집 원고 점검·프롬프트: 기사 글의 [E4]는 발행 전 �
     else d.story[field] += " [E5]";
     ok(cd.checkDraft(d, ex).fail.some((x) => /내부 근거 표시 '\[E5\]'/.test(x)), `발행 전 점검 ${field}`);
   }
-  eq(providers.PROMPT_VERSION, "draft-v2", "프롬프트 버전 (바뀌면 예전 원고를 재사용하지 않음)");
+  eq(providers.PROMPT_VERSION, "draft-v3", "프롬프트 버전 (바뀌면 예전 원고를 재사용하지 않음)");
   ok(/"evidence" 배열에만/.test(providers.SYSTEM) && /근거 표시를 절대 쓰지 않습니다/.test(providers.SYSTEM), "근거 id는 evidence에만");
   ok(/합니다체/.test(providers.SYSTEM) && /한다체를 쓰지 않습니다/.test(providers.SYSTEM), "합니다체");
   ok(/전 세계', '글로벌', '모든 국가'/.test(providers.SYSTEM), "범위 확대 금지");
   ok(/unknowns에는 근거 어디에서도 답을 찾을 수 없는 것만/.test(providers.SYSTEM), "근거에 답이 있으면 unknowns 금지");
   const prompt = providers.buildPrompt({ sourceName: GWS_ITEM.sourceName, title: GWS_ITEM.title, url: GWS_ITEM.url, publishedAt: GWS_ITEM.publishedAt }, { ledger: GWS_LEDGER.ledger.map((e) => ({ ...e, source: "x", publishedAt: GWS_ITEM.publishedAt })) }, { categories: ["PRODUCT_UPDATE"], topics: ["gemini"], suggestedDepth: "STANDARD" });
   ok(/글 안에 \[E1\] 표시 금지/.test(prompt) && /합니다체/.test(prompt), "사용자 프롬프트에도 안내");
+});
+
+// ---------- 2026-11-15: Gemini 원고 6d49d7349281 (draft-v2 · gemini-3.1-flash-lite) 회귀 테스트 ----------
+// 근거 장부는 실제 기록 그대로 (NVIDIA Blog, 2026-11-09). 근거에 '4'·'four'는 없다 — 모델이 E4의 회사 이름 4개를 세어 '4곳'을 만들었다
+const NV_ITEM = { url: "https://blogs.nvidia.com/blog/korean-startup-investments-msit/", publishedAt: "2026-11-09T08:00:53.000Z", title: "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum", sourceName: "NVIDIA Blog" };
+const NV_LEDGER = { status: "OK", grade: "PASS", ledger: [
+  ["feed", "Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT-NVIDIA AI Startup Partnership Forum at COEX. Representatives from the Ministry of Science and ICT and NVIDIA met with over 20 Korean startups across foundation models, physical AI, AI infrastructure and AI semiconductors. NVIDIA also ann"],
+  ["body", "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum | NVIDIA Blog"],
+  ["body", "Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT -NVIDIA AI Startup Partnership Forum at COEX."],
+  ["body", "Representatives from the Ministry of Science and ICT and NVIDIA met with over 20 Korean startups across foundation models, physical AI, AI infrastructure and AI semiconductors."],
+  ["body", "NVIDIA also announced an investment in Korean startup Point2 , with additional investments planned in Motif Technologies , RLWRLD and Upstage."],
+  ["body", "Point2 Technology, an AI interconnect company, builds scalable, radio frequency-based interconnects that move data between chips and racks in AI factories, offering an innovative alternative to conventional copper and optical interconnect solutions for AI cluster scale-up, del…"],
+  ["body", "Motif Technologies , a Seoul-based AI lab, develops foundation models for building AI agents that carry out complex tasks, including Motif-3, a large language model released with open weights."],
+  ["body", "RLWRLD, a physical AI startup based in San Francisco, Seoul and Tokyo, develops robotics foundation models that enable humanoid and industrial robots to perform complex real-world tasks that require five-finger dexterity, such as precisely inserting components, threading nuts …"],
+  ["body", "Upstage , a Korean enterprise AI company, develops Solar language models and document AI tools that help businesses extract information from complex documents, streamline workflows and build AI applications for everyday operations."],
+  ["body", "The companies represent work across the full AI stack , from infrastructure to models to robotics applications."],
+  ["body", "The planned investments build on NVIDIA’s work with Korea’s startup and venture community, including more than 1,000 Korea-based members of NVIDIA Inception , a program that helps startups grow with access to preferred pricing, technical expertise and opportunities for investo…"],
+  ["body", "How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks"],
+  ["body", "Building Trusted AI Infrastructure for Safe and Secure AI"],
+].map(([kind, text], i) => ({ id: `E${i}`, kind, text })) };
+// 실제 생성 원고 (주제는 시험용 기사 목록에 있는 것으로만 바꿈 — 실제는 nvidia·ai-chip·ai-agent·robotics)
+const nvDraftV2 = () => ({
+  title: "엔비디아, 한국 스타트업 4곳에 투자 계획 발표",
+  summary: "엔비디아가 과학기술정보통신부와 함께 'MSIT-인공지능 스타트업 파트너십 포럼'을 개최하고, 국내 스타트업 4곳에 대한 투자 계획을 밝혔습니다.",
+  category: "INVESTMENT", topics: ["ai-coding"],
+  companies: ["엔비디아", "과학기술정보통신부", "Point2", "Motif Technologies", "RLWRLD", "Upstage"], products: ["Motif-3", "Solar", "NVIDIA Inception"],
+  facts: [
+    { text: "엔비디아는 한국 스타트업인 포인트투 테크놀로지에 투자를 진행하며, 모티프 테크놀로지, RLWRLD, 업스테이지에도 추가 투자를 계획하고 있다고 밝혔습니다.", evidence: ["E4"] },
+    { text: "과학기술정보통신부와 엔비디아는 코엑스에서 인공지능 스타트업 파트너십 포럼을 열고 파운데이션 모델, 물리 인공지능, 인공지능 인프라, 반도체 분야의 스타트업 20여 곳과 교류했습니다.", evidence: ["E0", "E3"] },
+  ],
+  why: { text: "이번 투자는 인프라부터 모델, 로봇 응용 분야에 이르기까지 인공지능 생태계 전반을 아우르는 엔비디아의 전략적 행보로 풀이됩니다.", evidence: ["E9"] },
+  change: { text: "해당 스타트업들과 협력하고 있는 기업이나 해당 기술을 활용하는 개발자들은 엔비디아 생태계와의 연결성이 강화되는 영향을 받을 수 있습니다.", evidence: ["E10"] },
+  checks: [{ text: "엔비디아는 기존에도 인셉션 프로그램을 통해 한국 스타트업 1,000여 곳 이상을 지원하고 있으며, 이 프로그램은 우선 가격 책정 및 기술 전문성 제공 등을 포함합니다.", evidence: ["E10"] }],
+  unknowns: ["각 스타트업에 대한 구체적인 투자 금액 및 시기", "투자 계약의 세부 조건"],
+  editorialDepth: "STANDARD", insufficient: false,
+});
+// 편집자가 고친 형태: 숫자는 근거에 있는 것(20·1,000·Motif-3)만, 4곳은 이름 나열로, 투자 발표와 계획을 구분
+const nvDraftClean = () => ({
+  ...nvDraftV2(),
+  title: "엔비디아, 포인트투 투자… 모티프·RLWRLD·업스테이지에도 투자 계획",
+  summary: "과학기술정보통신부와 엔비디아가 코엑스에서 'MSIT-NVIDIA AI Startup Partnership Forum'을 열었고, 엔비디아는 포인트투 투자와 함께 모티프 테크놀로지·RLWRLD·업스테이지 추가 투자 계획을 밝혔습니다.",
+  facts: [
+    nvDraftV2().facts[0],
+    { text: "포럼에는 파운데이션 모델·물리 AI·AI 인프라·AI 반도체 분야의 한국 스타트업 20곳이 넘게 참석했습니다.", evidence: ["E3"] },
+    { text: "모티프 테크놀로지는 오픈 웨이트 대규모 언어 모델 Motif-3를 공개한 서울의 AI 연구소입니다.", evidence: ["E6"] },
+  ],
+  checks: [{ text: "엔비디아 인셉션에는 한국 기반 회원사가 1,000곳 이상 있으며, 우대 가격과 기술 지원을 제공합니다.", evidence: ["E10"] }],
+});
+const nqa = (d) => dr.reviewDraft(d, { item: NV_ITEM, evidence: NV_LEDGER, existing: existing(), dup: { result: "NEW" }, suggestedDepth: "STANDARD" });
+const numIssues = (res) => res.issues.filter((i) => i.code === "unsupported_number");
+
+await t("초안 QA 회귀(6d49d7349281): 이름을 세어 만든 '4'는 FAIL · 제목과 요약 두 위치 모두 보고 · 메시지에 문장 조각과 확인 방법", async () => {
+  const res = nqa(nvDraftV2());
+  eq(res.verdict, "FAIL", JSON.stringify(res.issues));
+  const n4 = numIssues(res).filter((i) => /'4'/.test(i.msg));
+  eq(n4.map((i) => i.where), ["title", "summary"], `위치 전부 · ${JSON.stringify(numIssues(res))}`);
+  ok(/"엔비디아, 한국 스타트업 4곳에 투자 계획 발표"/.test(n4[0].msg), `제목 문장 조각 · ${n4[0].msg}`);
+  ok(/국내 스타트업 4곳/.test(n4[1].msg) && n4[1].msg.includes("…"), `긴 요약은 숫자 주변만 · ${n4[1].msg}`);
+  ok(n4.every((i) => /이름을 세거나 계산해 만든 수인지 확인/.test(i.msg)), "확인 방법 안내");
+  eq(res.fixes.filter((f) => /'4'/.test(f)).length, 2, "수정 필요 사항에도 두 줄");
+  // 근거에 있는 숫자(20 · 1,000)는 FAIL이 아니다 — 실패는 '4'뿐
+  eq(numIssues(res).map((i) => i.msg.match(/'([^']+)'/)[1]), ["4", "4"], "다른 숫자 오탐 없음");
+  ok(!codes(res).some((c) => /internal_ref|style_mismatch|unsupported_scope|unverified_term/.test(c)), `draft-v2 검사 오탐 없음 · ${JSON.stringify(codes(res))}`);
+});
+await t("초안 QA 회귀: 근거에 직접 나온 숫자(20곳이 넘는 · 1,000곳 이상 · Motif-3)만 쓴 원고는 PASS · 이름 나열은 숫자 FAIL 없음", async () => {
+  const res = nqa(nvDraftClean());
+  eq(res.verdict, "PASS", JSON.stringify(res.issues));
+  // 사실 칸에서 센 숫자도 같은 규칙 (위치 facts[i])
+  const d = nvDraftClean();
+  d.facts[0] = { text: "엔비디아는 포인트투를 포함해 모두 4곳에 투자하거나 투자할 계획이라고 밝혔습니다.", evidence: ["E4"] };
+  eq(numIssues(nqa(d)).map((i) => [i.where, i.msg.match(/'([^']+)'/)[1]]), [["facts[0]", "4"]], "사실 칸의 센 숫자");
+  // 한계(기록): 센 숫자가 우연히 다른 근거에 있으면(E6 'Motif-3'의 3) FAIL이 아니라 '인용한 근거에 없음' REVIEW — 편집자가 확인
+  const three = nvDraftClean();
+  three.facts[0] = { text: "엔비디아는 포인트투에 투자했고, 다른 3곳에도 추가 투자를 계획하고 있다고 밝혔습니다.", evidence: ["E4"] };
+  ok(codes(nqa(three)).includes("REVIEW:citation_mismatch") && !numIssues(nqa(three)).length, `센 '3'은 REVIEW · ${JSON.stringify(codes(nqa(three)))}`);
+  // 같은 숫자가 같은 칸에 두 번이면 한 번만 (칸마다 한 줄)
+  const twice = nvDraftClean();
+  twice.why.text = "4곳 모두 AI 스택의 서로 다른 층을 맡습니다. 4곳의 분야는 인프라부터 로봇까지입니다.";
+  eq(numIssues(nqa(twice)).map((i) => i.where), ["why"], "같은 칸 중복 보고 없음");
+  // 기존 정상 원고들도 그대로
+  eq(qa(widgetDraft()).verdict, "PASS", "위젯 원고");
+  ok(!codes(gqa(gwsDraftClean())).some((c) => c.startsWith("FAIL")), "ef48 고친 원고");
+});
+await t("프롬프트 draft-v3: 숫자 세기 금지 · 진행 상태 구분 · 제목·요약 같은 기준 · 고유명사 대조 · 의미 축소·확대 금지 (draft-v2 규칙 유지)", async () => {
+  const S = providers.SYSTEM;
+  ok(/개수를 세거나/.test(S) && /이름을 나열합니다/.test(S) && /직접 적힌 것만/.test(S), "숫자: 근거에 적힌 것만 · 세지 않음 · 이름 나열");
+  ok(/발표·출시·완료/.test(S) && /계획·예정/.test(S) && /협의·검토 중/.test(S) && /하나로 묶지 않습니다/.test(S), "진행 상태 구분");
+  ok(/제목과 요약도 본문\(facts\)과 같은 사실 기준/.test(S), "제목·요약 기준");
+  ok(/고유명사는 근거의 표기와 대조/.test(S) && /NVIDIA를 빼지 않음/.test(S), "고유명사");
+  ok(/좁히거나 넓혀 옮기지 않습니다/.test(S), "의미 축소·확대 금지");
+  for (const keep of [/"evidence" 배열에만/, /합니다체/, /전 세계', '글로벌', '모든 국가'/, /unknowns에는 근거 어디에서도 답을 찾을 수 없는 것만/]) ok(keep.test(S), `draft-v2 규칙 유지 ${keep}`);
+  ok(!/라고 밝혔다"/.test(S), "예시 문장도 합니다체");
+  const prompt = providers.buildPrompt({ sourceName: NV_ITEM.sourceName, title: NV_ITEM.title, url: NV_ITEM.url, publishedAt: NV_ITEM.publishedAt }, { ledger: NV_LEDGER.ledger.map((e) => ({ ...e, source: "x", publishedAt: NV_ITEM.publishedAt })) }, { categories: ["INVESTMENT"], topics: ["ai-coding"], suggestedDepth: "STANDARD" });
+  ok(/이름을 세어 만들지 않으며/.test(prompt) && /제목·요약도 facts와 같은 사실 기준/.test(prompt), "사용자 프롬프트 안내");
 });
 
 await t("초안 QA SAFETY·EDITORIAL: 허위 사용 경험 · 과장 제목 · 근거 없는 시장 전망 → FAIL, 회사 주장 무출처 · 상대 날짜 → REVIEW", async () => {
@@ -1087,7 +1181,7 @@ await t("워크플로: master 직접 push 없음, automation/daily-* 브랜치·
   ok(!/^\s+- draft\s*$/m.test(wf) && /^\s+- free-draft\s*$/m.test(wf) && /^\s+- shadow\s*$/m.test(wf), "수동 메뉴: shadow · free-draft만 (draft 없음)");
   ok(/if \[ "\$P" = "none" \] && \[ "\$FREE_DRAFT" = "true" \] && \[ "\$BACKFILL" != "true" \]; then M=draft; P=gemini; fi/.test(wf), "무료 생성은 운영자가 켠 경우만");
   ok(/GEMINI_API_KEY: \$\{\{ steps\.m\.outputs\.provider == 'gemini' && steps\.ps\.outputs\.queue == 'true' && secrets\.GEMINI_API_KEY \|\| '' \}\}/.test(wf), "Gemini 키는 gemini이고 사용 기록을 되살렸을 때만");
-  ok(/AUTO_PUBLISH_ENABLED == 'true' && steps\.m\.outputs\.provider != 'gemini'/.test(wf), "Gemini 실행은 자동 발행하지 않음");
+  ok(/AUTO_PUBLISH_ENABLED == 'true' && \(steps\.m\.outputs\.provider != 'gemini' \|\| vars\.AUTO_PUBLISH_AI_DRAFTS == 'true'\)/.test(wf), "Gemini 실행은 AUTO_PUBLISH_AI_DRAFTS=true일 때만 자동 발행");
   ok(/DAILY_GEMINI_BILLING_TIER: \$\{\{ vars\.DAILY_GEMINI_BILLING_TIER \}\}/.test(wf), "결제 등급 확인 값 전달");
   ok(/name: Restore processed index\s+if: steps\.ps\.outputs\.queue != 'true'/.test(wf), "브랜치 기록을 캐시로 덮어쓰지 않음");
   ok((wf.match(/secrets\.GEMINI_API_KEY/g) ?? []).length === 1, "Gemini 키는 한 단계에만");

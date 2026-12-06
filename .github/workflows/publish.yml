@@ -105,6 +105,7 @@ jobs:
           ONLY: ${{ inputs.only }}
           MODE: ${{ inputs.mode }}
           AUTO_PUBLISH_ENABLED: ${{ vars.AUTO_PUBLISH_ENABLED }}
+          AUTO_PUBLISH_AI_DRAFTS: ${{ vars.AUTO_PUBLISH_AI_DRAFTS }}
         run: |
           ARGS=(--drafts "$RUNNER_TEMP/editorial-drafts.json" --approved-by "${{ github.actor }}" --mode "$MODE")
           [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
