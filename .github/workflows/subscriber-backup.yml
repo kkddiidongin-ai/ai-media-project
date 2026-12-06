@@ -1,0 +1,53 @@
+# AI마중 구독자 명단 주간 백업
+#
+# 매주 월요일 아침(한국 시간 09:13 예약, 늦어질 수 있음) Resend의 구독자 명단(구독 중 + 해지)을 CSV로 만들어
+# 운영자 받은편지함(Secret NEWSLETTER_BACKUP_TO)에 첨부 파일로 보낸다.
+# 명단은 저장소·Actions 기록·로그에 남기지 않는다 (로그에는 인원 수만). 공개 저장소이므로 artifact도 만들지 않는다.
+# Secret은 'newsletter-send' Environment: RESEND_API_KEY · RESEND_AUDIENCE_ID · NEWSLETTER_BACKUP_TO
+
+name: AI마중 구독자 백업
+
+on:
+  schedule:
+    - cron: "13 0 * * 1" # 월 00:13 UTC = 월 09:13 KST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "인원 수만 확인 (메일 보내지 않음)"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    if: ${{ github.ref_name == github.event.repository.default_branch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: newsletter-send
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Install
+        run: npm ci --no-audit --no-fund
+
+      - name: Backup subscribers
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
+          NEWSLETTER_BACKUP_TO: ${{ secrets.NEWSLETTER_BACKUP_TO }}
+          NEWSLETTER_REPLY_TO: ${{ vars.NEWSLETTER_REPLY_TO }}
+          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          if [ "$DRY" = "true" ]; then node scripts/newsletter/backup-contacts.mjs --dry-run; else node scripts/newsletter/backup-contacts.mjs; fi
