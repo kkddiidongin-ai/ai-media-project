@@ -1,8 +1,8 @@
 # AI마중 데일리 브리핑 메일 — 평일 아침 자동 발송 (2026-12)
 #
-# 매주 월~금 아침(한국 시간 08:37 예약, GitHub 예약 실행은 늦어질 수 있음)에 가장 최근 발행된 호를 구독자에게 보낸다.
+# 매주 월~금 아침(한국 시간 07:37~10:17 사이 여러 번 시도, 그날 처음 성공한 한 번만 발송)에 가장 최근 발행된 호를 구독자에게 보낸다.
 # 하는 일: scripts/newsletter/daily-auto.mjs (보낼 호 고르기 → 받는 사람 수 확인 → Resend Broadcast 발송 → 기록)
-#   - 하루 1통, 같은 호는 두 번 보내지 않음, 최근 3일 안의 새 호가 없으면 보내지 않음
+#   - 하루 1통, 같은 호는 두 번 보내지 않음, 최근 5일 안의 새 호가 없으면 보내지 않음
 #   - 저장된 연락처가 NEWSLETTER_DAILY_MAX_RECIPIENTS(기본 1,000명)를 넘으면 멈춤 (Resend 무료 요금제: 단체 발송은 연락처 1,000명까지 무제한)
 # 켜기/끄기: Settings → Secrets and variables → Actions → Variables → NEWSLETTER_DAILY_AUTO_ENABLED = true
 # 발송 Secret은 기존 'newsletter-send' Environment의 것을 쓴다 (RESEND_API_KEY · RESEND_AUDIENCE_ID).
@@ -13,7 +13,14 @@ name: AI마중 데일리 브리핑 메일
 
 on:
   schedule:
-    - cron: "37 23 * * 0-4" # 일~목 23:37 UTC = 월~금 08:37 KST
+    # GitHub 예약 실행은 몇 시간씩 늦게 시작되기도 해서(2026-12-07: 08:37 예약 → 13:33 시작) 여러 번 시도한다.
+    # 하루 1통 규칙(daily-auto.mjs: 같은 한국 날짜에 이미 보냈으면 안 보냄) + concurrency로 실제 발송은 하루 한 번뿐.
+    - cron: "37 22 * * 0-4" # 월~금 07:37 KST
+    - cron: "7 23 * * 0-4" # 월~금 08:07 KST
+    - cron: "37 23 * * 0-4" # 월~금 08:37 KST
+    - cron: "7 0 * * 1-5" # 월~금 09:07 KST
+    - cron: "37 0 * * 1-5" # 월~금 09:37 KST
+    - cron: "17 1 * * 1-5" # 월~금 10:17 KST
   workflow_dispatch:
     inputs:
       action:
