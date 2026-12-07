@@ -6,35 +6,13 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 85 | 228 | 0 | 0 | 0 | 3 | 204 | 21 | 1 |
+| 79 | 219 | 0 | 1 | 0 | 0 | 200 | 20 | 1 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
-## 발행 추천 (3)
+## 발행 추천 (0)
 
-### 1. GitHub Copilot server-to-server authentication is now generally available
-- id `98f0ee3b52a6` · 제안 slug `github-copilot-server-server-authentication-generally-availa` · 깊이 **-** (근거 기준 최대 STANDARD) · 분류 -
-- 원문: [GitHub Changelog — GitHub Copilot server-to-server authentication is now generally available](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/) · 발표 2026-12-04
-- 추천 이유: 사건 신호 PRODUCT_LAUNCH·AVAILABILITY·PREVIEW·API_PLATFORM (우선순위 11) · 근거 확인 통과 (확인 사실 9개, SUFFICIENT_STANDARD) (중요도 3/5, 한국 관련 0/3)
-- 근거: 원문 OK · 근거 문장 13개 · 서로 다른 확인 사실 9개 · 판정 LIMITED · DEEP 아님(중요도 4+, 배경 설명 필요, 근거 PASS, STANDARD로는 맥락 누락)
-- 검증: 확인 필요 없음
-- 원고: 없음 — 초안 생성 대상 아님: 원문이 3일 전 발표(2026-12-04) — 자동 원고는 2일 이내 발표만 (편집자 판단) · 📮 뉴스레터 후보
-
-### 2. Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone
-- id `2f7ff3d5ef40` · 제안 slug `muse-available-australia-world-s-first-personal` · 깊이 **-** (근거 기준 최대 STANDARD) · 분류 -
-- 원문: [Meta Newsroom — Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/) · 발표 2026-11-17
-- 추천 이유: 사건 신호 PRODUCT_LAUNCH·AVAILABILITY·CONSUMER (우선순위 11) · 근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD) (중요도 3/5, 한국 관련 0/3)
-- 근거: 원문 OK · 근거 문장 13개 · 서로 다른 확인 사실 11개 · 판정 PASS · DEEP 아님(중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
-- 검증: 확인 필요 없음
-- 원고: 없음 — 초안 생성 대상 아님: 원문이 19일 전 발표(2026-11-18) — 자동 원고는 2일 이내 발표만 (편집자 판단) · 📮 뉴스레터 후보
-
-### 3. Introducing MedGemma 2: Our most capable open model for health AI developers
-- id `9d51c1bcf213` · 제안 slug `introducing-medgemma-2-most-capable-open-model` · 깊이 **-** (근거 기준 최대 STANDARD) · 분류 -
-- 원문: [Google Research Blog — Introducing MedGemma 2: Our most capable open model for health AI developers](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) · 발표 2026-12-03
-- 추천 이유: 사건 신호 MODEL·MODEL_MENTION·PRODUCT_LAUNCH (우선순위 9) · 근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD) (중요도 3/5, 한국 관련 0/3)
-- 근거: 원문 OK · 근거 문장 13개 · 서로 다른 확인 사실 11개 · 판정 PASS · DEEP 아님(중요도 4+, 사용자 영향, 배경 설명 필요, STANDARD로는 맥락 누락)
-- 검증: 확인 필요 없음
-- 원고: 없음 — 초안 생성 대상 아님: 원문이 3일 전 발표(2026-12-04) — 자동 원고는 2일 이내 발표만 (편집자 판단) · 📮 뉴스레터 후보
+오늘은 발행을 추천할 만큼 근거가 충분한 소식이 없습니다. (0건도 정상입니다)
 
 ## AI 초안 (1) — 편집자 검토용 · 발행 승인 아님
 
@@ -46,7 +24,7 @@
 
 ### ⛔ NVIDIA, GPU 연산 효율성 측정 지표 ‘Tensor Flop Utilization’ 공개
 - 후보 `0712a927f50d` · 원문 [NVIDIA Technical Blog](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/) · 발표 2026-12-04 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 662자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2723/657 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2723/657 · $0.0000
 - 수정 필요 사항: 
   - [FACT/FAIL] 근거에 없는 수치 '10' — "… 대체하며, NVIDIA가 운영하는 10만 대 이상의 GPU 환경에서 효율성 측…" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[2])
 
@@ -73,17 +51,21 @@
 
 </details>
 
-**초안을 만들지 않은 발행 추천 3건**
-- GitHub Copilot server-to-server authentication is now gener… — 초안 생성 대상 아님: 원문이 3일 전 발표(2026-12-04) — 자동 원고는 2일 이내 발표만 (편집자 판단)
-- Muse Is Now Available in Australia: The World’s First Perso… — 초안 생성 대상 아님: 원문이 19일 전 발표(2026-11-18) — 자동 원고는 2일 이내 발표만 (편집자 판단)
-- Introducing MedGemma 2: Our most capable open model for hea… — 초안 생성 대상 아님: 원문이 3일 전 발표(2026-12-04) — 자동 원고는 2일 이내 발표만 (편집자 판단)
-
-## 보류 (204)
+## 보류 (200)
 
 - **Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization** (NVIDIA Technical Blog, 2026-12-04) — 사건 신호 INFRA·MODEL_MENTION (우선순위 6) · 근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD) · 초안 QA FAIL: 근거에 없는 수치 '10' — "… 대체하며, NVIDIA가 운영하는 10만 대 이상의 GPU 환경에서 효율성 측…" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) · 확인 필요: 숫자가 근거에 그대로 없음
 - **Commitment tuning: Training reasoning models without annotated rationales** (Google Research Blog, 2026-12-04) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - **How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models** (NVIDIA Technical Blog, 2026-12-04) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
+- GitHub Copilot server-to-server authentication is now generally available (GitHub Changelog, 2026-12-04) — 2026-12-04 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기 (NAVER D2, 2026-12-04) — 2026-12-03 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
+- 래블업, 중동 최대 ICT 전시회 'GITEX 2026'서 소버린 AI 인프라 기술 시연 (AI타임스, 2026-12-07) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH)
+- 이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시 (AI타임스, 2026-12-07) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
+- 크래프톤, ‘뉴립스 2026’서 구두발표 포함 9편 논문 선정 (AI타임스, 2026-12-07) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)
+- 'AI 브라우저' 어사이드, 80억 시드 투자 유치…YC 후속 투자 (AI타임스, 2026-12-07) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 ACQ_INVEST)
+- GIST·서울대, 무작위 벡터로 AI 학습용 정답 풀이 확보율 2배 높여 (AI타임스, 2026-12-07) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
+- 전남광주서 380억원 규모 자율주행 AI 개발·실증…차량 24대로 도로 상황별 성능 검증 (AI타임스, 2026-12-07) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)
+- 비드래프트, 모델 재학습 없이 한국어 평가 점수 4~6배 높여 (AI타임스, 2026-12-07) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH·MODEL_MENTION)
+- 미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단 (AI타임스, 2026-12-07) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·SECURITY)
 - 알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - 퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - 아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH)
@@ -94,20 +76,11 @@
 - 유튜브, AI로만 만든 음악에 구독 수익 지급 중단…광고 수익은 허용 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)
 - 오픈AI "최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔" (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - 앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- EU 인버터 규제에 태양광·ESS 시스템 비용 최대 10% 상승 전망 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
-- 중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·SECURITY)
-- 오픈AI·앤트로픽, 암호화 취약점 인정..."즉각적 위협 없다" 불안 진화 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·SECURITY·MODEL_MENTION)
-- 젠슨 황 의회 조사 녹취록 공개..."모른다·기억 안 난다" 260회 (AI타임스, 2026-12-06) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
-- 구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
-- 삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 ACQ_INVEST·INFRA)
-- AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)
-- 오픈AI, 직접 선정한 외부 안전성 평가기관의 접근 권한 제한 논란 (AI타임스, 2026-12-05) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- … 외 181건 (run.json)
+- … 외 177건 (run.json)
 
-## 제외 (21)
+## 제외 (20)
 
-- 가치 낮음 21건: Joint statement from OpenAI and Anthropic on recen · Expanding AI access for California’s public servan · Sierra completes 3 months of work in 2 days with C · Ash: a leading Physical AI model built for the edg · Welcome Qwen 4: Cutting-edge intelligence on-devic · Monitor AWS Quick and Kiro usage and adoption acro · Copilot usage metrics API adds user pull request a · GitHub Copilot in VS Code, November 2026 releases …
+- 가치 낮음 20건: Joint statement from OpenAI and Anthropic on recen · Expanding AI access for California’s public servan · Sierra completes 3 months of work in 2 days with C · Ash: a leading Physical AI model built for the edg · Welcome Qwen 4: Cutting-edge intelligence on-devic · Monitor AWS Quick and Kiro usage and adoption acro · Copilot usage metrics API adds user pull request a · GitHub Copilot in VS Code, November 2026 releases …
 
 ## 소스 상태 (정상 20, 그중 기간 안 새 글 0건 10 · 경고 5 · 저하 6 · 실패 0 · 비활성 9)
 
@@ -129,8 +102,8 @@
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 6건 · 원고 작성 1건
-- 지난 실행에서 넘어온 일: 근거 확인 141건 · 원고 작성 2건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 0건 · 원고 작성 0건
+- 지난 실행에서 넘어온 일: 근거 확인 141건 · 원고 작성 0건
 - 남은 일 (다음 실행으로 이월): 근거 확인 대기 **141**건 · 원고 작성 대기 **0**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
 - 수집 범위가 기간 전체를 덮지 못한 소스 3곳 (놓쳤을 수 있음):
   - AI타임스: 피드의 가장 오래된 항목(2026-12-04)이 시작일(2026-12-04)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
@@ -140,21 +113,18 @@
 ## 선정 진단 (Selection Diagnostics)
 
 **메타데이터 상위 10** (원문을 열기 전 점수 · 유형 · 사건 신호 → 결과)
-- 11 · 소식 · PRODUCT_LAUNCH·AVAILABILITY·PREVIEW·API_PLATFORM — GitHub Copilot server-to-server authentication is now gener… → **PUBLISH**
+- 11 · 소식 · PRODUCT_LAUNCH·AVAILABILITY·PREVIEW·API_PLATFORM — GitHub Copilot server-to-server authentication is now gener… → **HOLD**
 - 11 · 소식 · PRODUCT_LAUNCH·REGULATION·SECURITY — 중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹 → **HOLD**
 - 11 · 소식 · PRODUCT_LAUNCH·REGULATION·SECURITY·MODEL_MENTION — 오픈AI·앤트로픽, 암호화 취약점 인정..."즉각적 위협 없다" 불안 진화 → **HOLD**
 - 11 · 소식 · PRODUCT_LAUNCH·REGULATION·INFRA — 젠슨 황, 청문회로 사태 키웠다…회계·이사회·미 정부까지 조사 확대 → **HOLD**
 - 11 · 소식 · INFRA·PRODUCT_LAUNCH·REGULATION — 미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개 → **HOLD**
-- 11 · 소식 · PRODUCT_LAUNCH·AVAILABILITY·CONSUMER — Muse Is Now Available in Australia: The World’s First Perso… → **PUBLISH**
 - 10 · 소식 · PRODUCT_LAUNCH·PRICING — Introducing usage-based pricing for Amazon SageMaker AI bid… → **HOLD**
 - 10 · 소식 · PRICING·SECURITY_MENTION·API_PLATFORM — Run agents securely and efficiently with the next generatio… → **HOLD**
 - 10 · 소식 · PRICING·PREVIEW·API_PLATFORM — Linked billing on the Claude Platform → **HOLD**
 - 10 · 소식 · MODEL·PRODUCT_LAUNCH·CONSUMER — Share skills and add files from Google Drive, Gemini Notebo… → **HOLD**
+- 10 · 소식 · MODEL·PRODUCT_LAUNCH·PREVIEW·API_PLATFORM — Introducing Tool Retrieval in the Gemini API → **HOLD**
 
-**근거 확인 명단 6건** (원문 요청 상한 40, 최종 추천 상한 0)
-- GitHub Copilot server-to-server authentication is now gener… — 원문 OK · 확인 사실 9 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
-- Muse Is Now Available in Australia: The World’s First Perso… — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
-- Introducing MedGemma 2: Our most capable open model for hea… — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
+**근거 확인 명단 3건** (원문 요청 상한 40, 최종 추천 상한 0)
 - Measure GPU Compute Efficiency at Scale with NVIDIA Tensor … — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - Commitment tuning: Training reasoning models without annota… — 원문 OK · 확인 사실 6 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 - How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
@@ -165,17 +135,15 @@
 **글 유형 감점 8건**: Expanding AI access for California’s pu… (사용법, EXCLUDE) · Monitor AWS Quick and Kiro usage and ad… (사용법, EXCLUDE) · Copilot usage metrics API adds user pul… (문서·소소한 갱신, EXCLUDE) · Introducing Reflection Beam: an open-we… (사용법, HOLD) · Get actionable insights with Gemini in … (고객 사례, HOLD) · Route coding agent requests to the righ… (사용법, HOLD) · Publish a Sheets canvas as a standalone… (고객 사례, HOLD) · Navigating EU AI Act requirements for L… (사용법, HOLD)
 
 **DEEP 판단**
-- GitHub Copilot server-to-server authentication is now gener… → STANDARD (DEEP 아님: 중요도 4+, 배경 설명 필요, 근거 PASS, STANDARD로는 맥락 누락)
-- Muse Is Now Available in Australia: The World’s First Perso… → STANDARD (DEEP 아님: 중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
-- Introducing MedGemma 2: Our most capable open model for hea… → STANDARD (DEEP 아님: 중요도 4+, 사용자 영향, 배경 설명 필요, STANDARD로는 맥락 누락)
+- 해당 없음
 
-**보류 이유 (204건)**: N-N-N DAILY에서 이미 추천함 142 · 언론 보도 59 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 2 · 초안 QA FAIL: 근거에 없는 수치 'N' 1
+**보류 이유 (200건)**: N-N-N DAILY에서 이미 추천함 143 · 언론 보도 54 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 2 · 초안 QA FAIL: 근거에 없는 수치 'N' 1
 
 ## 비용
 
-원고 생성 gemini (gemini-3.1-flash-lite) · 호출 1/12 · 입력 2723 · 출력 657 토큰 · 예상 비용 $0.0000 / 상한 $0.5
+원고 생성 gemini (gemini-3.1-flash-lite) · 호출 0/12 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-12-06T18:42:18.274Z → 2026-12-06T18:43:26.798Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-12-07T03:20:34.005Z → 2026-12-07T03:21:38.616Z · 상세: run.json, candidates/*.json</sub>
 
 ## 편집 승인 대기 원고
 
