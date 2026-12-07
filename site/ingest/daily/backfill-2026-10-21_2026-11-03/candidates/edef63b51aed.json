@@ -1,0 +1,222 @@
+{
+  "id": "edef63b51aed",
+  "date": "2026-11-03",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+  "depth": null,
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 7,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "OpenAI",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://openai.com/index/building-chatgpt-ad-stack",
+      "name": "OpenAI",
+      "type": "official",
+      "publishedAt": "2026-10-21T07:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "edef63b51aed",
+    "url": "https://openai.com/index/building-chatgpt-ad-stack",
+    "canonicalUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+    "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+    "excerpt": "Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale.",
+    "publishedAt": "2026-10-21T07:00:00.000Z",
+    "sourceId": "openai",
+    "sourceName": "OpenAI",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://openai.com/news/rss.xml",
+    "fetchedAt": "2026-12-07T06:11:24.213Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 16938,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale.",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "• • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • How we built ChatGPT’s novel ad stack for user trust and relevance | OpenAI • • • • • • • • • • • • •…",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "This new type of ad stack is based on a custom, post-trained frontier LLM that makes tool calls for retrieval (identifying the top options), ranking (predicting user engagement), relevance (evaluating the usefulness of the ad), and running auctions for final ad selection and p…",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "While bootstrapping a self-improving ads system like this used to take years, ChatGPT Ads reached $1 billion in annualized revenue run rate less than 200 days after launch ; now, more than 100,000 advertisers have run ads on ChatGPT since launch.",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "This type of system is fairly simple: it retrieves potential ad candidates, ranks them, runs an auction to appropriately price the opportunity, and shows the resulting ad to the user.",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Turning every message into a standalone request, like a traditional ads system, would have carried a few risks in our chat use case: 1) misreading the user goal by oversimplifying it, 2) beginning the advertising flow too soon, before the user’s real need has become clear, 3) …",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "The ads orchestrator uses the available conversation and user context, iterating to find good ads and repeatedly choosing when to call which tool with the underlying goal of finding the most appropriate ad (the ad that balances high user value and high advertiser value) for th…",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "If the user chooses to personalize ads, the orchestrator also considers available nonsensitive information about the user’s past conversations to find the best ad matches.",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Candidates that survive eligibility checks move on to a scoring phase, where the orchestrator makes tool calls to various scoring systems—for serving considerations such as semantic relevance (is the ad relevant to the user’s goal?), predicted engagement (is the ad likely to g…",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "The ad might not feel appropriate in the chat : Even though the conversation itself was deemed safe for ad placement by integrity models (the models that decide when it’s appropriate to serve an ad), and the ad itself was deemed policy-compliant, sometimes the ad might feel in…",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "The ad request might not arrive in time : If the ChatGPT model is ready to respond, but the ad is not yet ready to place, the ad request times out and the ad doesn’t get delivered.",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "In a conversational product like ChatGPT, server-side delivery of an ad creative does not guarantee an ad will be displayed; the ad must also arrive in time to be included in the current turn.",
+        "sourceUrl": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-21T07:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:42.881Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "CONSUMER",
+      "MODEL_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 5,
+    "total": 5
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 CONSUMER·MODEL_MENTION (우선순위 5)",
+    "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
