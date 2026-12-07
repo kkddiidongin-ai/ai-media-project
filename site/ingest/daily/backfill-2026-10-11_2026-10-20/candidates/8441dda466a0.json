@@ -1,0 +1,221 @@
+{
+  "id": "8441dda466a0",
+  "date": "2026-10-20",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Strengthening our defenses against distillation attacks",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 8,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Anthropic",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/distillation-defenses",
+      "name": "Anthropic",
+      "type": "official",
+      "publishedAt": "2026-10-12T00:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "8441dda466a0",
+    "url": "https://www.anthropic.com/news/distillation-defenses",
+    "canonicalUrl": "https://anthropic.com/news/distillation-defenses",
+    "title": "Strengthening our defenses against distillation attacks",
+    "excerpt": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
+    "publishedAt": "2026-10-12T00:00:00.000Z",
+    "sourceId": "anthropic",
+    "sourceName": "Anthropic",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "sitemap-meta",
+    "discoveredVia": "https://www.anthropic.com/sitemap.xml",
+    "fetchedAt": "2026-12-07T06:29:35.661Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 11133,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "• • • • • • • • • • • • • • • • • Strengthening our defenses against distillation attacks \\ Anthropic • • • • • •",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "In recent months, we’ve made substantial progress on reducing the effectiveness of distillation attacks on Claude using new methods, as we outline in this blog.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Early evidence suggests that these methods have reduced the amount of data harvested by distillers by around 90 to 99%.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Distillation attacks are covert, industrial-scale campaigns to extract the capabilities of one model and replicate them in another, without the authorization of the original model’s developers.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "The company tried to distill Claude Fable 5—although, after finding that our cyber safeguards degraded its attacks, it switched to an older Claude model and another lab’s model.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "In response to the increasing sophistication and scale of these attacks, we’ve expanded and greatly strengthened our defenses against them.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Our defenses against distillation therefore focus almost entirely on making Claude’s reasoning harder for distillers to access.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Our defenses against distillation now disrupt attacks in three separate ways, with minimal impacts to legitimate users:",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "We run this two-stage classifier on our most capable generally available models (currently, Claude Sonnet 5.5, Claude Opus 5 and 5.5, and Claude Fable 5 and 5.1), and we plan to use it on any future models that would be similarly attractive for distillers.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Additionally, since September 24, we have resumed charging for requests that are blocked by our safeguards before Claude responds, in the specific areas (including distillation) where they have a <0.1% false positive rate.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "We’ve used these defenses to ban tens of thousands of accounts associated with distillation, often in less than two hours after such an account begins a distillation campaign.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "We haven’t met this goal completely: preserved thinking has required some developers to update their integrations, our classifiers can (in fewer than 0.1% of cases) misidentify or block benign requests, and we now charge users for those blocked requests.",
+        "sourceUrl": "https://www.anthropic.com/news/distillation-defenses",
+        "source": "Anthropic",
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "checkedAt": "2026-12-07T06:32:32.149Z"
+      }
+    ],
+    "pageDate": "2026-10-12T00:00:00.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "SECURITY"
+    ],
+    "strongSignal": true,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 SECURITY (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
