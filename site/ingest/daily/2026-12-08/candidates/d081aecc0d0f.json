@@ -1,0 +1,400 @@
+{
+  "id": "d081aecc0d0f",
+  "date": "2026-12-08",
+  "proposedSlug": "introducing-training-model-deployment-observability-capabili",
+  "title": "아마존 세이지메이커 하이퍼팟, 세이지메이커 스튜디오에서 워크로드 관리 지원",
+  "sourceTitle": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+  "depth": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 9,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Amazon",
+  "alsoAt": [],
+  "category": "PRODUCT_UPDATE",
+  "summary": "아마존 세이지메이커 스튜디오에서 하이퍼팟 EKS 클러스터를 위한 학습 작업 제출 및 모델 배포 기능이 추가되었습니다. 별도의 쿠버네티스 매니페스트 작성 없이 통합된 웹 인터페이스를 통해 워크로드 운영이 가능해집니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "아마존 세이지메이커 스튜디오에서 세이지메이커 하이퍼팟의 학습 작업 제출, 모델 배포, 작업 상태 진단 기능을 직접 이용할 수 있게 되었습니다.",
+        "evidence": [
+          "E0",
+          "E3"
+        ]
+      },
+      {
+        "text": "이전에는 EKS 오케스트레이션을 사용하는 하이퍼팟 클러스터의 경우 쿠버네티스 매니페스트 작성과 kubectl 명령 실행이 필요했으나, 이제는 단일 페이지 양식과 내장된 지표 및 로그를 활용해 워크로드를 관리할 수 있습니다.",
+        "evidence": [
+          "E0",
+          "E5"
+        ]
+      },
+      {
+        "text": "사용자는 학습 작업 제출 시 PyTorch와 Ray를 선택할 수 있으며, 모델 배포 시 세이지메이커 점프스타트 모델, 등록된 모델, 배포 가능한 모델, S3 경로, Amazon FSx 경로 중 하나를 선택할 수 있습니다.",
+        "evidence": [
+          "E0",
+          "E9"
+        ]
+      }
+    ],
+    "why": {
+      "text": "기존에 쿠버네티스 명령어를 직접 입력해야 했던 복잡한 워크로드 관리 과정을 웹 기반 통합 개발 환경인 세이지메이커 스튜디오 안으로 통합하여 개발 경험을 개선했습니다.",
+      "evidence": [
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "change": {
+      "text": "하이퍼팟 EKS 클러스터를 활용하는 데이터 과학자와 개발자는 별도의 명령줄 도구 없이 시각화된 양식과 실시간 YAML 미리보기를 통해 학습 및 배포 작업을 더 효율적으로 수행할 수 있습니다.",
+      "evidence": [
+        "E0",
+        "E7",
+        "E10"
+      ]
+    }
+  },
+  "topics": [
+    "amazon",
+    "ai-work"
+  ],
+  "companies": [
+    "Amazon"
+  ],
+  "products": [
+    "Amazon SageMaker HyperPod",
+    "Amazon SageMaker Studio",
+    "Amazon EKS",
+    "PyTorch",
+    "Ray",
+    "SageMaker JumpStart"
+  ],
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "name": "AWS Machine Learning Blog",
+      "type": "official",
+      "publishedAt": "2026-12-07T21:20:42.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "d081aecc0d0f",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+    "canonicalUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+    "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+    "excerpt": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub",
+    "publishedAt": "2026-12-07T21:20:42.000Z",
+    "sourceId": "aws-ml",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "fetchedAt": "2026-12-07T23:47:31.845Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 10699,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio | Artificial Intelligence",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "We are announcing a new set of developer experience capabilities for Amazon SageMaker HyperPod that bring training job submission, model deployment, and observability directly into Amazon SageMaker Studio .",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Amazon SageMaker Studio is a web-based integrated development environment (IDE) for machine learning (ML) workflows, providing a unified interface for data preparation, model development, training, and deployment.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "For HyperPod clusters with EKS orchestration, training job submission and model deployment previously required writing Kubernetes manifests and running kubectl commands.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Figure 1: Training job table on the SageMaker HyperPod Workloads tab in SageMaker Studio",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Figure 3: Training job creation form with live YAML preview in SageMaker Studio",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Figure 5: Inference table on the SageMaker HyperPod Workloads tab in SageMaker Studio",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Choose from a SageMaker JumpStart model, a registered model, a deployable model, an S3 path, or an Amazon FSx path.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Figure 6: Model deployment form with live YAML preview in SageMaker Studio",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "This post covered the new HyperPod developer experience capabilities in SageMaker Studio: submitting training jobs, deploying models, defining compute configurations, managing workload priority with task governance, and diagnosing workloads through embedded metrics and logs.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "These capabilities are available in AWS Regions where SageMaker HyperPod is supported for HyperPod clusters with Amazon EKS orchestration.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T21:20:42.000Z",
+        "checkedAt": "2026-12-07T23:48:53.560Z"
+      }
+    ],
+    "pageDate": "2026-12-07T21:20:42.000Z"
+  },
+  "score": {
+    "importance": 3,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "MODEL",
+      "PRODUCT_LAUNCH"
+    ],
+    "strongSignal": true,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 9,
+    "total": 9
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+    "근거 확인 통과 (확인 사실 9개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2626,
+      "outputTokens": 802,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-07T23:49:42.662Z",
+    "evidenceHash": "ddb7f2037144"
+  },
+  "draft": {
+    "title": "아마존 세이지메이커 하이퍼팟, 세이지메이커 스튜디오에서 워크로드 관리 지원",
+    "summary": "아마존 세이지메이커 스튜디오에서 하이퍼팟 EKS 클러스터를 위한 학습 작업 제출 및 모델 배포 기능이 추가되었습니다. 별도의 쿠버네티스 매니페스트 작성 없이 통합된 웹 인터페이스를 통해 워크로드 운영이 가능해집니다.",
+    "category": "PRODUCT_UPDATE",
+    "topics": [
+      "amazon",
+      "ai-work"
+    ],
+    "companies": [
+      "Amazon"
+    ],
+    "products": [
+      "Amazon SageMaker HyperPod",
+      "Amazon SageMaker Studio",
+      "Amazon EKS",
+      "PyTorch",
+      "Ray",
+      "SageMaker JumpStart"
+    ],
+    "facts": [
+      {
+        "text": "아마존 세이지메이커 스튜디오에서 세이지메이커 하이퍼팟의 학습 작업 제출, 모델 배포, 작업 상태 진단 기능을 직접 이용할 수 있게 되었습니다.",
+        "evidence": [
+          "E0",
+          "E3"
+        ]
+      },
+      {
+        "text": "이전에는 EKS 오케스트레이션을 사용하는 하이퍼팟 클러스터의 경우 쿠버네티스 매니페스트 작성과 kubectl 명령 실행이 필요했으나, 이제는 단일 페이지 양식과 내장된 지표 및 로그를 활용해 워크로드를 관리할 수 있습니다.",
+        "evidence": [
+          "E0",
+          "E5"
+        ]
+      },
+      {
+        "text": "사용자는 학습 작업 제출 시 PyTorch와 Ray를 선택할 수 있으며, 모델 배포 시 세이지메이커 점프스타트 모델, 등록된 모델, 배포 가능한 모델, S3 경로, Amazon FSx 경로 중 하나를 선택할 수 있습니다.",
+        "evidence": [
+          "E0",
+          "E9"
+        ]
+      }
+    ],
+    "why": {
+      "text": "기존에 쿠버네티스 명령어를 직접 입력해야 했던 복잡한 워크로드 관리 과정을 웹 기반 통합 개발 환경인 세이지메이커 스튜디오 안으로 통합하여 개발 경험을 개선했습니다.",
+      "evidence": [
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "change": {
+      "text": "하이퍼팟 EKS 클러스터를 활용하는 데이터 과학자와 개발자는 별도의 명령줄 도구 없이 시각화된 양식과 실시간 YAML 미리보기를 통해 학습 및 배포 작업을 더 효율적으로 수행할 수 있습니다.",
+      "evidence": [
+        "E0",
+        "E7",
+        "E10"
+      ]
+    },
+    "checks": [
+      {
+        "text": "이 기능은 Amazon EKS 오케스트레이션을 사용하는 하이퍼팟 클러스터가 지원되는 AWS 리전에서 사용할 수 있습니다.",
+        "evidence": [
+          "E12"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 내 해당 기능의 구체적인 제공 여부",
+      "기능 사용에 따른 추가 비용 발생 여부"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "2026년 12월 7일 발표된 내용을 바탕으로 작성했습니다."
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": []
+  },
+  "draftQa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [],
+    "stats": {
+      "bodyChars": 717,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": "drafts/d081aecc0d0f.md",
+  "newsletterCandidate": true,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}

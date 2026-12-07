@@ -1,0 +1,221 @@
+{
+  "id": "0b2eba8cf081",
+  "date": "2026-12-08",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+  "depth": null,
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 11,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Amazon",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "name": "AWS Machine Learning Blog",
+      "type": "official",
+      "publishedAt": "2026-12-07T16:54:18.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "0b2eba8cf081",
+    "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+    "canonicalUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
+    "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+    "excerpt": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+    "publishedAt": "2026-12-07T16:54:18.000Z",
+    "sourceId": "aws-ml",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "fetchedAt": "2026-12-07T23:47:31.845Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 22782,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Unify multi-service authentication for AI agents with AgentCore Gateway | Artificial Intelligence",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Your AI coding agent opens pull requests on GitHub (using a GitHub App, a first-party integration that acts on behalf of users through OAuth 2.0 with scoped permissions), triggers builds on a custom continuous integration and continuous delivery (CI/CD) system, and calls inter…",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Amazon Bedrock AgentCore Gateway handles authentication, stores credentials and refreshes tokens automatically, signing outbound requests on the agent’s behalf for each registered backend, so the agent does not touch a credential.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Your gateway ID appears on your gateway’s page in the Amazon Bedrock AgentCore console (under Resources), or in the output of the gateway creation call in the accompanying GitHub repository.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Figure 1: One gateway fronting three backends, each with a different authentication strategy",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "The individual authentication mechanisms are each documented in the AgentCore Gateway outbound authentication documentation .",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "The GitHub 3LO setup in particular, creating the credential provider and registering the target with the authorization code grant, is covered end to end in Connecting MCP servers to Amazon Bedrock AgentCore Gateway using the authorization code flow .",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "The gateway runs an OAuth 2.0 client credentials grant through a credential provider in AgentCore Identity, so there is no user consent and no per-user token.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "resource == AgentCore::Gateway::\"arn:aws:bedrock-agentcore:us-east-2:123456789012:gateway/multi-auth-gateway\"",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "URL-mode elicitation is available because the gateway is created with MCP protocol version 2025-11-25 .",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "For the target and credential-provider reference, see the AgentCore Gateway documentation , or open the Amazon Bedrock AgentCore console to build your own gateway.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T16:54:18.000Z",
+        "checkedAt": "2026-12-07T23:48:55.069Z"
+      }
+    ],
+    "pageDate": "2026-12-07T16:54:18.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "API_PLATFORM"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 5,
+    "total": 5
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 API_PLATFORM (우선순위 5)",
+    "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}

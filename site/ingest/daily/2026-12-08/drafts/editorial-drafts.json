@@ -1,0 +1,92 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-07T23:49:49.297Z",
+  "status": "draft_for_editor_review",
+  "source": "2026-12-08",
+  "drafts": [
+    {
+      "rank": 1,
+      "verdict": "PUBLISHABLE",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "introducing-training-model-deployment-observability-capabili",
+        "title": "아마존 세이지메이커 하이퍼팟, 세이지메이커 스튜디오에서 워크로드 관리 지원",
+        "summary": "아마존 세이지메이커 스튜디오에서 하이퍼팟 EKS 클러스터를 위한 학습 작업 제출 및 모델 배포 기능이 추가되었습니다. 별도의 쿠버네티스 매니페스트 작성 없이 통합된 웹 인터페이스를 통해 워크로드 운영이 가능해집니다.",
+        "category": "PRODUCT_UPDATE",
+        "topics": [
+          "amazon",
+          "ai-work"
+        ],
+        "companies": [
+          "Amazon"
+        ],
+        "products": [
+          "Amazon SageMaker HyperPod",
+          "Amazon SageMaker Studio",
+          "Amazon EKS",
+          "PyTorch",
+          "Ray",
+          "SageMaker JumpStart"
+        ],
+        "facts": [
+          "아마존 세이지메이커 스튜디오에서 세이지메이커 하이퍼팟의 학습 작업 제출, 모델 배포, 작업 상태 진단 기능을 직접 이용할 수 있게 되었습니다.",
+          "이전에는 EKS 오케스트레이션을 사용하는 하이퍼팟 클러스터의 경우 쿠버네티스 매니페스트 작성과 kubectl 명령 실행이 필요했으나, 이제는 단일 페이지 양식과 내장된 지표 및 로그를 활용해 워크로드를 관리할 수 있습니다.",
+          "사용자는 학습 작업 제출 시 PyTorch와 Ray를 선택할 수 있으며, 모델 배포 시 세이지메이커 점프스타트 모델, 등록된 모델, 배포 가능한 모델, S3 경로, Amazon FSx 경로 중 하나를 선택할 수 있습니다."
+        ],
+        "whyItMatters": "기존에 쿠버네티스 명령어를 직접 입력해야 했던 복잡한 워크로드 관리 과정을 웹 기반 통합 개발 환경인 세이지메이커 스튜디오 안으로 통합하여 개발 경험을 개선했습니다.",
+        "whatChanges": "하이퍼팟 EKS 클러스터를 활용하는 데이터 과학자와 개발자는 별도의 명령줄 도구 없이 시각화된 양식과 실시간 YAML 미리보기를 통해 학습 및 배포 작업을 더 효율적으로 수행할 수 있습니다.",
+        "priority": 2,
+        "secondarySources": [],
+        "editorialDepth": "standard",
+        "eventDate": "2026-12-07",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "AWS Machine Learning Blog",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "sourcePublishedAt": "2026-12-07T21:20:42.000Z",
+        "sourceTitle": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+          "quote": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub … We are announcing a new set of developer experience capabilities for Amazon SageMaker HyperPod that bring training job submission, model deployment, and observability directly into Amazon SageMaker Studio ."
+        },
+        {
+          "fact": 2,
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+          "quote": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub … For HyperPod clusters with EKS orchestration, training job submission and model deployment previously required writing Kubernetes manifests and running kubectl commands."
+        },
+        {
+          "fact": 3,
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+          "quote": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub … Choose from a SageMaker JumpStart model, a registered model, a deployable model, an S3 path, or an Amazon FSx path."
+        },
+        {
+          "fact": "why",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+          "quote": "We are announcing a new set of developer experience capabilities for Amazon SageMaker HyperPod that bring training job submission, model deployment, and observability directly into Amazon SageMaker Studio . … Amazon SageMaker Studio is a web-based integrated development environment (IDE) for machine learning (ML) workflows, providing a unified interface for data preparation, model development, training, and deployment. … For HyperPod clusters with EKS orchestration, training job submission and model deployment previously required writing Kubernetes manifests and running kubectl commands."
+        },
+        {
+          "fact": "change",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+          "quote": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub … Figure 3: Training job creation form with live YAML preview in SageMaker Studio … Figure 6: Model deployment form with live YAML preview in SageMaker Studio"
+        }
+      ],
+      "unverified": [
+        "한국 내 해당 기능의 구체적인 제공 여부",
+        "기능 사용에 따른 추가 비용 발생 여부"
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-07T23:49:42.662Z"
+      },
+      "draftQa": "PASS",
+      "reviewReasons": []
+    }
+  ]
+}
