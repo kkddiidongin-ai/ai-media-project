@@ -122,7 +122,8 @@ export function deployProduction({ env = process.env, exec = null, publicationsF
   const url = (r.out.match(/https:\/\/[\w.-]+\.vercel\.app/g) ?? []).at(-1) ?? null;
   for (const x of waiting) x.deploy = r.ok ? { status: "ok", at: now, deployment: url } : { status: "failed", at: now, attempts: (x.deploy?.attempts ?? 0) + 1, error: r.out.replace(env.VERCEL_TOKEN, "[가림]").slice(-300) };
   savePublications(list, publicationsFile);
-  return { ok: r.ok, deployment: url, waiting: waiting.length, reason: r.ok ? null : "Vercel 배포 실패 — 운영 사이트는 이전 상태 그대로, 다음 배포에서 다시 시도" };
+  const detail = r.ok ? null : String(r.out ?? "").split(env.VERCEL_TOKEN || "\u0000").join("[가림]").replace(/(token=)\S+/gi, "$1[가림]").trim().split("\n").slice(-12).join("\n");
+  return { ok: r.ok, deployment: url, waiting: waiting.length, detail, reason: r.ok ? null : "Vercel 배포 실패 — 운영 사이트는 이전 상태 그대로, 다음 배포에서 다시 시도" };
 }
 
 /** 운영 URL 확인: 배포가 끝난 기사만, 몇 번 다시 시도 */
@@ -171,7 +172,10 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   } else if (cmd === "deploy") {
     const r = deployProduction();
     console.log(r.skipped ? r.reason : r.ok ? `배포 완료 ${r.deployment ?? ""} (기사 ${r.waiting}건)` : r.reason);
-    if (!r.ok) process.exit(1);
+    if (!r.ok) {
+      if (r.detail) console.log(`Vercel 출력(마지막 12줄, 토큰 가림):\n${r.detail}`);
+      process.exit(1);
+    }
   } else if (cmd === "verify") {
     const r = await verifyLive();
     console.log(`운영 URL 확인 ${r.checked}건 · 열림 ${r.ok} · 실패 ${r.failed.length}${r.failed.length ? ` (${r.failed.join(", ")})` : ""}`);
