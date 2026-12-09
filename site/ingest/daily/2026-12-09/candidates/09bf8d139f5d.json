@@ -1,0 +1,221 @@
+{
+  "id": "09bf8d139f5d",
+  "date": "2026-12-09",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Workload Authorization Grant: an open standard for secure agent access",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 7,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Anthropic",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "name": "Claude (claude.com articles)",
+      "type": "official",
+      "publishedAt": "2026-12-08T00:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "09bf8d139f5d",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "canonicalUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+    "title": "Workload Authorization Grant: an open standard for secure agent access",
+    "excerpt": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "sourceId": "claude-blog",
+    "sourceName": "Claude (claude.com articles)",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "listing-meta",
+    "discoveredVia": "https://claude.com/resources/articles",
+    "fetchedAt": "2026-12-09T06:39:28.651Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 3921,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "• • • • • • • • • • Workload Authorization Grant: an open standard for secure agent access | Claude by Anthropic • • •",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Skip to main content Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Agents need their own credentials for scalable and secure access to systems",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Authorization today often assumes a person is behind every request.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "The agent presents it to a system's authorization server, which checks that it came from a trusted platform and returns an access token.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "There are no shared keys, and access is scoped to the agent's permissions.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Each agent can be traced across systems and given only the access required.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "WAG is an open standard, so any agent platform, MCP server or identity provider can adopt it:",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Agent platforms issue WAGs so agents can operate across an organization with access their security team can see and control.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "In Claude Tag, admins use federated agent access to choose which Slack channels can reach a system.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "It builds on OAuth, the standard most apps already use to grant access.",
+        "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "checkedAt": "2026-12-08T21:57:25.796Z"
+      }
+    ],
+    "pageDate": "2026-12-08T00:00:00.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "SECURITY_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 SECURITY_MENTION (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
