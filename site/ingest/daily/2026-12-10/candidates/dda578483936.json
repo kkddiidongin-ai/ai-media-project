@@ -1,0 +1,413 @@
+{
+  "id": "dda578483936",
+  "date": "2026-12-10",
+  "proposedSlug": "keep-agents-working-while-they-wait-tools",
+  "title": "Anthropic, 작업 효율 높이는 '비동기 도구(Async tools)' 기능 출시",
+  "sourceTitle": "Keep agents working while they wait for tools",
+  "depth": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 12,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": true,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": false,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "contextNeed",
+      "evidenceQuality",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Anthropic",
+  "alsoAt": [],
+  "category": "PRODUCT_UPDATE",
+  "summary": "Claude가 도구 실행 결과를 기다리는 동안에도 다른 작업을 계속 수행할 수 있는 비동기 도구 기능이 추가되었습니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "기존에는 Claude가 도구 호출 결과를 모두 확인해야 다음 작업을 진행할 수 있었으나, 비동기 도구 기능을 통해 도구 실행 중에도 다른 작업을 병행할 수 있게 되었습니다.",
+        "evidence": [
+          "E4",
+          "E5",
+          "E7"
+        ]
+      },
+      {
+        "text": "비동기 도구는 Messages API에서 정식 버전으로 제공되며, Claude Managed Agents(퍼블릭 베타)에서도 사용할 수 있습니다.",
+        "evidence": [
+          "E0",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "text": "해당 기능은 Claude Opus 4.8 및 그 이후 모델에서 사용 가능합니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "why": {
+      "text": "테스트 실행, 대규모 데이터 분석, 문서 검색 등 시간이 소요되는 작업 중에 Claude가 릴리스 노트 작성과 같은 다른 업무를 병행할 수 있어 전체적인 작업 효율이 향상됩니다.",
+      "evidence": [
+        "E4",
+        "E7",
+        "E8"
+      ]
+    },
+    "change": {
+      "text": "복합적인 업무 흐름을 자동화하는 사용자들은 도구 호출 대기 시간을 활용해 더 복잡하고 긴 작업을 보다 빠르게 완료할 수 있게 됩니다.",
+      "evidence": [
+        "E4",
+        "E9"
+      ]
+    }
+  },
+  "topics": [
+    "anthropic",
+    "claude",
+    "ai-agent",
+    "ai-work"
+  ],
+  "companies": [
+    "Anthropic"
+  ],
+  "products": [
+    "Messages API",
+    "Claude Managed Agents",
+    "Claude Opus 4.8",
+    "Claude Platform",
+    "Claude Platform on AWS",
+    "Claude Models on Google Cloud",
+    "Amazon Bedrock",
+    "Microsoft Foundry"
+  ],
+  "sources": [
+    {
+      "url": "https://claude.com/resources/articles/async-tools",
+      "name": "Claude (claude.com articles)",
+      "type": "official",
+      "publishedAt": "2026-12-09T00:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "dda578483936",
+    "url": "https://claude.com/resources/articles/async-tools",
+    "canonicalUrl": "https://claude.com/resources/articles/async-tools",
+    "title": "Keep agents working while they wait for tools",
+    "excerpt": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "sourceId": "claude-blog",
+    "sourceName": "Claude (claude.com articles)",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "listing-meta",
+    "discoveredVia": "https://claude.com/resources/articles",
+    "fetchedAt": "2026-12-10T00:50:11.495Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 2223,
+    "grade": "LIMITED",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "• • • • • • • • • • Keep agents working while they wait for tools | Claude by Anthropic • • •",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Skip to main content Today we're launching async tools, generally available in the Messages API.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Async tools are also available in Claude Managed Agents, which is in public beta.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Without async tools, Claude waits for the result of every tool call before it continues.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "For example, say you ask Claude to run a 20-minute test suite and write unrelated release notes.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Instead of waiting for the tests to finish, Claude can write the notes while they run.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Running tests, analyzing large datasets, and searching across many documents are good uses for async tools, as long as Claude has other work to do while tool calls run.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "In Claude Managed Agents, turn on async tools when you create a session, and Claude and its subagents can keep working while their tools run.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Async tools are available on Claude Opus 4.8 and newer models.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "You can use async tools in both the Messages API and Claude Managed Agents on the Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed).",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "On Amazon Bedrock, Claude Models on Google Cloud (Google managed), and Microsoft Foundry, async tools are available only in the Messages API.",
+        "sourceUrl": "https://claude.com/resources/articles/async-tools",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "checkedAt": "2026-12-10T00:52:22.121Z"
+      }
+    ],
+    "pageDate": "2026-12-09T00:00:00.000Z"
+  },
+  "score": {
+    "importance": 2,
+    "practicalImpact": 2,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "AVAILABILITY",
+      "API_PLATFORM"
+    ],
+    "strongSignal": true,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 8,
+    "total": 8
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 AVAILABILITY·API_PLATFORM (우선순위 8)",
+    "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [
+    "rollout_uncertain"
+  ],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2579,
+      "outputTokens": 754,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-10T00:53:18.699Z",
+    "evidenceHash": "90740efff682"
+  },
+  "draft": {
+    "title": "Anthropic, 작업 효율 높이는 '비동기 도구(Async tools)' 기능 출시",
+    "summary": "Claude가 도구 실행 결과를 기다리는 동안에도 다른 작업을 계속 수행할 수 있는 비동기 도구 기능이 추가되었습니다.",
+    "category": "PRODUCT_UPDATE",
+    "topics": [
+      "anthropic",
+      "claude",
+      "ai-agent",
+      "ai-work"
+    ],
+    "companies": [
+      "Anthropic"
+    ],
+    "products": [
+      "Messages API",
+      "Claude Managed Agents",
+      "Claude Opus 4.8",
+      "Claude Platform",
+      "Claude Platform on AWS",
+      "Claude Models on Google Cloud",
+      "Amazon Bedrock",
+      "Microsoft Foundry"
+    ],
+    "facts": [
+      {
+        "text": "기존에는 Claude가 도구 호출 결과를 모두 확인해야 다음 작업을 진행할 수 있었으나, 비동기 도구 기능을 통해 도구 실행 중에도 다른 작업을 병행할 수 있게 되었습니다.",
+        "evidence": [
+          "E4",
+          "E5",
+          "E7"
+        ]
+      },
+      {
+        "text": "비동기 도구는 Messages API에서 정식 버전으로 제공되며, Claude Managed Agents(퍼블릭 베타)에서도 사용할 수 있습니다.",
+        "evidence": [
+          "E0",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "text": "해당 기능은 Claude Opus 4.8 및 그 이후 모델에서 사용 가능합니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "why": {
+      "text": "테스트 실행, 대규모 데이터 분석, 문서 검색 등 시간이 소요되는 작업 중에 Claude가 릴리스 노트 작성과 같은 다른 업무를 병행할 수 있어 전체적인 작업 효율이 향상됩니다.",
+      "evidence": [
+        "E4",
+        "E7",
+        "E8"
+      ]
+    },
+    "change": {
+      "text": "복합적인 업무 흐름을 자동화하는 사용자들은 도구 호출 대기 시간을 활용해 더 복잡하고 긴 작업을 보다 빠르게 완료할 수 있게 됩니다.",
+      "evidence": [
+        "E4",
+        "E9"
+      ]
+    },
+    "checks": [
+      {
+        "text": "Messages API와 Claude Managed Agents의 사용 가능 플랫폼이 다릅니다. Claude Platform, Claude Platform on AWS, Claude Models on Google Cloud(Anthropic managed)에서는 두 환경 모두 지원하지만, Amazon Bedrock, Claude Models on Google Cloud(Google managed), Microsoft Foundry에서는 Messages API에서만 비동기 도구를 사용할 수 있습니다.",
+        "evidence": [
+          "E11",
+          "E12"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 내 서비스 제공 여부",
+      "기능 사용에 따른 별도 비용 발생 여부"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "비동기 도구 사용 시 Claude가 도구 실행 중에 할 수 있는 다른 작업이 존재해야 효율적이라는 점을 유의해야 합니다."
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": [
+      "rollout_uncertain"
+    ]
+  },
+  "draftQa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [],
+    "stats": {
+      "bodyChars": 747,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": "drafts/dda578483936.md",
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}

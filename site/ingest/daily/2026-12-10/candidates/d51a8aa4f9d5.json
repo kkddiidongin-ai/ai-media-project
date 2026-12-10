@@ -1,0 +1,413 @@
+{
+  "id": "d51a8aa4f9d5",
+  "date": "2026-12-10",
+  "proposedSlug": "agentcore-payments-supports-agentic-commerce-stripe-paypal",
+  "title": "Amazon Bedrock, 'AgentCore payments'로 에이전트 커머스 지원 시작",
+  "sourceTitle": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+  "depth": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 10,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": true,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Amazon",
+  "alsoAt": [],
+  "category": "AI_AGENT",
+  "summary": "Amazon Bedrock의 AgentCore payments 기능이 에이전트 커머스를 지원하며, 채팅창 내 결제를 가능하게 했습니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "Amazon Bedrock AgentCore의 기능인 AgentCore payments가 에이전트 커머스를 지원하여 채팅창 안에서 결제를 완료할 수 있게 되었습니다.",
+        "evidence": [
+          "E0",
+          "E4"
+        ]
+      },
+      {
+        "text": "출시 시점에 Stripe, PayPal, Amazon Pay를 결제 수단으로 제공합니다.",
+        "evidence": [
+          "E0",
+          "E9"
+        ]
+      },
+      {
+        "text": "상거래 소프트웨어 기업, 플랫폼, 파트너사는 브랜드들이 채팅창 안에서 결제 과정을 도입하도록 지원할 수 있습니다.",
+        "evidence": [
+          "E4",
+          "E11"
+        ]
+      },
+      {
+        "text": "결제 자격 증명은 AWS Secrets Manager 기반의 AgentCore identity에 저장되며, 결제 제공업체에 직접 호출하여 키가 에이전트나 브라우저를 거치지 않도록 설계되었습니다.",
+        "evidence": [
+          "E8"
+        ]
+      }
+    ],
+    "why": {
+      "text": "쇼핑 에이전트가 채팅 도중 구매를 완료하게 함으로써 고객이 대화 창을 떠나지 않고도 상품을 구매할 수 있는 기반을 마련했습니다.",
+      "evidence": [
+        "E0",
+        "E7"
+      ]
+    },
+    "change": {
+      "text": "판매자는 채팅형 쇼핑 에이전트를 구축해 고객의 구매 과정을 간소화할 수 있으며, 소비자는 대화 중 각 결제 건을 승인하는 방식으로 상품을 구매하게 됩니다.",
+      "evidence": [
+        "E0",
+        "E4"
+      ]
+    }
+  },
+  "topics": [
+    "amazon",
+    "ai-agent"
+  ],
+  "companies": [
+    "Amazon",
+    "Stripe",
+    "PayPal"
+  ],
+  "products": [
+    "Amazon Bedrock AgentCore",
+    "AgentCore payments",
+    "Stripe",
+    "PayPal",
+    "Amazon Pay",
+    "Link Wallet for Agents",
+    "AWS Secrets Manager"
+  ],
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "name": "AWS Machine Learning Blog",
+      "type": "official",
+      "publishedAt": "2026-12-09T17:59:36.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "d51a8aa4f9d5",
+    "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+    "canonicalUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+    "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+    "excerpt": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+    "publishedAt": "2026-12-09T17:59:36.000Z",
+    "sourceId": "aws-ml",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "fetchedAt": "2026-12-10T00:50:11.495Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 10674,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Artificial Intelligence",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Now merchants, software companies and their partners can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal and Amazon Pay at launch.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Forrester expects one in three commerce service providers to launch agentic commerce platforms in 2027.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Figure 1: What AgentCore payments handles for agentic commerce, and the AgentCore capabilities it works with.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Figure 2: Agentic checkout with AgentCore payments, from request to confirmed order, without leaving the conversation.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Merchant payment credentials are stored in AgentCore identity, a capability of Amazon Bedrock AgentCore, backed by AWS Secrets Manager, and AgentCore payments calls the payment provider itself, so the keys never pass through the agent or the buyer’s browser.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "We built AgentCore payments in close partnership with the leading payment providers that buyers already trust, starting with Stripe, PayPal and Amazon Pay.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Stripe developed the Link Wallet for Agents to bring agentic commerce to the 300 million users and more than 1 million businesses on Link, and its optimizations in agentic checkout led to a 42 percent reduction in token consumption.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "AgentCore payments takes care of it, so commerce software companies, commerce platforms and consulting partners can bring agentic checkout to every brand they serve, from global retailers to small and mid-size brands.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Forrester expects one in three commerce service providers to launch agentic commerce platforms in 2027 , and AgentCore payments gives them the payment foundation to do it.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "checkedAt": "2026-12-10T00:52:22.233Z"
+      }
+    ],
+    "pageDate": "2026-12-09T17:59:36.000Z"
+  },
+  "score": {
+    "importance": 2,
+    "practicalImpact": 2,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "PRODUCT_LAUNCH",
+      "API_PLATFORM"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 8,
+    "total": 8
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 PRODUCT_LAUNCH·API_PLATFORM (우선순위 8)",
+    "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2667,
+      "outputTokens": 655,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-10T00:53:37.111Z",
+    "evidenceHash": "a11f56e9d6f8"
+  },
+  "draft": {
+    "title": "Amazon Bedrock, 'AgentCore payments'로 에이전트 커머스 지원 시작",
+    "summary": "Amazon Bedrock의 AgentCore payments 기능이 에이전트 커머스를 지원하며, 채팅창 내 결제를 가능하게 했습니다.",
+    "category": "AI_AGENT",
+    "topics": [
+      "amazon",
+      "ai-agent"
+    ],
+    "companies": [
+      "Amazon",
+      "Stripe",
+      "PayPal"
+    ],
+    "products": [
+      "Amazon Bedrock AgentCore",
+      "AgentCore payments",
+      "Stripe",
+      "PayPal",
+      "Amazon Pay",
+      "Link Wallet for Agents",
+      "AWS Secrets Manager"
+    ],
+    "facts": [
+      {
+        "text": "Amazon Bedrock AgentCore의 기능인 AgentCore payments가 에이전트 커머스를 지원하여 채팅창 안에서 결제를 완료할 수 있게 되었습니다.",
+        "evidence": [
+          "E0",
+          "E4"
+        ]
+      },
+      {
+        "text": "출시 시점에 Stripe, PayPal, Amazon Pay를 결제 수단으로 제공합니다.",
+        "evidence": [
+          "E0",
+          "E9"
+        ]
+      },
+      {
+        "text": "상거래 소프트웨어 기업, 플랫폼, 파트너사는 브랜드들이 채팅창 안에서 결제 과정을 도입하도록 지원할 수 있습니다.",
+        "evidence": [
+          "E4",
+          "E11"
+        ]
+      },
+      {
+        "text": "결제 자격 증명은 AWS Secrets Manager 기반의 AgentCore identity에 저장되며, 결제 제공업체에 직접 호출하여 키가 에이전트나 브라우저를 거치지 않도록 설계되었습니다.",
+        "evidence": [
+          "E8"
+        ]
+      }
+    ],
+    "why": {
+      "text": "쇼핑 에이전트가 채팅 도중 구매를 완료하게 함으로써 고객이 대화 창을 떠나지 않고도 상품을 구매할 수 있는 기반을 마련했습니다.",
+      "evidence": [
+        "E0",
+        "E7"
+      ]
+    },
+    "change": {
+      "text": "판매자는 채팅형 쇼핑 에이전트를 구축해 고객의 구매 과정을 간소화할 수 있으며, 소비자는 대화 중 각 결제 건을 승인하는 방식으로 상품을 구매하게 됩니다.",
+      "evidence": [
+        "E0",
+        "E4"
+      ]
+    },
+    "checks": [
+      {
+        "text": "모든 결제는 구매자가 개별적으로 결제 내용을 승인해야 완료됩니다.",
+        "evidence": [
+          "E0"
+        ]
+      }
+    ],
+    "unknowns": [
+      "해당 기능의 국내 지원 여부 및 일정은 근거에 언급되지 않았습니다.",
+      "별도의 이용 요금 발생 여부는 확인되지 않았습니다."
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "Stripe의 Link Wallet for Agents 활용 시 토큰 소비량이 42% 감소한다는 수치를 확인했습니다."
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": []
+  },
+  "draftQa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [],
+    "stats": {
+      "bodyChars": 587,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": "drafts/d51a8aa4f9d5.md",
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
