@@ -6,11 +6,11 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 611 | 666 | 0 | 0 | 5 | 5 | 377 | 289 | 5 |
+| 547 | 602 | 0 | 1 | 4 | 4 | 343 | 260 | 4 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
-## 발행 추천 (5)
+## 발행 추천 (4)
 
 ### 1. 카카오, if(kakao)26 기술 발표 숏츠 자동화 및 검토 체계 공개
 - id `17257d262ab5` · 제안 slug `if-kakao-26-ai` · 깊이 **SHORT** (근거 기준 최대 SHORT) · 분류 VIDEO
@@ -22,17 +22,7 @@
 - 검증: 확인 필요 없음
 - 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/17257d262ab5.md`
 
-### 2. 글로벌 투자사 밀레니엄, OpenAI 모델 및 기술 협력 확대
-- id `9d8294588bf0` · 제안 slug `millennium-expands-access-openai-models-expertise` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 BUSINESS
-- 원문: [OpenAI — Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) · 발표 2026-12-08
-- 요약: 글로벌 투자 기업 밀레니엄이 OpenAI와 다년 계약을 체결하여 ChatGPT 및 Codex 등 모델과 전문 기술에 대한 접근 권한을 넓혔습니다.
-- 사용자 영향: 기업 내 업무 분석 및 연구 등 복잡한 워크플로우에 AI 도구가 적극 도입될 것으로 보이며, 이는 해당 기업 내부 직원들의 업무 방식에 변화를 줄 수 있습니다.
-- 추천 이유: 사건 신호 AVAILABILITY·CONSUMER (우선순위 8) · 근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD) (중요도 2/5, 한국 관련 0/3)
-- 근거: 원문 OK · 근거 문장 12개 · 서로 다른 확인 사실 10개 · 판정 LIMITED · DEEP 아님(중요도 4+, 배경 설명 필요, 근거 PASS, STANDARD로는 맥락 누락)
-- 검증: 확인 필요 없음
-- 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/9d8294588bf0.md`
-
-### 3. Anthropic, 작업 효율 높이는 '비동기 도구(Async tools)' 기능 출시
+### 2. Anthropic, 작업 효율 높이는 '비동기 도구(Async tools)' 기능 출시
 - id `dda578483936` · 제안 slug `keep-agents-working-while-they-wait-tools` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 PRODUCT_UPDATE
 - 원문: [Claude (claude.com articles) — Keep agents working while they wait for tools](https://claude.com/resources/articles/async-tools) · 발표 2026-12-09
 - 요약: Claude가 도구 실행 결과를 기다리는 동안에도 다른 작업을 계속 수행할 수 있는 비동기 도구 기능이 추가되었습니다.
@@ -42,7 +32,7 @@
 - 검증: 확인 필요 정식/프리뷰 구분 불확실
 - 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/dda578483936.md`
 
-### 4. Amazon Bedrock, 'AgentCore payments'로 에이전트 커머스 지원 시작
+### 3. Amazon Bedrock, 'AgentCore payments'로 에이전트 커머스 지원 시작
 - id `d51a8aa4f9d5` · 제안 slug `agentcore-payments-supports-agentic-commerce-stripe-paypal` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 AI_AGENT
 - 원문: [AWS Machine Learning Blog — AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/) · 발표 2026-12-09
 - 요약: Amazon Bedrock의 AgentCore payments 기능이 에이전트 커머스를 지원하며, 채팅창 내 결제를 가능하게 했습니다.
@@ -52,7 +42,7 @@
 - 검증: 확인 필요 없음
 - 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/d51a8aa4f9d5.md`
 
-### 5. 구글, 남아공 정책 입안자 위한 AI 연구 보조 도구 'Policy Compass' 개발 협력
+### 4. 구글, 남아공 정책 입안자 위한 AI 연구 보조 도구 'Policy Compass' 개발 협력
 - id `756019390af2` · 제안 slug `re-co-designing-ai-research-assistant-policymakers` · 깊이 **SHORT** (근거 기준 최대 SHORT) · 분류 RESEARCH
 - 원문: [Google (The Keyword · AI) — We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) · 발표 2026-12-09
 - 요약: 구글 리서치가 남아프리카공화국 대통령실 및 스텔렌보스 대학교와 협력하여 정책 입안자가 정책 초안을 평가할 수 있도록 돕는 AI 연구 보조 도구인 'Policy Compass'를 공동 설계합니다.
@@ -62,21 +52,20 @@
 - 검증: 확인 필요 length_out_of_range
 - 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ⚠️ REVIEW · `drafts/756019390af2.md`
 
-## AI 초안 (5) — 편집자 검토용 · 발행 승인 아님
+## AI 초안 (4) — 편집자 검토용 · 발행 승인 아님
 
 > 자동 QA PASS도 발행 승인이 아닙니다. 모든 초안은 사람이 원문과 대조해 확인합니다. FAIL 초안은 승인 대기에서 빠집니다.
 
 | 초안 | 유형 | QA | FACT | EVIDENCE | EDITORIAL | STRUCTURE | DUPLICATE | SAFETY | 파일 |
 |---|---|---|---|---|---|---|---|---|---|
 | 카카오, if(kakao)26 기술 발표 숏츠 자동화 및 검토 체계 공개 | SHORT | ✅ PASS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `drafts/17257d262ab5.md` |
-| 글로벌 투자사 밀레니엄, OpenAI 모델 및 기술 협력 확대 | STANDARD | ✅ PASS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `drafts/9d8294588bf0.md` |
 | Anthropic, 작업 효율 높이는 '비동기 도구(Async tool… | STANDARD | ✅ PASS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `drafts/dda578483936.md` |
 | Amazon Bedrock, 'AgentCore payments'로 에… | STANDARD | ✅ PASS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `drafts/d51a8aa4f9d5.md` |
 | 구글, 남아공 정책 입안자 위한 AI 연구 보조 도구 'Policy C… | SHORT | ⚠️ REVIEW | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ | `drafts/756019390af2.md` |
 
 ### ✅ 카카오, if(kakao)26 기술 발표 숏츠 자동화 및 검토 체계 공개
 - 후보 `17257d262ab5` · 원문 [Kakao Tech](https://tech.kakao.com/posts/852) · 발표 2026-12-08 · 유형 SHORT (근거 기준 최대 SHORT) · 본문 397자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2245/479 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2245/479 · $0.0000
 - 수정 필요 사항: 자동 점검 항목 없음
 
 <details><summary>초안 본문 보기</summary>
@@ -101,38 +90,9 @@
 
 </details>
 
-### ✅ 글로벌 투자사 밀레니엄, OpenAI 모델 및 기술 협력 확대
-- 후보 `9d8294588bf0` · 원문 [OpenAI](https://openai.com/index/millennium-expands-openai-access) · 발표 2026-12-08 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 578자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2508/650 · $0.0000
-- 수정 필요 사항: 자동 점검 항목 없음
-
-<details><summary>초안 본문 보기</summary>
-
-**글로벌 투자사 밀레니엄, OpenAI 모델 및 기술 협력 확대**
-
-**핵심 요약** 글로벌 투자 기업 밀레니엄이 OpenAI와 다년 계약을 체결하여 ChatGPT 및 Codex 등 모델과 전문 기술에 대한 접근 권한을 넓혔습니다.
-
-**무엇이 달라졌나** (공식 발표로 확인된 사실)
-- 밀레니엄이 OpenAI와 다년 계약을 체결하여 ChatGPT와 Codex를 포함한 모델 및 전문 기술에 대한 접근 범위를 확대했습니다. `E0,E3`
-- OpenAI의 응용 AI 엔지니어들이 밀레니엄의 기술 및 비즈니스 리더들과 협력하여 OpenAI 제품과 모델의 활용 방안을 지속적으로 발굴할 예정입니다. `E7`
-- 금융권에서 GPT‑6 Astra 및 GPT‑6.2 Sol과 같은 OpenAI 모델 도입이 가속화되는 가운데 이번 계약이 이루어졌습니다. `E4`
-
-**왜 중요한가** (AI마중의 해석) 금융권의 기술 도입 사례가 늘어남에 따라 OpenAI가 대형 투자사와의 파트너십을 통해 실무 영역에서의 AI 활용 역량을 강화하고 모델의 현장 적용성을 입증하려는 의도로 풀이됩니다.
-
-기업 내 업무 분석 및 연구 등 복잡한 워크플로우에 AI 도구가 적극 도입될 것으로 보이며, 이는 해당 기업 내부 직원들의 업무 방식에 변화를 줄 수 있습니다.
-
-**독자가 확인할 사항**
-- 해당 계약은 특정 기업(밀레니엄)을 대상으로 체결되었으며, 일반 개인 사용자 대상의 서비스 정책과는 별개로 운영됩니다.
-
-**아직 확인되지 않은 부분**
-- 밀레니엄 내부에서의 구체적인 활용 범위 및 운영 일정
-- 해당 기업 전용의 기술적 세부 지원 항목 및 요금 체계
-
-</details>
-
 ### ✅ Anthropic, 작업 효율 높이는 '비동기 도구(Async tools)' 기능 출시
 - 후보 `dda578483936` · 원문 [Claude (claude.com articles)](https://claude.com/resources/articles/async-tools) · 발표 2026-12-09 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 747자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2579/754 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2579/754 · $0.0000
 - 수정 필요 사항: 자동 점검 항목 없음
 
 <details><summary>초안 본문 보기</summary>
@@ -161,7 +121,7 @@
 
 ### ✅ Amazon Bedrock, 'AgentCore payments'로 에이전트 커머스 지원 시작
 - 후보 `d51a8aa4f9d5` · 원문 [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/) · 발표 2026-12-09 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 587자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2667/655 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2667/655 · $0.0000
 - 수정 필요 사항: 자동 점검 항목 없음
 
 <details><summary>초안 본문 보기</summary>
@@ -191,7 +151,7 @@
 
 ### ⚠️ 구글, 남아공 정책 입안자 위한 AI 연구 보조 도구 'Policy Compass' 개발 협력
 - 후보 `756019390af2` · 원문 [Google (The Keyword · AI)](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) · 발표 2026-12-09 · 유형 SHORT (근거 기준 최대 SHORT) · 본문 627자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2532/662 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2532/662 · $0.0000
 - 수정 필요 사항: 
   - [STRUCTURE/REVIEW] 본문 627자 — SHORT 기준 약 150~350자 (정보 밀도 확인)
 
@@ -219,7 +179,7 @@
 
 </details>
 
-## 보류 (377)
+## 보류 (343)
 
 - **Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth** (Samsung Newsroom, 2026-12-09) — 근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
 - **Samsung Advances AI RAN in Korea on the Road to 6G** (Samsung Newsroom, 2026-12-09) — 근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
@@ -232,6 +192,7 @@
 - **Unify multi-service authentication for AI agents with AgentCore Gateway** (AWS Machine Learning Blog, 2026-12-07) — 사건 신호 API_PLATFORM (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **How Commonwealth Bank of Australia built agentic data lineage** (AWS Machine Learning Blog, 2026-12-07) — 사건 신호 API_PLATFORM (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore** (AWS Machine Learning Blog, 2026-12-07) — 사건 신호 API_PLATFORM (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
+- **Work with Word, Excel and PowerPoint files in the GitHub Copilot app** (GitHub Changelog, 2026-12-10) — 사건 신호 CONSUMER (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Severity filters for GitHub Copilot code review** (GitHub Changelog, 2026-12-09) — 사건 신호 PRODUCT_LAUNCH (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **GitHub Copilot in Visual Studio — November update** (GitHub Changelog, 2026-12-07) — 사건 신호 PRODUCT_LAUNCH (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Find and build on artifacts your coworkers share** (Claude (claude.com articles), 2026-12-09) — 사건 신호 PREVIEW (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
@@ -239,32 +200,33 @@
 - **AI safety can’t wait—We need bold action now to protect the public** (Microsoft (Official Blog), 2026-12-08) — 사건 신호 MODEL_MENTION·SECURITY_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA** (NVIDIA Blog, 2026-12-08) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - **NVIDIA Open Models Invite Researchers to Break Ground Across Fields** (NVIDIA Blog, 2026-12-07) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
+- **QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU** (Hugging Face Blog, 2026-12-10) — 사건 신호 INFRA (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Solve NCCL Communication Issues Faster with Runtime Diagnostics** (NVIDIA Technical Blog, 2026-12-09) — 사건 신호 INFRA (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - Scaling a coordinated response to critical vulnerabilities (OpenAI, 2026-12-08) — 우선순위 1 — 근거 확인 기준(4) 미달
+- Millennium expands access to OpenAI models and expertise (OpenAI, 2026-12-08) — 2026-12-09 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio (AWS Machine Learning Blog, 2026-12-07) — 2026-12-08 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Sheets canvas is now available in 28 additional languages (Google Workspace Updates, 2026-12-07) — 2026-12-08 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Microsoft president says AI models converse using "language" humans don't understand (Ars Technica, 2026-12-08) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL)
-- [AI리더의 서가] LangChain과 LangGraph로 만드는 LLM 애플리케이션 2판 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)
-- [12월9일] AI의 새로운 학습 대상은 'AI' 그 자체…가중치까지 읽고 쓴다 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- 구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- 오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- 셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH)
-- 구글, AI 에이전트 집단 자율 관리 실험...스스로 부정행위 감시·퇴출 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
-- EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
-- 파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
-- 앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY)
-- AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- 네이버클라우드 "군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야" (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·MODEL_MENTION)
-- AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망 (AI타임스, 2026-12-09) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
-- … 외 338건 (run.json)
+- JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기 (NAVER D2, 2026-12-10) — 2026-12-03 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
+- 앤트로픽, 클로드에 업무 도구 공유 기능…동료가 만든 앱 수정·재사용 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 뉴럴링크 참가자, 생각으로 로봇 팔 조종해 스스로 식사…“9년 만의 추수감사절” (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 오픈AI, AI 에이전트 16개로 자동차 설계 개선…공기저항 9.3% 감소 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
+- 앤트로픽 “AI 안전 훈련만으로 부족…사전학습 데이터부터 관리해야” (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)
+- 오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 오픈AI, '챗GPT' 폭력 위험 감지 시 대화 종료·계정 정지 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 API_PLATFORM·PRODUCT_LAUNCH)
+- 챗GPT, 미국 아이폰 앱 2년 연속 1위...제미나이 10위서 2위로 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 이재명 정부, 정부 합동 '국가 사이버안보 전략' 발표 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
+- 오픈AI "챗GPT 일반 질문에 TV 15초 분량 전력...평균은 2분" (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·INFRA)
+- 영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 스포티파이, AI로 음악 산업 급변 속 조직 개편...400명 감원 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- … 외 302건 (run.json)
 
-## 제외 (289)
+## 제외 (260)
 
-- 가치 낮음 289건: OpenAI and Moonshot partner to introduce earlier i · How Mazda and OpenAI are rethinking automotive des · Perplexity builds and secures AI search with Codex · Claude Enterprise supports Microsoft Purview sensi · Nano Banana 3 brings precise creative control to y · Raising the bar on quality in Gemini Notebook · Bringing a Google quantum computer to MIT’s campus · Try your Google AI Ultra plan in eligible coding a …
+- 가치 낮음 260건: OpenAI and Moonshot partner to introduce earlier i · How Mazda and OpenAI are rethinking automotive des · Perplexity builds and secures AI search with Codex · Claude Enterprise supports Microsoft Purview sensi · Nano Banana 3 brings precise creative control to y · These organizations are applying AI to climate and · Raising the bar on quality in Gemini Notebook · Bringing a Google quantum computer to MIT’s campus …
 
 ## 소스 상태 (정상 20, 그중 기간 안 새 글 0건 1 · 경고 8 · 저하 3 · 실패 0 · 비활성 9)
 
@@ -274,9 +236,9 @@
 | xAI API Release Notes (docs.x.ai) | **DEGRADED** | 200 ↪ | 60/60 | 0 | 18 | 2026-12-10 | 리다이렉트 → https://docs.grok.com/developers/release-notes · 기간 안 새 글 0건 18회 연속 (마지막 수집 2026-11-22) |
 | Microsoft 365 Blog | **DEGRADED** | 200 ↪ | 10/10 | 0 | 41 | 2026-12-10 | 리다이렉트 → https://www.microsoft.com/en-us/copilot/blog/feed/ · 기간 안 새 글 0건 41회 연속 (마지막 수집 2026-10-30) |
 | Anthropic | **WARNING** | 200 | 284/616 | 0 | 4 | 2026-12-10 | 발행일을 확인하지 못한 글 8건 (후보에서 제외) |
-| Google (The Keyword · AI) | **WARNING** | 200 | 1706/11982 | 6 | 0 | 2026-12-10 | 발행일을 확인하지 못한 글 1건 (후보에서 제외) |
+| Google (The Keyword · AI) | **WARNING** | 200 | 1707/11983 | 7 | 0 | 2026-12-10 | 발행일을 확인하지 못한 글 1건 (후보에서 제외) |
 | GitHub Blog | **WARNING** | 200 ↪ | 10/10 | 2 | 0 | 2026-12-10 | 리다이렉트 → https://blog.github.com/feed/ |
-| GitHub Changelog | **WARNING** | 200 ↪ | 10/10 | 2 | 0 | 2026-12-10 | 리다이렉트 → https://blog.github.com/changelog/feed/ |
+| GitHub Changelog | **WARNING** | 200 ↪ | 10/10 | 3 | 0 | 2026-12-10 | 리다이렉트 → https://blog.github.com/changelog/feed/ |
 | NVIDIA Newsroom (Press Releases) | **WARNING** | 200 | 20/20 | 0 | 5 | 2026-12-10 | 기간 안 새 글 0건 5회 연속 (마지막 수집 2026-12-05) |
 | Microsoft Research Blog | **WARNING** | 200 | 10/10 | 0 | 7 | 2026-12-10 | 기간 안 새 글 0건 7회 연속 (마지막 수집 2026-12-03) |
 | AWS News Blog | **WARNING** | 200 | 20/20 | 0 | 5 | 2026-12-10 | 기간 안 새 글 0건 5회 연속 (마지막 수집 2026-12-05) |
@@ -286,35 +248,35 @@
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 24건 · 원고 작성 5건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 4건 · 원고 작성 0건
 - 지난 실행에서 넘어온 일: 근거 확인 60건 · 원고 작성 0건
 - 남은 일 (다음 실행으로 이월): 근거 확인 대기 **60**건 · 원고 작성 대기 **0**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
-- 수집 범위가 기간 전체를 덮지 못한 소스 5곳 (놓쳤을 수 있음):
+- 수집 범위가 기간 전체를 덮지 못한 소스 6곳 (놓쳤을 수 있음):
+  - Claude (claude.com articles): 피드의 가장 오래된 항목(2026-12-09)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
   - AWS Machine Learning Blog: 피드의 가장 오래된 항목(2026-12-07)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - AI타임스: 피드의 가장 오래된 항목(2026-12-08)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - 지디넷코리아: 피드의 가장 오래된 항목(2026-12-09)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - 전자신문: 피드의 가장 오래된 항목(2026-12-09)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - arXiv cs.AI (신규 논문): 피드의 가장 오래된 항목(2026-12-09)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - AI타임스: 피드의 가장 오래된 항목(2026-12-09)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - 지디넷코리아: 피드의 가장 오래된 항목(2026-12-10)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - 전자신문: 피드의 가장 오래된 항목(2026-12-10)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - arXiv cs.AI (신규 논문): 피드의 가장 오래된 항목(2026-12-10)이 시작일(2026-12-07)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
 
 ## 선정 진단 (Selection Diagnostics)
 
 **메타데이터 상위 10** (원문을 열기 전 점수 · 유형 · 사건 신호 → 결과)
+- 13 · 소식 · KOREA·PARTNERSHIP·REGULATION — AI 활용 과학문제 해결 겨루는 'ASK 2027' 참가팀 모집 → **HOLD**
 - 12 · 소식 · MODEL·PRODUCT_LAUNCH·AVAILABILITY — Sheets canvas is now available in 28 additional languages → **HOLD**
 - 11 · 소식 · INFRA·KOREA — Samsung Electronics To Acquire Modexus Solutions, Expanding… → **HOLD**
-- 11 · 소식 · PRODUCT_LAUNCH·REGULATION·INFRA — 엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹 → **HOLD**
-- 10 · 소식 · PRODUCT_LAUNCH·PRICING — 목포 마른김거래소에 15억7400만원 투입 추진…AI로 품질 판별하고 전자경매로 거래 → **HOLD**
-- 10 · 소식 · PARTNERSHIP·REGULATION·SECURITY — 트럼프, 금융·에너지 기업 CEO 소집…AI 해킹 대응 논의 → **HOLD**
-- 10 · 소식 · MODEL·ACQ_INVEST·MODEL_MENTION — WebLinker: State-Transition Graph Guided Trajectory Synthes… → **HOLD**
-- 10 · 소식 · PRICING·API_PLATFORM·MODEL_MENTION — What Do Extra LLM Calls Buy? A Break-Even Analysis of Votin… → **HOLD**
-- 10 · 소식 · PRODUCT_LAUNCH·PRICING — Introducing usage-based pricing for Amazon SageMaker AI bid… → **HOLD**
-- 10 · 소식 · PRICING·SECURITY_MENTION·API_PLATFORM — Run agents securely and efficiently with the next generatio… → **HOLD**
-- 10 · 소식 · MODEL·PRODUCT_LAUNCH·API_PLATFORM — Introducing file slicing controls in the Gemini API → **HOLD**
+- 11 · 소식 · MODEL·PRICING·MODEL_MENTION — Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equi… → **HOLD**
+- 11 · 소식 · MODEL·PRODUCT_LAUNCH·SECURITY·SECURITY_MENTION·MODEL_MENTION — DP-RAG: Dual-Database Document Supply-Chain Poisoning in Re… → **HOLD**
+- 11 · 소식 · MODEL·PRICING·MODEL_MENTION — BLPO: Beyond-Local Policy Optimization for Long-Horizon LLM… → **HOLD**
+- 11 · 소식 · MODEL·PRICING·MODEL_MENTION — In Search of Machine Normativity: Towards an Approach to St… → **HOLD**
+- 11 · 소식 · MODEL·PRICING·MODEL_MENTION — Language Equality has a Price: A Systematic Investigation o… → **HOLD**
+- 10 · 소식 · MODEL·RESEARCH_RESULT·INFRA·MODEL_MENTION — See Together, Understand Better, Drive Smarter: A Vision-La… → **HOLD**
+- 10 · 소식 · MODEL·REGULATION·MODEL_MENTION — Scaling Down the Scaling Laws: Parameter Efficiency and Com… → **HOLD**
 
-**근거 확인 명단 24건** (원문 요청 상한 40, 최종 추천 상한 0)
+**근거 확인 명단 25건** (원문 요청 상한 40, 최종 추천 상한 0)
 - Samsung Electronics To Acquire Modexus Solutions, Expanding… — 원문 TIMEOUT · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
 - Samsung Advances AI RAN in Korea on the Road to 6G — 원문 TIMEOUT · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
 - if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계 — 원문 OK · 확인 사실 3 · SUFFICIENT_SHORT · 깊이 SHORT → **PUBLISH**
-- Millennium expands access to OpenAI models and expertise — 원문 OK · 확인 사실 10 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - Keep agents working while they wait for tools — 원문 OK · 확인 사실 12 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - AgentCore payments now supports agentic commerce, with Stri… — 원문 OK · 확인 사실 10 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - We’re co-designing an AI research assistant for policymaker… — 원문 OK · 확인 사실 8 · SUFFICIENT_STANDARD · 깊이 SHORT → **PUBLISH**
@@ -327,6 +289,7 @@
 - Unify multi-service authentication for AI agents with Agent… — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - How Commonwealth Bank of Australia built agentic data linea… — 원문 OK · 확인 사실 8 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - Governed AI access to file data with Nasuni and Amazon Bedr… — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
+- Work with Word, Excel and PowerPoint files in the GitHub Co… — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - Severity filters for GitHub Copilot code review — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - GitHub Copilot in Visual Studio — November update — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - Find and build on artifacts your coworkers share — 원문 OK · 확인 사실 9 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
@@ -334,23 +297,24 @@
 - AI safety can’t wait—We need bold action now to protect the… — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 - Perplexity Computer Runs on NVIDIA Accelerated Computing, S… — 원문 OK · 확인 사실 12 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 - NVIDIA Open Models Invite Researchers to Break Ground Acros… — 원문 OK · 확인 사실 10 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
+- QVAC TranscribePsy2: More Accurate Multilingual Speech Reco… — 원문 OK · 확인 사실 12 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 - Solve NCCL Communication Issues Faster with Runtime Diagnos… — 원문 OK · 확인 사실 10 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 
 **상한·다양성으로 빠진 후보 0건**
 - 없음
 
-**글 유형 감점 56건**: OpenAI and Moonshot partner to introduc… (고객 사례, EXCLUDE) · Scaling a coordinated response to criti… (고객 사례, HOLD) · Meet Muse: Your Personal AI Agent, Now … (업계 이야기, EXCLUDE) · How CentralSquare builds and tests soft… (고객 사례, EXCLUDE) · Deploy AI agents with layered, policy-g… (사용법, EXCLUDE) · Bring dashboards, datasets, and agents … (사용법, EXCLUDE) · Migrate your Microsoft Copilot agents t… (사용법, EXCLUDE) · Enforce content safety with guardrails … (사용법, EXCLUDE) · Best practices for reducing image summa… (사용법, EXCLUDE) · Governed AI at scale: How CNX built Dwi… (고객 사례, EXCLUDE) · How to use prompt caching for LLMs on A… (사용법, EXCLUDE) · Optimize biomedical database agents on … (사용법, EXCLUDE) …
+**글 유형 감점 51건**: OpenAI and Moonshot partner to introduc… (고객 사례, EXCLUDE) · Scaling a coordinated response to criti… (고객 사례, HOLD) · Meet Muse: Your Personal AI Agent, Now … (업계 이야기, EXCLUDE) · How CentralSquare builds and tests soft… (고객 사례, EXCLUDE) · Deploy AI agents with layered, policy-g… (사용법, EXCLUDE) · Bring dashboards, datasets, and agents … (사용법, EXCLUDE) · Migrate your Microsoft Copilot agents t… (사용법, EXCLUDE) · Enforce content safety with guardrails … (사용법, EXCLUDE) · Best practices for reducing image summa… (사용법, EXCLUDE) · Governed AI at scale: How CNX built Dwi… (고객 사례, EXCLUDE) · How to use prompt caching for LLMs on A… (사용법, EXCLUDE) · Optimize biomedical database agents on … (사용법, EXCLUDE) …
 
 **DEEP 판단**
 - 해당 없음
 
-**보류 이유 (377건)**: 언론 보도 293 · N-N-N DAILY에서 이미 추천함 62 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 17 · 우선순위 N 2 · 근거 부족 2 · 중복 불확실: 기존 기사와 같은 제품 1
+**보류 이유 (343건)**: 언론 보도 256 · N-N-N DAILY에서 이미 추천함 64 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 19 · 우선순위 N 2 · 근거 부족 2
 
 ## 비용
 
-원고 생성 gemini (gemini-3.1-flash-lite) · 호출 5/12 · 입력 12531 · 출력 3200 토큰 · 예상 비용 $0.0000 / 상한 $0.5
+원고 생성 gemini (gemini-3.1-flash-lite) · 호출 0/12 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-12-10T00:50:11.494Z → 2026-12-10T00:53:57.600Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-12-10T10:20:29.504Z → 2026-12-10T10:22:36.420Z · 상세: run.json, candidates/*.json</sub>
 
 ## 편집 승인 대기 원고
 
