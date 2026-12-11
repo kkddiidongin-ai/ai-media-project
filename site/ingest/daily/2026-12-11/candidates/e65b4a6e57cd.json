@@ -1,0 +1,221 @@
+{
+  "id": "e65b4a6e57cd",
+  "date": "2026-12-11",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 10,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "NVIDIA",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+      "name": "NVIDIA Technical Blog",
+      "type": "official",
+      "publishedAt": "2026-12-09T18:09:51.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "e65b4a6e57cd",
+    "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+    "canonicalUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+    "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+    "excerpt": "The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...",
+    "publishedAt": "2026-12-09T18:09:51.000Z",
+    "sourceId": "nvidia-developer",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://developer.nvidia.com/blog/feed",
+    "fetchedAt": "2026-12-11T03:20:07.922Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 16720,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Solve NCCL Communication Issues Faster with Runtime Diagnostics | NVIDIA Technical Blog",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "NCCL 2.32 adds bandwidth validation using ib_write_bw across same-NIC and cross-NIC paths to the active diagnostics suite, which runs synchronously during communicator initialization when NCCL_RUN_DIAGNOSTICS=1 is set.",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "New RAS diagnostics in NCCL 2.32 include PCIe configuration checks for ACS, ATS, and IOMMU settings, GPU Xid and NVSwitch SXid collection with host attribution, NVIDIA driver version consistency, NVLink link-count and link-speed consistency, and transport path detection that r…",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Upgrade to NCCL 2.32 to access the latest runtime diagnostics.",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Set NCCL_RUN_DIAGNOSTICS=1 on your next launch to enable active diagnostics during initialization.",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Active diagnostics run synchronously during communicator initialization when you set NCCL_RUN_DIAGNOSTICS=1 .",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "This post explains what’s new for runtime diagnostics in NCCL 2.32 and how to choose between active and RAS diagnostics.",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "NCCL DIAG NCCL diagnostics completed in 5781.1 ms across 8 ranks",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "NCCL DIAG NCCL diagnostics completed in 5709.7 ms across 8 ranks",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "In general, when NCCL Runtime Diagnostics are enabled, grep for NCCL DIAG [INFO] across the job’s output to find any messages that might avoid unnecessary hangs or performance issues.",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "To try them, upgrade to at least NCCL 2.32 , then set NCCL_RUN_DIAGNOSTICS=1 on your next launch or run ncclras -D against a running job.",
+        "sourceUrl": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-09T18:09:51.000Z",
+        "checkedAt": "2026-12-11T03:22:28.612Z"
+      }
+    ],
+    "pageDate": "2026-12-09T18:09:51.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "INFRA"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 INFRA (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
