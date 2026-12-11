@@ -6,11 +6,11 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 546 | 599 | 0 | 2 | 5 | 4 | 342 | 260 | 5 |
+| 555 | 608 | 0 | 2 | 5 | 6 | 357 | 252 | 5 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
-## 발행 추천 (4)
+## 발행 추천 (6)
 
 ### 1. Google, SynthID Detector에 C2PA 콘텐츠 인증 기능 추가
 - id `a89af57cf2dd` · 제안 slug `updates-synthid-detector` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 SECURITY
@@ -32,7 +32,23 @@
 - 검증: 확인 필요 없음
 - 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/559affab3ac8.md`
 
-### 3. NVIDIA, OptiX 애플리케이션 단위 테스트 위한 'MockOptix' 제공
+### 3. Edit HTML files from Google Drive in Google Sites
+- id `f8d186a3ef05` · 제안 slug `edit-html-files-google-drive-google-sites` · 깊이 **-** (근거 기준 최대 STANDARD) · 분류 -
+- 원문: [Google Workspace Updates — Edit HTML files from Google Drive in Google Sites](https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html) · 발표 2026-12-10
+- 추천 이유: 사건 신호 PRODUCT_LAUNCH·CONSUMER (우선순위 8) · 근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD) (중요도 2/5, 한국 관련 0/3)
+- 근거: 원문 OK · 근거 문장 13개 · 서로 다른 확인 사실 11개 · 판정 PASS · DEEP 아님(중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
+- 검증: 확인 필요 없음
+- 원고: 없음 — HTTP 503 · UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+
+### 4. Get more out of the Gemini app with new plugins
+- id `47efa10d2a0d` · 제안 slug `get-more-out-gemini-app-plugins` · 깊이 **-** (근거 기준 최대 STANDARD) · 분류 -
+- 원문: [Google Workspace Updates — Get more out of the Gemini app with new plugins](https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html) · 발표 2026-12-10
+- 추천 이유: 사건 신호 PRODUCT_LAUNCH·CONSUMER (우선순위 8) · 근거 확인 통과 (확인 사실 8개, SUFFICIENT_STANDARD) (중요도 2/5, 한국 관련 0/3)
+- 근거: 원문 OK · 근거 문장 13개 · 서로 다른 확인 사실 8개 · 판정 PASS · DEEP 아님(중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
+- 검증: 확인 필요 없음
+- 원고: 없음 — HTTP 503 · UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+
+### 5. NVIDIA, OptiX 애플리케이션 단위 테스트 위한 'MockOptix' 제공
 - id `6437dd862207` · 제안 slug `develop-nvidia-optix-applications-faster-mockoptix` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 AI_CODING
 - 원문: [NVIDIA Technical Blog — Develop NVIDIA OptiX Applications Faster with MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/) · 발표 2026-12-10
 - 요약: NVIDIA가 GPU 실행 없이 OptiX API 호출을 테스트할 수 있는 프레임워크인 'MockOptix'를 OptiX Toolkit을 통해 공개했습니다.
@@ -42,7 +58,7 @@
 - 검증: 확인 필요 없음
 - 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/6437dd862207.md`
 
-### 4. 카카오, 온디바이스 옴니모달 AI 모델 'Kanana-2-o-1.3b' 개발
+### 6. 카카오, 온디바이스 옴니모달 AI 모델 'Kanana-2-o-1.3b' 개발
 - id `e65d569e550d` · 제안 slug `ai-kanana-2-o-1-3b` · 깊이 **SHORT** (근거 기준 최대 SHORT) · 분류 MODEL_RELEASE
 - 원문: [Kakao Tech — 자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기](https://tech.kakao.com/posts/853) · 발표 2026-12-10
 - 요약: 카카오가 텍스트, 이미지, 음성을 통합적으로 처리할 수 있는 자체 온디바이스 옴니모달 AI 모델인 Kanana-2-o-1.3b를 개발했습니다.
@@ -66,7 +82,7 @@
 
 ### ⛔ 구글, Gemini에 70개 이상의 연결 앱 도입
 - 후보 `7ab12c5f26f4` · 원문 [Google (The Keyword · AI)](https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/) · 발표 2026-12-10 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 375자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2531/494 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2531/494 · $0.0000
 - 수정 필요 사항: 
   - [FACT/FAIL] 근거에 없는 수치 '10' — "… 앱을 출시했다고 2026년 12월 10일에 밝혔습니다." · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[0])
   - [FACT/FAIL] 근거에 없는 수치 '10' — "2026년 12월 10일 기준으로 Gemini를 통해 70개 이상의 연결 앱을 …" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (checks[0])
@@ -97,7 +113,7 @@ Gemini 사용자들은 기존 방식보다 더 많은 업무를 한곳에서 효
 
 ### ✅ Google, SynthID Detector에 C2PA 콘텐츠 인증 기능 추가
 - 후보 `a89af57cf2dd` · 원문 [Google (The Keyword · AI)](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) · 발표 2026-12-10 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 596자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2536/561 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2536/561 · $0.0000
 - 수정 필요 사항: 자동 점검 항목 없음
 
 <details><summary>초안 본문 보기</summary>
@@ -126,7 +142,7 @@ Gemini 사용자들은 기존 방식보다 더 많은 업무를 한곳에서 효
 
 ### ✅ GitHub Copilot, 프로그래밍 방식의 도구 호출 기능 공개 프리뷰 시작
 - 후보 `559affab3ac8` · 원문 [GitHub Changelog](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) · 발표 2026-12-10 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 630자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2575/619 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2575/619 · $0.0000
 - 수정 필요 사항: 자동 점검 항목 없음
 
 <details><summary>초안 본문 보기</summary>
@@ -155,7 +171,7 @@ GitHub Copilot CLI(v1.0.123+), GitHub Copilot app(v1.7.0+), Copilot SDK(v2.0.11+
 
 ### ✅ NVIDIA, OptiX 애플리케이션 단위 테스트 위한 'MockOptix' 제공
 - 후보 `6437dd862207` · 원문 [NVIDIA Technical Blog](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/) · 발표 2026-12-10 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 625자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2542/613 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2542/613 · $0.0000
 - 수정 필요 사항: 자동 점검 항목 없음
 
 <details><summary>초안 본문 보기</summary>
@@ -184,7 +200,7 @@ GitHub Copilot CLI(v1.0.123+), GitHub Copilot app(v1.7.0+), Copilot SDK(v2.0.11+
 
 ### ✅ 카카오, 온디바이스 옴니모달 AI 모델 'Kanana-2-o-1.3b' 개발
 - 후보 `e65d569e550d` · 원문 [Kakao Tech](https://tech.kakao.com/posts/853) · 발표 2026-12-10 · 유형 SHORT (근거 기준 최대 SHORT) · 본문 329자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2260/541 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2260/541 · $0.0000
 - 수정 필요 사항: 자동 점검 항목 없음
 
 <details><summary>초안 본문 보기</summary>
@@ -210,15 +226,13 @@ GitHub Copilot CLI(v1.0.123+), GitHub Copilot app(v1.7.0+), Copilot SDK(v2.0.11+
 
 </details>
 
-## 보류 (342)
+## 보류 (357)
 
 - **Verizon and Samsung Launch Sites With Next-Generation vRAN** (Samsung Newsroom, 2026-12-10) — 근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
 - **Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth** (Samsung Newsroom, 2026-12-09) — 근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
 - **Hand off more to-dos with new connected apps in Gemini.** (Google (The Keyword · AI), 2026-12-10) — 사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9) · 근거 확인 통과 (확인 사실 4개, SUFFICIENT_STANDARD) · 초안 QA FAIL: 근거에 없는 수치 '10' — "… 앱을 출시했다고 2026년 12월 10일에 밝혔습니다." · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) · 근거에 없는 수치 '10' — "2026년 12월 10일 기준으로 Gemini를 통해 70개 이상의 연결 앱을 …" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) · 확인 필요: 없음
 - **Samsung Advances AI RAN in Korea on the Road to 6G** (Samsung Newsroom, 2026-12-09) — 근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
-- **Edit HTML files from Google Drive in Google Sites** (Google Workspace Updates, 2026-12-10) — 근거 부족 (원문 HTTP_429, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
 - **Preview HTML files natively in Google Drive** (Google Workspace Updates, 2026-12-10) — 근거 부족 (원문 HTTP_429, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
-- **Get more out of the Gemini app with new plugins** (Google Workspace Updates, 2026-12-10) — 근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
 - **How much water and electricity does AI use?** (OpenAI, 2026-12-09) — 사건 신호 CONSUMER (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Playground is expanding to more countries and languages around the world.** (Google (The Keyword · AI), 2026-12-10) — 사건 신호 AVAILABILITY (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Can Your Agent's Memory Find the Answer? Introducing recall-eval** (Hugging Face Blog, 2026-12-09) — 사건 신호 PRODUCT_LAUNCH (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
@@ -244,25 +258,25 @@ GitHub Copilot CLI(v1.0.123+), GitHub Copilot app(v1.7.0+), Copilot SDK(v2.0.11+
 - Microsoft president says AI models converse using "language" humans don't understand (Ars Technica, 2026-12-08) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL)
 - JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기 (NAVER D2, 2026-12-10) — 2026-12-03 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계 (Kakao Tech, 2026-12-08) — 2026-12-10 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
-- 엔비디아, 해외 사업 전면 개편 추진..."AI 칩 판매 대신 임대" (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY·INFRA)
-- 정부, LG 계열사 사이버 침해사고 민관합동조사단 구성 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
-- "다음 정차역은 '홍대입구(라이너 AI)역'"...AI 기업 첫 지하철 역명 등장 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 API_PLATFORM)
-- "텍스트·이미지·음성 하나로"...카카오, 1.3B 초경량 옴니모달 모델 공개 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- [12월10일] "34년 치 수학 난제를 반년 만에"…AI가 바꾸는 과학의 속도 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 아모데이, 타임 ‘올해의 인물’…2년 연속 AI 주역 선정 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 앤트로픽, 클로드에 업무 도구 공유 기능…동료가 만든 앱 수정·재사용 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 뉴럴링크 참가자, 생각으로 로봇 팔 조종해 스스로 식사…“9년 만의 추수감사절” (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 오픈AI, AI 에이전트 16개로 자동차 설계 개선…공기저항 9.3% 감소 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
-- 앤트로픽 “AI 안전 훈련만으로 부족…사전학습 데이터부터 관리해야” (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)
-- 오픈AI, '닷츠'에 이메일 주소 부여…메일로 업무 위임 (AI타임스, 2026-12-10) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- … 외 297건 (run.json)
+- 메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·AVAILABILITY)
+- 앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 미국, 중국산 AI 모델 다운로드 시 신원 확인 의무화 추진 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·SECURITY·MODEL_MENTION)
+- 앤트로픽 "개별 AI가 합리적이어도 집단은 실패"...협업 관리 체계 필요 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임..."무모한 경쟁" (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 대우건설, 모듈러 데이터센터 사업으로 보폭 확장 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·INFRA)
+- 엔스케일, 앤트로픽 데이터센터 건설 잠정 중단...엔비디아 신용보증 지연 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
+- [게시판] 코난테크놀로지, 경남 창원에 '제조AX기술센터' 개소 등 단신 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP)
+- 딥시크, IPO 목표 기업가치 330조원...내년 2월 초 상장 신청 전망 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST·REGULATION)
+- "GPU 장애, AI한테 맡겨도 될까"...베슬AI, 장애대응 벤치마크 공개 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH)
+- 클라이온, AIDC 풀스택 사업서 GPU 운영관리 전문 텐과 맞손 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PARTNERSHIP)
+- 오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
+- 구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- … 외 314건 (run.json)
 
-## 제외 (260)
+## 제외 (252)
 
 - 중복 1건: Accurate, robust transcription for real-world audi
-- 가치 낮음 259건: Investing in San Francisco · Honoring human rights defenders · Additional privacy information for Australian user · Reconstructing molecular structures with AI · OpenAI and Moonshot partner to introduce earlier i · How Mazda and OpenAI are rethinking automotive des · Perplexity builds and secures AI search with Codex · Updating the alignment and AI R&D risk assessments …
+- 가치 낮음 251건: Investing in San Francisco · Honoring human rights defenders · Additional privacy information for Australian user · Reconstructing molecular structures with AI · OpenAI and Moonshot partner to introduce earlier i · How Mazda and OpenAI are rethinking automotive des · Perplexity builds and secures AI search with Codex · Updating the alignment and AI R&D risk assessments …
 
 ## 소스 상태 (정상 20, 그중 기간 안 새 글 0건 1 · 경고 8 · 저하 3 · 실패 0 · 비활성 9)
 
@@ -284,15 +298,16 @@ GitHub Copilot CLI(v1.0.123+), GitHub Copilot app(v1.7.0+), Copilot SDK(v2.0.11+
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 29건 · 원고 작성 5건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 6건 · 원고 작성 0건
 - 지난 실행에서 넘어온 일: 근거 확인 60건 · 원고 작성 0건
-- 남은 일 (다음 실행으로 이월): 근거 확인 대기 **60**건 · 원고 작성 대기 **0**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
+- 남은 일 (다음 실행으로 이월): 근거 확인 대기 **60**건 · 원고 작성 대기 **2**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
+  - 원고 작성 대기: 발행 추천은 났지만 원고 생성 수단이 없거나(무료 생성 미설정·Shadow) 배치를 넘은 항목입니다. 근거는 후보 파일에 보존했고, 빈 원고나 허위 원고는 만들지 않습니다.
 - 수집 범위가 기간 전체를 덮지 못한 소스 5곳 (놓쳤을 수 있음):
   - Claude (claude.com articles): 피드의 가장 오래된 항목(2026-12-10)이 시작일(2026-12-08)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - AI타임스: 피드의 가장 오래된 항목(2026-12-09)이 시작일(2026-12-08)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - AI타임스: 피드의 가장 오래된 항목(2026-12-10)이 시작일(2026-12-08)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
   - 지디넷코리아: 피드의 가장 오래된 항목(2026-12-11)이 시작일(2026-12-08)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
   - 전자신문: 피드의 가장 오래된 항목(2026-12-10)이 시작일(2026-12-08)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - arXiv cs.AI (신규 논문): 피드의 가장 오래된 항목(2026-12-10)이 시작일(2026-12-08)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - arXiv cs.AI (신규 논문): 피드의 가장 오래된 항목(2026-12-11)이 시작일(2026-12-08)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
 
 ## 선정 진단 (Selection Diagnostics)
 
@@ -301,12 +316,12 @@ GitHub Copilot CLI(v1.0.123+), GitHub Copilot app(v1.7.0+), Copilot SDK(v2.0.11+
 - 12 · 소식 · PRODUCT_LAUNCH·KOREA — Verizon and Samsung Launch Sites With Next-Generation vRAN → **HOLD**
 - 12 · 소식 · KOREA·PRODUCT_LAUNCH·MODEL_MENTION — 카카오, 온디바이스 옴니모달 AI 모델 오픈소스 공개…상업 라이선스 허용 → **HOLD**
 - 11 · 소식 · INFRA·KOREA — Samsung Electronics To Acquire Modexus Solutions, Expanding… → **HOLD**
-- 11 · 소식 · MODEL·PRICING·MODEL_MENTION — Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equi… → **HOLD**
-- 11 · 소식 · MODEL·PRODUCT_LAUNCH·SECURITY·SECURITY_MENTION·MODEL_MENTION — DP-RAG: Dual-Database Document Supply-Chain Poisoning in Re… → **HOLD**
-- 11 · 소식 · MODEL·PRICING·MODEL_MENTION — BLPO: Beyond-Local Policy Optimization for Long-Horizon LLM… → **HOLD**
-- 11 · 소식 · MODEL·PRICING·MODEL_MENTION — In Search of Machine Normativity: Towards an Approach to St… → **HOLD**
-- 11 · 소식 · MODEL·PRICING·MODEL_MENTION — Language Equality has a Price: A Systematic Investigation o… → **HOLD**
-- 10 · 소식 · MODEL·RESEARCH_RESULT·INFRA·MODEL_MENTION — See Together, Understand Better, Drive Smarter: A Vision-La… → **HOLD**
+- 11 · 소식 · PRODUCT_LAUNCH·ACQ_INVEST·REGULATION — 딥시크, IPO 목표 기업가치 330조원...내년 2월 초 상장 신청 전망 → **HOLD**
+- 11 · 소식 · MODEL·PRODUCT_LAUNCH·INFRA·MODEL_MENTION — Beyond Speedups: Capability, Correctness, and Coverage in A… → **HOLD**
+- 10 · 소식 · MODEL·SECURITY·RESEARCH_RESULT·MODEL_MENTION — Are You Human? An Adversarial Benchmark to Expose LLMs → **HOLD**
+- 10 · 소식 · PRODUCT_LAUNCH·PRICING — Introducing usage-based pricing for Amazon SageMaker AI bid… → **HOLD**
+- 10 · 소식 · PRICING·SECURITY_MENTION·API_PLATFORM — Run agents securely and efficiently with the next generatio… → **HOLD**
+- 10 · 소식 · MODEL·PRODUCT_LAUNCH·API_PLATFORM — Introducing file slicing controls in the Gemini API → **HOLD**
 
 **근거 확인 명단 29건** (원문 요청 상한 40, 최종 추천 상한 0)
 - Verizon and Samsung Launch Sites With Next-Generation vRAN — 원문 TIMEOUT · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
@@ -315,9 +330,9 @@ GitHub Copilot CLI(v1.0.123+), GitHub Copilot app(v1.7.0+), Copilot SDK(v2.0.11+
 - Samsung Advances AI RAN in Korea on the Road to 6G — 원문 SKIPPED_HOST_BLOCKED · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
 - New updates to SynthID Detector — 원문 OK · 확인 사실 8 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - Programmatic tool calling in GitHub Copilot — 원문 OK · 확인 사실 10 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
-- Edit HTML files from Google Drive in Google Sites — 원문 HTTP_429 · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
+- Edit HTML files from Google Drive in Google Sites — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - Preview HTML files natively in Google Drive — 원문 HTTP_429 · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
-- Get more out of the Gemini app with new plugins — 원문 SKIPPED_HOST_BLOCKED · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
+- Get more out of the Gemini app with new plugins — 원문 OK · 확인 사실 8 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - Develop NVIDIA OptiX Applications Faster with MockOptix — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - 자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기 — 원문 OK · 확인 사실 3 · SUFFICIENT_SHORT · 깊이 SHORT → **PUBLISH**
 - How much water and electricity does AI use? — 원문 OK · 확인 사실 9 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
@@ -342,18 +357,18 @@ GitHub Copilot CLI(v1.0.123+), GitHub Copilot app(v1.7.0+), Copilot SDK(v2.0.11+
 **상한·다양성으로 빠진 후보 0건**
 - 없음
 
-**글 유형 감점 51건**: Honoring human rights defenders (사용법, EXCLUDE) · OpenAI and Moonshot partner to introduc… (고객 사례, EXCLUDE) · Scaling a coordinated response to criti… (고객 사례, HOLD) · Intelligent eyewear is here: 10 ways to… (홍보, EXCLUDE) · Accelerating Color’s beta development w… (사용법, EXCLUDE) · How Jamf built an agentic AI assistant … (사용법, EXCLUDE) · Build conversational voice agents on We… (사용법, EXCLUDE) · How Databox built personalization into … (고객 사례, EXCLUDE) · Accelerate data preparation with the Am… (사용법, EXCLUDE) · How GUESS builds shoppable looks with A… (사용법, EXCLUDE) · How CentralSquare builds and tests soft… (고객 사례, EXCLUDE) · Deploy AI agents with layered, policy-g… (사용법, EXCLUDE) …
+**글 유형 감점 49건**: Honoring human rights defenders (사용법, EXCLUDE) · OpenAI and Moonshot partner to introduc… (고객 사례, EXCLUDE) · Scaling a coordinated response to criti… (고객 사례, HOLD) · Intelligent eyewear is here: 10 ways to… (홍보, EXCLUDE) · Accelerating Color’s beta development w… (사용법, EXCLUDE) · How Jamf built an agentic AI assistant … (사용법, EXCLUDE) · Build conversational voice agents on We… (사용법, EXCLUDE) · How Databox built personalization into … (고객 사례, EXCLUDE) · Accelerate data preparation with the Am… (사용법, EXCLUDE) · How GUESS builds shoppable looks with A… (사용법, EXCLUDE) · How CentralSquare builds and tests soft… (고객 사례, EXCLUDE) · Deploy AI agents with layered, policy-g… (사용법, EXCLUDE) …
 
 **DEEP 판단**
 - Hand off more to-dos with new connected apps in Gemini. → STANDARD (DEEP 아님: 중요도 4+, 사용자 영향, 배경 설명 필요, 확인 사실 6+, STANDARD로는 맥락 누락)
 
-**보류 이유 (342건)**: 언론 보도 250 · N-N-N DAILY에서 이미 추천함 64 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 18 · 근거 부족 6 · 우선순위 N 2 · 초안 QA FAIL: 근거에 없는 수치 'N' 1 · 중복 불확실: 원문 제목이 기존 기사와 비슷함 1
+**보류 이유 (357건)**: 언론 보도 268 · N-N-N DAILY에서 이미 추천함 64 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 18 · 근거 부족 4 · 우선순위 N 1 · 초안 QA FAIL: 근거에 없는 수치 'N' 1 · 중복 불확실: 원문 제목이 기존 기사와 비슷함 1
 
 ## 비용
 
-원고 생성 gemini (gemini-3.1-flash-lite) · 호출 5/12 · 입력 12444 · 출력 2828 토큰 · 예상 비용 $0.0000 / 상한 $0.5
+원고 생성 gemini (gemini-3.1-flash-lite) · 호출 2/12 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-12-11T03:20:07.922Z → 2026-12-11T03:23:50.684Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-12-11T11:31:59.772Z → 2026-12-11T11:34:29.661Z · 상세: run.json, candidates/*.json</sub>
 
 ## 편집 승인 대기 원고
 

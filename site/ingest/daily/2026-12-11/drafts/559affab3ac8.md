@@ -58,6 +58,6 @@ GitHub Copilot CLI(v1.0.123+), GitHub Copilot app(v1.7.0+), Copilot SDK(v2.0.11+
 - `E12` (body) GitHub Copilot in VS Code, November 2026 releases
 
 ### 생성 정보
-- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4
+- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4 · 이전 생성 재사용(추가 호출 없음)
 - 토큰 입력 2575 · 출력 619 · 예상 비용 $0.0000 · 생성 2026-12-11T03:23:11.178Z
 - 승인: 편집자가 확인 후 `npm run daily:approve`
