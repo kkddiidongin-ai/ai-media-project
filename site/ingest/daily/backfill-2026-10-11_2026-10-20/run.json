@@ -1,0 +1,3418 @@
+{
+  "date": "2026-10-20",
+  "kind": "backfill",
+  "backfill": {
+    "from": "2026-10-11",
+    "to": "2026-10-20"
+  },
+  "mode": "shadow",
+  "startedAt": "2026-12-07T06:29:35.661Z",
+  "status": "INCOMPLETE",
+  "limits": {
+    "windowDays": 3,
+    "maxItemsPerSource": 60,
+    "maxPublishPerDay": 1000,
+    "maxEvidenceFetches": 200,
+    "draftMaxAgeDays": 4,
+    "maxLlmCalls": 12,
+    "timeBudgetMs": 2400000,
+    "maxOutputTokens": 3000,
+    "llmTimeoutMs": 60000,
+    "llmRetries": 1,
+    "maxCostUsd": 0.5
+  },
+  "provider": "none",
+  "model": null,
+  "window": {
+    "since": "2026-10-11",
+    "until": "2026-10-20",
+    "reason": "백필 2026-10-11 ~ 2026-10-20"
+  },
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 1447,
+      "matched": 1447,
+      "found": 1447,
+      "inWindow": 18,
+      "kept": 18,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "status": "success",
+      "requests": 61,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 608,
+      "matched": 284,
+      "found": 60,
+      "inWindow": 1,
+      "kept": 1,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "글 주소 49개를 다음 실행으로 이월 (배치 60)"
+      },
+      "pendingMeta": [
+        {
+          "loc": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+          "lastmod": "2026-10-14T17:26:43.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/anthropic-bcg",
+          "lastmod": "2026-10-14T17:23:24.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/Introducing-code-with-claude",
+          "lastmod": "2026-10-14T17:18:02.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/introducing-anthropic-transparency-hub",
+          "lastmod": "2026-10-14T17:17:08.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/anthropic-achieves-iso-42001-certification-for-responsible-ai",
+          "lastmod": "2026-10-14T17:16:26.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy",
+          "lastmod": "2026-10-14T17:15:23.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/anthropic-higher-education-initiatives",
+          "lastmod": "2026-10-14T17:12:47.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/usage-policy-update",
+          "lastmod": "2026-10-14T17:12:10.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/anthropic-signs-cms-health-tech-ecosystem-pledge-to-advance-healthcare-interoperability",
+          "lastmod": "2026-10-14T17:07:58.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots",
+          "lastmod": "2026-10-14T17:04:08.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/cognizant-partnership",
+          "lastmod": "2026-10-14T17:03:10.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/salesforce-anthropic-expanded-partnership",
+          "lastmod": "2026-10-14T17:01:16.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/deloitte-anthropic-partnership",
+          "lastmod": "2026-10-14T17:00:32.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+          "lastmod": "2026-10-14T16:59:56.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/anthropic-signs-pledge-to-americas-youth-investing-in-ai-education",
+          "lastmod": "2026-10-14T16:58:52.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
+          "lastmod": "2026-10-14T16:57:52.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council",
+          "lastmod": "2026-10-14T16:56:09.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/2026-usage-policy-update",
+          "lastmod": "2026-10-14T16:52:01.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/genesis-mission-partnership",
+          "lastmod": "2026-10-14T16:46:13.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/anthropic-accenture-partnership",
+          "lastmod": "2026-10-14T16:45:46.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/snowflake-anthropic-expanded-partnership",
+          "lastmod": "2026-10-14T16:44:41.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership",
+          "lastmod": "2026-10-14T16:31:50.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/introducing-the-anthropic-economic-futures-program",
+          "lastmod": "2026-10-14T16:30:24.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/skt-partnership-announcement",
+          "lastmod": "2026-10-14T16:27:34.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/updating-our-usage-policy",
+          "lastmod": "2026-10-14T16:27:06.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/claude-2",
+          "lastmod": "2026-10-14T16:26:48.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/prompting-long-context",
+          "lastmod": "2026-10-14T16:26:12.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/developing-computer-use",
+          "lastmod": "2026-10-14T16:22:05.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/claude-in-xcode",
+          "lastmod": "2026-10-14T16:21:52.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/advancing-claude-for-education",
+          "lastmod": "2026-10-14T16:21:15.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/introducing-claude-to-canada",
+          "lastmod": "2026-10-14T16:19:12.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/google-vertex-general-availability",
+          "lastmod": "2026-10-14T16:18:49.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/introducing-claude-for-education",
+          "lastmod": "2026-10-14T16:18:29.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/visible-extended-thinking",
+          "lastmod": "2026-10-14T16:17:45.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/deprecation-updates-opus-3",
+          "lastmod": "2026-10-14T16:10:58.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/prompt-engineering-for-business-performance",
+          "lastmod": "2026-10-14T16:10:28.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/claude-for-financial-services",
+          "lastmod": "2026-10-14T16:06:50.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/2028-ai-leadership",
+          "lastmod": "2026-10-14T16:00:17.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+          "lastmod": "2026-10-13T22:14:03.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
+          "lastmod": "2026-10-13T22:13:05.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/genesis-mission-commitment",
+          "lastmod": "2026-10-11T01:24:14.000Z",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/announcements",
+          "lastmod": "",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/features",
+          "lastmod": "",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/models",
+          "lastmod": "",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/partnerships",
+          "lastmod": "",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/policy",
+          "lastmod": "",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/product",
+          "lastmod": "",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/safeguards",
+          "lastmod": "",
+          "since": "2026-10-11"
+        },
+        {
+          "loc": "https://www.anthropic.com/news/security",
+          "lastmod": "",
+          "since": "2026-10-11"
+        }
+      ],
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "anthropic-launch",
+      "name": "Anthropic (모델 발표 페이지)",
+      "status": "success",
+      "requests": 2,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 211,
+      "matched": 2,
+      "found": 1,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 1,
+      "undatedItems": [
+        {
+          "title": "Introducing Claude Opus 5.5",
+          "url": "https://www.anthropic.com/claude-opus-5-5"
+        }
+      ],
+      "health": "DEGRADED",
+      "healthReasons": [
+        "발행일을 확인하지 못한 글 1건 (후보에서 제외)",
+        "기간 안 새 글 0건 53회 연속 (마지막 수집 기록 없음)"
+      ],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": null,
+      "zeroStreak": 53
+    },
+    {
+      "id": "claude-blog",
+      "name": "Claude (claude.com articles)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 303,
+      "matched": 9,
+      "found": 0,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-04",
+      "zeroStreak": 4
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 5,
+      "kept": 5,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "google-ai",
+      "name": "Google (The Keyword · AI)",
+      "status": "success",
+      "requests": 31,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 11958,
+      "matched": 1694,
+      "found": 30,
+      "inWindow": 5,
+      "kept": 5,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 17,
+      "undatedItems": [
+        {
+          "title": "Gemini App",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/"
+        },
+        {
+          "title": "Gemini Models",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/"
+        },
+        {
+          "title": "Google Labs",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/"
+        },
+        {
+          "title": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/"
+        },
+        {
+          "title": "AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/"
+        }
+      ],
+      "health": "WARNING",
+      "healthReasons": [
+        "발행일을 확인하지 못한 글 17건 (후보에서 제외)"
+      ],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft (Official Blog)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 3,
+      "kept": 3,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "meta",
+      "name": "Meta Newsroom",
+      "status": "success",
+      "requests": 3,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 30,
+      "matched": 30,
+      "found": 30,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-10-28)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-10-28"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-06",
+      "zeroStreak": 2
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Blog",
+      "status": "success",
+      "requests": 3,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 54,
+      "matched": 54,
+      "found": 54,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-10-29)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-10-29"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-06",
+      "zeroStreak": 2
+    },
+    {
+      "id": "github",
+      "name": "GitHub Blog",
+      "status": "success",
+      "requests": 3,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://blog.github.com/feed/"
+      },
+      "parsed": 30,
+      "matched": 30,
+      "found": 30,
+      "inWindow": 5,
+      "kept": 5,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "WARNING",
+      "healthReasons": [
+        "리다이렉트 → https://blog.github.com/feed/"
+      ],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 928,
+      "matched": 928,
+      "found": 928,
+      "inWindow": 9,
+      "kept": 9,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 2,
+      "kept": 2,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "aws-ml",
+      "name": "AWS Machine Learning Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-11-19)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-11-19"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-07",
+      "zeroStreak": 1
+    },
+    {
+      "id": "xai-docs",
+      "name": "xAI API Release Notes (docs.x.ai)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://docs.grok.com/developers/release-notes"
+      },
+      "parsed": 60,
+      "matched": 60,
+      "found": 60,
+      "inWindow": 2,
+      "kept": 2,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "WARNING",
+      "healthReasons": [
+        "리다이렉트 → https://docs.grok.com/developers/release-notes"
+      ],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "github-changelog",
+      "name": "GitHub Changelog",
+      "status": "success",
+      "requests": 3,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://blog.github.com/changelog/feed/"
+      },
+      "parsed": 30,
+      "matched": 30,
+      "found": 30,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-11-23)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-11-23"
+      },
+      "undated": 0,
+      "health": "WARNING",
+      "healthReasons": [
+        "리다이렉트 → https://blog.github.com/changelog/feed/"
+      ],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-07",
+      "zeroStreak": 1
+    },
+    {
+      "id": "google-workspace-updates",
+      "name": "Google Workspace Updates",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 150,
+      "matched": 150,
+      "found": 150,
+      "inWindow": 9,
+      "kept": 9,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "microsoft-365",
+      "name": "Microsoft 365 Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/feed/"
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "DEGRADED",
+      "healthReasons": [
+        "리다이렉트 → https://www.microsoft.com/en-us/copilot/blog/feed/",
+        "기간 안 새 글 0건 39회 연속 (마지막 수집 2026-10-30)"
+      ],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-30",
+      "zeroStreak": 39
+    },
+    {
+      "id": "samsung-newsroom",
+      "name": "Samsung Newsroom",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 50,
+      "matched": 50,
+      "found": 50,
+      "inWindow": 4,
+      "kept": 4,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "nvidia-newsroom",
+      "name": "NVIDIA Newsroom (Press Releases)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-01)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-01"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-05",
+      "zeroStreak": 3
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "apple-ml",
+      "name": "Apple Machine Learning Research",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-11-11)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-11-11"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-07",
+      "zeroStreak": 1
+    },
+    {
+      "id": "wired-ai",
+      "name": "WIRED (AI)",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-11-04)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-11-04"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-04",
+      "zeroStreak": 4
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "mit-tr",
+      "name": "MIT Technology Review",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "ap",
+      "name": "AP",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "bloomberg-ft",
+      "name": "Bloomberg / Financial Times",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "google-research",
+      "name": "Google Research Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 4,
+      "kept": 4,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-10-22)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-10-22"
+      },
+      "undated": 0,
+      "health": "WARNING",
+      "healthReasons": [
+        "기간 안 새 글 0건 5회 연속 (마지막 수집 2026-12-03)"
+      ],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-03",
+      "zeroStreak": 5
+    },
+    {
+      "id": "aws-news",
+      "name": "AWS News Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 2,
+      "kept": 2,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "nvidia-developer",
+      "name": "NVIDIA Technical Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 8,
+      "kept": 8,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-10-20",
+      "zeroStreak": 0
+    },
+    {
+      "id": "naver-d2",
+      "name": "NAVER D2",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-11-18)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-11-18"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-07",
+      "zeroStreak": 1
+    },
+    {
+      "id": "kakao-tech",
+      "name": "Kakao Tech",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://tech.kakao.com/feed"
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-10-21)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-10-21"
+      },
+      "undated": 0,
+      "health": "WARNING",
+      "healthReasons": [
+        "리다이렉트 → https://tech.kakao.com/feed"
+      ],
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-06",
+      "zeroStreak": 2
+    },
+    {
+      "id": "aitimes",
+      "name": "AI타임스",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 50,
+      "matched": 50,
+      "found": 50,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-05)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-05"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-07",
+      "zeroStreak": 1
+    },
+    {
+      "id": "zdnet-korea",
+      "name": "지디넷코리아",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 30,
+      "matched": 30,
+      "found": 30,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-07)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-07"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-07",
+      "zeroStreak": 1
+    },
+    {
+      "id": "etnews",
+      "name": "전자신문",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 30,
+      "matched": 30,
+      "found": 30,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-06)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-06"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-07",
+      "zeroStreak": 1
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv cs.AI (신규 논문)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 339,
+      "matched": 339,
+      "found": 339,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-10-11",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-07)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-07"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-10-20",
+      "lastItemDate": "2026-12-05",
+      "zeroStreak": 3
+    }
+  ],
+  "sourceHealth": {
+    "OK": 23,
+    "WARNING": 6,
+    "DEGRADED": 2,
+    "FAILED": 0,
+    "SKIPPED": 9
+  },
+  "counts": {
+    "collected": 77,
+    "carriedFromQueue": 0,
+    "NEW": 69,
+    "UPDATE_EXISTING": 0,
+    "DUPLICATE": 4,
+    "UNCERTAIN": 4,
+    "PUBLISH": 4,
+    "HOLD": 32,
+    "EXCLUDE": 41,
+    "shortlisted": 30,
+    "evidenceChecked": 30,
+    "drafts": 0,
+    "draftQa": {
+      "PASS": 0,
+      "REVIEW": 0,
+      "FAIL": 0
+    },
+    "validationFailures": 0,
+    "generationSkippedOrFailed": 0
+  },
+  "llm": {
+    "provider": "none",
+    "model": null,
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0,
+    "generation": {
+      "attempted": 0,
+      "ok": 0,
+      "failed": 0,
+      "skipped": 4,
+      "successRate": null,
+      "quotaHit": false
+    },
+    "maxCalls": 12,
+    "maxCostUsd": 0.5
+  },
+  "pipeline": {
+    "complete": false,
+    "pending": {
+      "evidence": 0,
+      "draft": 4,
+      "meta": 49,
+      "retrySources": 0
+    },
+    "carriedIn": {
+      "evidence": 0,
+      "draft": 0
+    },
+    "resolvedFromQueue": 0,
+    "processed": {
+      "evidenceFetches": 30,
+      "drafted": 0
+    },
+    "coverageGaps": [
+      {
+        "id": "anthropic",
+        "name": "Anthropic",
+        "reason": "글 주소 49개를 다음 실행으로 이월 (배치 60)"
+      },
+      {
+        "id": "meta",
+        "name": "Meta Newsroom",
+        "reason": "피드의 가장 오래된 항목(2026-10-28)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "nvidia",
+        "name": "NVIDIA Blog",
+        "reason": "피드의 가장 오래된 항목(2026-10-29)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "aws-ml",
+        "name": "AWS Machine Learning Blog",
+        "reason": "피드의 가장 오래된 항목(2026-11-19)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "github-changelog",
+        "name": "GitHub Changelog",
+        "reason": "피드의 가장 오래된 항목(2026-11-23)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "nvidia-newsroom",
+        "name": "NVIDIA Newsroom (Press Releases)",
+        "reason": "피드의 가장 오래된 항목(2026-12-01)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "apple-ml",
+        "name": "Apple Machine Learning Research",
+        "reason": "피드의 가장 오래된 항목(2026-11-11)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "ars-technica",
+        "name": "Ars Technica",
+        "reason": "피드의 가장 오래된 항목(2026-11-04)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "microsoft-research",
+        "name": "Microsoft Research Blog",
+        "reason": "피드의 가장 오래된 항목(2026-10-22)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "naver-d2",
+        "name": "NAVER D2",
+        "reason": "피드의 가장 오래된 항목(2026-11-18)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "kakao-tech",
+        "name": "Kakao Tech",
+        "reason": "피드의 가장 오래된 항목(2026-10-21)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "aitimes",
+        "name": "AI타임스",
+        "reason": "피드의 가장 오래된 항목(2026-12-05)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "zdnet-korea",
+        "name": "지디넷코리아",
+        "reason": "피드의 가장 오래된 항목(2026-12-07)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "etnews",
+        "name": "전자신문",
+        "reason": "피드의 가장 오래된 항목(2026-12-06)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "arxiv-cs-ai",
+        "name": "arXiv cs.AI (신규 논문)",
+        "reason": "피드의 가장 오래된 항목(2026-12-07)이 시작일(2026-10-11)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      }
+    ],
+    "timeBudgetExceeded": false,
+    "queueFile": "queue.json"
+  },
+  "items": [
+    {
+      "id": "b3fcb2e42d32",
+      "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-20T10:00:00.000Z",
+      "url": "https://openai.com/index/ted-taylor-restaurant",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 CONSUMER (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "a84b6a7bee5c",
+      "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "url": "https://openai.com/index/terminal-x",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "dbaa90254253",
+      "title": "OpenAI acquires Orchestra Bio",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-20T00:00:00.000Z",
+      "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 ACQ_INVEST (우선순위 6)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "ACQ_INVEST"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT",
+      "draftPending": true
+    },
+    {
+      "id": "7a364f356aab",
+      "title": "Advancing coding in low‑resource programming languages",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-19T12:00:00.000Z",
+      "url": "https://openai.com/index/low-resource-programming-languages",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 CUSTOMER_STORY — 강한 사건 신호 없음"
+      ],
+      "score": 2,
+      "importance": 1,
+      "contentType": "CUSTOMER_STORY",
+      "typePenalty": -3,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "65442e708214",
+      "title": "How Itaú is building generative AI for its entire customer base",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-16T19:00:00.000Z",
+      "url": "https://openai.com/index/itau-generative-ai",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "1d7d75b47c31",
+      "title": "How Grupo Boticário uses AI to strengthen human connections",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "url": "https://openai.com/index/grupo-boticario",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "827221925d8d",
+      "title": "How Localiza reorganized work around generative AI",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "url": "https://openai.com/index/localiza-generative-ai",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 CUSTOMER_STORY — 강한 사건 신호 없음"
+      ],
+      "score": 2,
+      "importance": 1,
+      "contentType": "CUSTOMER_STORY",
+      "typePenalty": -3,
+      "signals": [
+        "API_PLATFORM",
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "9db4940a53f8",
+      "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 CONSUMER (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "4a2f3ca18eb9",
+      "title": "Benefit Street Partners answers questions faster with Codex",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "url": "https://openai.com/index/benefit-street-partners",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRICING (우선순위 7)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true
+    },
+    {
+      "id": "a72d1e4da6b0",
+      "title": "Bringing GPT-Rosalind to academic research labs",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-15T19:00:00.000Z",
+      "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "fa14b8f7db46",
+      "title": "Teaching students to think and learn through questions",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-15T13:00:00.000Z",
+      "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": -1,
+      "importance": 0,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "dd00c04c9b95",
+      "title": "Sullivan & Cromwell brings legal expertise into agreement review",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-15T00:00:00.000Z",
+      "url": "https://openai.com/index/sullivan-cromwell",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PARTNERSHIP (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "a0e0fec2c2b5",
+      "title": "Amp puts AI agents to work beyond code with OpenAI models",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-14T12:00:00.000Z",
+      "url": "https://openai.com/index/amp-beyond-coding",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 CONSUMER (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "24cc989c02db",
+      "title": "SentinelOne cuts malware analysis from weeks to hours",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-14T12:00:00.000Z",
+      "url": "https://openai.com/index/sentinelone",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "e181547094b0",
+      "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "url": "https://openai.com/index/third-moment-research",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 SECURITY_MENTION (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY_MENTION"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "7d10f0ddfecf",
+      "title": "How Block is building AI-powered security with OpenAI technology",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "url": "https://openai.com/index/block-ai-powered-security",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 CUSTOMER_STORY — 강한 사건 신호 없음"
+      ],
+      "score": 1,
+      "importance": 1,
+      "contentType": "CUSTOMER_STORY",
+      "typePenalty": -3,
+      "signals": [
+        "SECURITY_MENTION"
+      ],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "2f3282e48314",
+      "title": "The EU’s next chapter in AI is agentic",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-14T00:00:00.000Z",
+      "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "ffc748cb8d88",
+      "title": "Higgsfield takes AI video from 1 minute to over 10",
+      "source": "OpenAI",
+      "publishedAt": "2026-10-13T12:00:00.000Z",
+      "url": "https://openai.com/index/higgsfield-longer-videos-voice",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "8441dda466a0",
+      "title": "Strengthening our defenses against distillation attacks",
+      "source": "Anthropic",
+      "publishedAt": "2026-10-12T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/distillation-defenses",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 SECURITY (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY"
+      ],
+      "company": "Anthropic",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 8,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "1d4cff712a9a",
+      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-10-15T16:08:03.000Z",
+      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": -1,
+      "importance": 0,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "5cb1618c1db5",
+      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-10-14T02:00:14.000Z",
+      "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-17 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-17"
+    },
+    {
+      "id": "25432b6b093a",
+      "title": "Developing Gemini 4 Argon responsibly and safely",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-10-13T19:43:07.000Z",
+      "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "gemini-4-argon",
+      "decision": "HOLD",
+      "reasons": [
+        "중복 불확실: 기존 기사와 같은 제품(Gemini 4 Argon) — 같은 사안인지 사람이 판단"
+      ],
+      "score": 0,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "8b0463614a7b",
+      "title": "Gemini 4 Argon for Robotics",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-10-13T16:01:58.000Z",
+      "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "gemini-4-argon",
+      "decision": "HOLD",
+      "reasons": [
+        "중복 불확실: 기존 기사와 같은 제품(Gemini 4 Argon) — 같은 사안인지 사람이 판단"
+      ],
+      "score": 0,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "316153953adf",
+      "title": "Gemini 4 Argon: Built to solve your hardest problems",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-10-13T16:01:52.000Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+      "duplicate": "DUPLICATE",
+      "matchSlug": "gemini-4-argon-general-availability",
+      "decision": "EXCLUDE",
+      "reasons": [
+        "중복: 원문 제목이 기존 기사와 거의 같음 (1.00)"
+      ],
+      "score": 0,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "6cac32efa670",
+      "title": "How to shape your slides and videos with Gemini Notebook",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-10-19T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/co-create-slides-videos/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": -1,
+      "importance": 0,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "543bde93fee9",
+      "title": "Partnering to strengthen the grid and support local communities in Arkansas",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-10-19T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/arkansas-partnerships/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "de9b00213a51",
+      "title": "We're helping Indiana communities save with clean energy investments.",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-10-13T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/indiana-energy-imact-program/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "1a30691bdfc6",
+      "title": "Developing Gemini 4 Argon responsibly and safely",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-10-13T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "gemini-4-argon",
+      "decision": "HOLD",
+      "reasons": [
+        "중복 불확실: 기존 기사와 같은 제품(Gemini 4 Argon) — 같은 사안인지 사람이 판단"
+      ],
+      "score": 2,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY_MENTION"
+      ],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "c9a52a176b6e",
+      "title": "Applying technology to understand and treat disease",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-10-12T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/health/ai-health-research/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PARTNERSHIP (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 8,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "abedaf2dbb11",
+      "title": "Advancing digital sovereignty with greater control and choice",
+      "source": "Microsoft (Official Blog)",
+      "publishedAt": "2026-10-20T08:20:02.000Z",
+      "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 REGULATION·INFRA (우선순위 8)",
+        "근거 확인 통과 (확인 사실 5개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "INFRA"
+      ],
+      "company": "Microsoft",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 5,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "distinctFacts",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true
+    },
+    {
+      "id": "5a9dd192c567",
+      "title": "Securing the agentic insider",
+      "source": "Microsoft (Official Blog)",
+      "publishedAt": "2026-10-19T13:00:02.000Z",
+      "url": "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 SECURITY_MENTION (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY_MENTION"
+      ],
+      "company": "Microsoft",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 7,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "87249271f53f",
+      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments",
+      "source": "Microsoft (Official Blog)",
+      "publishedAt": "2026-10-12T13:01:29.000Z",
+      "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 INFRA (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "Microsoft",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "0a4265ad7af7",
+      "title": "How 3 Java Champions are using GitHub Copilot for increased productivity",
+      "source": "GitHub Blog",
+      "publishedAt": "2026-10-20T16:05:03.000Z",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "26e7355f7a7c",
+      "title": "How to continue a GitHub Copilot app session in VS Code",
+      "source": "GitHub Blog",
+      "publishedAt": "2026-10-19T18:47:22.000Z",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": 2,
+      "importance": 1,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "2ad5d9c5283b",
+      "title": "The next developer interface is ambient intelligence",
+      "source": "GitHub Blog",
+      "publishedAt": "2026-10-15T19:39:27.000Z",
+      "url": "https://blog.github.com/news-insights/company-news/the-next-developer-interface-is-ambient-intelligence/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "922950566837",
+      "title": "GitHub’s model for secret detection: Finding more secrets with less noise",
+      "source": "GitHub Blog",
+      "publishedAt": "2026-10-13T17:56:33.000Z",
+      "url": "https://blog.github.com/ai-and-ml/githubs-model-for-secret-detection-finding-more-secrets-with-less-noise/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "e1403c8b012a",
+      "title": "GitHub Copilot app for Beginners: How to teach Copilot about your codebase",
+      "source": "GitHub Blog",
+      "publishedAt": "2026-10-12T17:43:59.000Z",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": 2,
+      "importance": 1,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "84cd8d44e982",
+      "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-20T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/hf-torchtpu",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 INFRA (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "Hugging Face",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "2596ff929aee",
+      "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-20T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/anylanguagemodel-1-0",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "3eb18e5ff7f2",
+      "title": "MPS in PyTorch 2.15",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-20T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/mps-pytorch-2-15",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "9dbc0d55ff91",
+      "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-19T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/hf-torchneuron",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 INFRA (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "Hugging Face",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "849b423196d1",
+      "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/reflection-beam",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL_MENTION (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION"
+      ],
+      "company": "Hugging Face",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "e3c36d4422c6",
+      "title": "Apertus 1.5 Release Notes",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-15T09:08:45.000Z",
+      "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 DOCS_ONLY — 강한 사건 신호 없음"
+      ],
+      "score": 0,
+      "importance": 0,
+      "contentType": "DOCS_ONLY",
+      "typePenalty": -2,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "9d251ac6836a",
+      "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-15T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/meta-muse-spark-open",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "3733c75a28bf",
+      "title": "Welcome FLUX.3 Image Klein in Diffusers",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-15T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/flux-3",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "550c4c02e9ff",
+      "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-13T17:05:48.000Z",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "afe5d96a9d46",
+      "title": "Voxtral 3",
+      "source": "Mistral AI",
+      "publishedAt": "2026-10-20T12:00:22.000Z",
+      "url": "https://mistral.ai/news/voxtral-3/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 API_PLATFORM (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "API_PLATFORM"
+      ],
+      "company": "Mistral",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "3a11e60ee8cf",
+      "title": "Introducing Timestral",
+      "source": "Mistral AI",
+      "publishedAt": "2026-10-15T12:00:00.000Z",
+      "url": "https://mistral.ai/news/timestral/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-17 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "RESEARCH_RESULT"
+      ],
+      "company": "Mistral",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-17"
+    },
+    {
+      "id": "dd4a3c7ffdf5",
+      "title": "Grok Voice 3.0 is available",
+      "source": "xAI API Release Notes (docs.x.ai)",
+      "publishedAt": "2026-10-14T00:00:00.000Z",
+      "url": "https://docs.x.ai/developers/release-notes#grok-voice-30-is-available",
+      "duplicate": "DUPLICATE",
+      "matchSlug": "xai-api-context-compaction-websocket",
+      "decision": "EXCLUDE",
+      "reasons": [
+        "중복: 같은 원문으로 쓴 기사가 있음"
+      ],
+      "score": 11,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "PRICING",
+        "API_PLATFORM"
+      ],
+      "company": "xAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "069bb42f9ab0",
+      "title": "Grok Voice 2.0 deprecation",
+      "source": "xAI API Release Notes (docs.x.ai)",
+      "publishedAt": "2026-10-14T00:00:00.000Z",
+      "url": "https://docs.x.ai/developers/release-notes#grok-voice-20-deprecation",
+      "duplicate": "DUPLICATE",
+      "matchSlug": "xai-api-context-compaction-websocket",
+      "decision": "EXCLUDE",
+      "reasons": [
+        "중복: 같은 원문으로 쓴 기사가 있음"
+      ],
+      "score": 5,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "xAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "35a22a987ed8",
+      "title": "Teacher-led Gemini Notebook in Google Classroom now offers insight summaries for educators and updated sharing settings for admins, including trusted domains",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-10-19T20:23:52.002Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/teacher-led-gemini-notebook-in-google-Classroom-now-offers-insight-summaries-for-educators-and-updated-sharing-settings-for-admins-including-trusted-domains.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 HTTP_429, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "HTTP_429",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "f3082bc8a2b6",
+      "title": "Analyze BigQuery data using natural language with Gemini in Google Sheets",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-10-19T20:19:13.824Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/analyze-bigquery-data-using-natural-language-with-Gemini-in-Google-Sheets.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "SKIPPED_HOST_BLOCKED",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "9822e22c0dc9",
+      "title": "Publish interactive apps from the Gemini app to Google Sites",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-10-19T17:25:14.930Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/publish-interactive-apps-from-gemini-app-to-Google-Sites.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "SKIPPED_HOST_BLOCKED",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "c7ac91b7eead",
+      "title": "Gemini in Google Sheets is now available on iOS devices",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-10-19T17:00:39.796Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/gemini-in-google-sheets-is-now-available-on-iOS-devices.html",
+      "duplicate": "DUPLICATE",
+      "matchSlug": "gemini-google-sheets-available-ios-devices",
+      "decision": "EXCLUDE",
+      "reasons": [
+        "중복: 같은 원문으로 쓴 기사가 있음"
+      ],
+      "score": 10,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "2ad5bafb57c0",
+      "title": "Follow through on your meeting tasks with meeting recaps in Google Chat",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-10-19T15:37:48.423Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "SKIPPED_HOST_BLOCKED",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "94c50d4bae64",
+      "title": "Gmail Live is rolling out to paid Workspace users",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-10-15T21:19:41.625Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/gmail-live-is-rolling-out-to-paid-Workspace-users.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "SKIPPED_HOST_BLOCKED",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "cdd5b73b1a0f",
+      "title": "Gmail’s AI Inbox is rolling out to paid Workspace users",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-10-15T20:14:12.061Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/gmails-ai-inbox-is-rolling-out-to-paid-Workspace-users.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "SKIPPED_HOST_BLOCKED",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "4957c39b52f0",
+      "title": "An update on the launch of skills in the Gemini app and Workspace",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-10-13T20:33:42.627Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/an-update-on-launch-of-skills-in-gemini-app-and-workspace.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 HTTP_429, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "HTTP_429",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "4b7198460643",
+      "title": "Find your routine next steps on the post-meeting screen in Google Meet",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-10-12T19:17:43.586Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/10/find-your-routine-next-steps-on-post-meeting-screen-in-Google-Meet.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "SKIPPED_HOST_BLOCKED",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "9b2975afbab1",
+      "title": "Tailored for Every Home: Samsung “The Brief” Goes Global With AI-Powered Home Appliances",
+      "source": "Samsung Newsroom",
+      "publishedAt": "2026-10-20T08:00:31.000Z",
+      "url": "https://news.samsung.com/global/tailored-for-every-home-samsung-the-brief-goes-global-with-ai-powered-home-appliances",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "Samsung",
+      "stage": "evidence",
+      "evidenceStatus": "TIMEOUT",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "1405ffe0cdf6",
+      "title": "Samsung Presents ‘Design Is an Act of Love’ at Seoul Design Week 2026",
+      "source": "Samsung Newsroom",
+      "publishedAt": "2026-10-15T10:00:00.000Z",
+      "url": "https://news.samsung.com/global/samsung-presents-design-is-an-act-of-love-at-seoul-design-week-2026",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "Samsung",
+      "stage": "evidence",
+      "evidenceStatus": "TIMEOUT",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "9a32cd570de4",
+      "title": "Samsung Hosts Silicon Valley Future Wireless Summit 2026",
+      "source": "Samsung Newsroom",
+      "publishedAt": "2026-10-15T06:00:00.000Z",
+      "url": "https://news.samsung.com/global/samsung-hosts-silicon-valley-future-wireless-summit-2026",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 5,
+      "importance": 2,
+      "contentType": "EVENT",
+      "typePenalty": -4,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "Samsung",
+      "stage": "evidence",
+      "evidenceStatus": "SKIPPED_HOST_BLOCKED",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "5460770718ed",
+      "title": "Samsung Expands Language Support Across AI Experiences on Galaxy",
+      "source": "Samsung Newsroom",
+      "publishedAt": "2026-10-14T21:00:00.000Z",
+      "url": "https://news.samsung.com/global/samsung-expands-language-support-across-ai-experiences-on-galaxy",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 SKIPPED_HOST_BLOCKED, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "Samsung",
+      "stage": "evidence",
+      "evidenceStatus": "SKIPPED_HOST_BLOCKED",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "081a8c34a658",
+      "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-10-16T18:11:00.000Z",
+      "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "09a39f2629eb",
+      "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-10-14T16:14:00.000Z",
+      "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "09678c4af343",
+      "title": "Analyzing technical documents with Deep Review",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-10-14T16:14:00.000Z",
+      "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "18b611693deb",
+      "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-10-14T16:14:00.000Z",
+      "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "94006e779707",
+      "title": "AWS Weekly Roundup: AWS Lambda Web Functions, Amazon S3 on the Vercel Marketplace, and more (October 19, 2026)",
+      "source": "AWS News Blog",
+      "publishedAt": "2026-10-19T15:34:59.000Z",
+      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-lambda-web-functions-amazon-s3-on-the-vercel-marketplace-and-more-october-19-2026/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Amazon",
+      "stage": "metadata"
+    },
+    {
+      "id": "0ad8df1b25df",
+      "title": "AWS Weekly Roundup: Prime Day 2026 by the numbers, Claude Haiku 5.5, Amazon Nova 2.5 Sonic, and more (October 13, 2026)",
+      "source": "AWS News Blog",
+      "publishedAt": "2026-10-13T15:59:06.000Z",
+      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-prime-day-2026-by-the-numbers-claude-haiku-5-5-amazon-nova-2-5-sonic-and-more-october-13-2026/",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "claude-haiku-5-5",
+      "decision": "HOLD",
+      "reasons": [
+        "중복 불확실: 기존 기사와 같은 제품(Claude Haiku 5.5) — 같은 사안인지 사람이 판단"
+      ],
+      "score": 0,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Amazon",
+      "stage": "metadata"
+    },
+    {
+      "id": "5d44067f2d19",
+      "title": "Accelerating Mamba-2 with High-Performance Forward Pass Kernels in NVIDIA CUDA Tile",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-10-19T17:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/accelerating-mamba-2-with-high-performance-forward-pass-kernels-in-nvidia-cuda-tile/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": 1,
+      "importance": 1,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata"
+    },
+    {
+      "id": "b36534247357",
+      "title": "Code, Test, and Deploy on One Machine with NVIDIA RTX Spark",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-10-16T17:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/code-test-and-deploy-on-one-machine-with-nvidia-rtx-spark/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "NVIDIA",
+      "stage": "metadata"
+    },
+    {
+      "id": "b382a6d08a5f",
+      "title": "NVIDIA Nemotron 3.5 Super VL Powers Specialized Agents with Multimodal Reasoning",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-10-15T18:01:00.000Z",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "NVIDIA",
+      "stage": "metadata"
+    },
+    {
+      "id": "d259b094fe0e",
+      "title": "Scale Agentic Coding Workflows with Meta’s Muse Spark Open on NVIDIA GB300 NVL72",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-10-15T18:00:01.000Z",
+      "url": "https://developer.nvidia.com/blog/scale-agentic-coding-workflows-with-metas-muse-spark-open-on-nvidia-gb300-nvl72/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH (우선순위 9)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD",
+      "draftPending": true
+    },
+    {
+      "id": "9dd119a51b88",
+      "title": "Optimizing Agent Reliability and Tool Calling Efficiency for Chip Design Using NVIDIA NeMo Gym",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-10-14T16:10:45.000Z",
+      "url": "https://developer.nvidia.com/blog/optimizing-agent-reliability-and-tool-calling-efficiency-for-chip-design-using-nvidia-nemo-gym/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": 1,
+      "importance": 1,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata"
+    },
+    {
+      "id": "68e3de130cf5",
+      "title": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-10-13T21:33:21.000Z",
+      "url": "https://developer.nvidia.com/blog/rewrite-apache-spark-udfs-gpu-acceleration-ai-agents/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": 1,
+      "importance": 1,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata"
+    },
+    {
+      "id": "01fed557964c",
+      "title": "NVIDIA Run:ai Is Now Open Source as Part of NVIDIA DSX AI Factory Platform",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-10-13T14:19:40.000Z",
+      "url": "https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "NVIDIA",
+      "stage": "metadata"
+    },
+    {
+      "id": "55338a2f5e2c",
+      "title": "ReplaySSM: Rethinking State Storage for Faster Hybrid-Model Decoding",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-10-12T16:00:54.000Z",
+      "url": "https://developer.nvidia.com/blog/replayssm-rethinking-state-storage-for-faster-hybrid-model-decoding/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "NVIDIA",
+      "stage": "metadata"
+    }
+  ],
+  "finishedAt": "2026-12-07T06:32:36.230Z"
+}
