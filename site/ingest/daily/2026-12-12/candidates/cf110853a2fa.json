@@ -1,0 +1,212 @@
+{
+  "id": "cf110853a2fa",
+  "date": "2026-12-12",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Training the next Olmo with Google Cloud TPUs",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 12,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Hugging Face",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "name": "Hugging Face Blog",
+      "type": "official",
+      "publishedAt": "2026-12-10T15:05:52.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "cf110853a2fa",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "canonicalUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "excerpt": "",
+    "publishedAt": "2026-12-10T15:05:52.000Z",
+    "sourceId": "huggingface",
+    "sourceName": "Hugging Face Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://huggingface.co/blog/feed.xml",
+    "fetchedAt": "2026-12-12T03:15:21.011Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 6468,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Training the next Olmo with Google Cloud TPUs",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Since the first Olmo in February 2024, every Olmo release has included its weights, training data, and code.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "As we look ahead to the next version of Olmo, we’re excited to work with Google Cloud as a hardware provider for our latest pretraining run.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "In September, Google Cloud’s team demonstrated that it could reproduce the pretraining and mid-training of Olmo 3 7B using MaxText and Cloud TPUs, matching evaluation results from our original PyTorch-based training runs.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "By combining Ai2’s research expertise with Google Cloud’s AI infrastructure, hardware-model co-design, and open-source software stack, we’re helping advance what the broader AI community can build.” — Max Sapo, Senior Product Manager, TPU Co-Design & Performance.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "This week at NeurIPS, we’re sharing an early look at the results of this collaboration: the next version of Olmo, a mixture-of-experts model with 72.6 billion total parameters and 4.1 billion active per token.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "In preliminary evaluations, it performed on par with or better than Olmo 3 32B while using roughly 70% less training compute.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Ai2 designed the model architecture, built the Dolma training data, and developed the training recipe and evaluations.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Google Cloud provided the TPU capacity and collaborated with us on hardware-aware architecture co-design – including ablations on expert granularity and the 7:1 hybrid attention ratio – while optimizing the full training stack across JAX, MaxText , Cloud Pathways (running sing…",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Before scaling up to the full TPU slice, we wanted to establish that our new training recipe behaved consistently across two frameworks: Ai2’s PyTorch-based Olmo-core and Google Cloud’s MaxText.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "On Thursday, December 10, at NeurIPS in Atlanta, Ai2 researchers will present the methods and findings from training Ai2’s next Olmo model at the Google booth (#316) at 10:00am ET (with Q&A), followed by an interactive demo at 11:15am ET.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "This research was supported by Google Cloud, which provided Cloud TPU v4 compute and engineering support.",
+        "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "checkedAt": "2026-12-12T03:17:37.174Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 2,
+    "signals": [
+      "INFRA"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 INFRA (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
