@@ -6,11 +6,11 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 537 | 590 | 0 | 1 | 6 | 5 | 345 | 247 | 5 |
+| 535 | 588 | 0 | 1 | 6 | 2 | 344 | 249 | 2 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
-## 발행 추천 (5)
+## 발행 추천 (2)
 
 ### 1. Amazon Bedrock, 'Claude Managed Agents' 프리뷰 발표
 - id `4763bfe7d1fa` · 제안 slug `introducing-claude-managed-agents-amazon-bedrock-preview` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 AI_AGENT
@@ -22,37 +22,7 @@
 - 검증: 확인 필요 없음
 - 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/4763bfe7d1fa.md` · 📮 뉴스레터 후보
 
-### 2. 구글 드라이브 HTML 파일을 구글 사이트 도구에서 바로 편집
-- id `f8d186a3ef05` · 제안 slug `edit-html-files-google-drive-google-sites` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 PRODUCT_UPDATE
-- 원문: [Google Workspace Updates — Edit HTML files from Google Drive in Google Sites](https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html) · 발표 2026-12-10
-- 요약: 구글 드라이브에 저장된 HTML 파일을 구글 사이트 도구로 열어 웹사이트 초안으로 바로 변환하고 편집할 수 있는 기능이 추가되었습니다.
-- 사용자 영향: 웹사이트 제작 시 HTML 파일을 초기화하여 초안 형태로 간편하게 변환할 수 있어, 제작 작업의 효율성이 높아질 것으로 예상됩니다.
-- 추천 이유: 사건 신호 PRODUCT_LAUNCH·CONSUMER (우선순위 8) · 근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD) (중요도 2/5, 한국 관련 0/3)
-- 근거: 원문 OK · 근거 문장 13개 · 서로 다른 확인 사실 11개 · 판정 PASS · DEEP 아님(중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
-- 검증: 확인 필요 없음
-- 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/f8d186a3ef05.md`
-
-### 3. 구글 드라이브에서 HTML 파일 미리보기 지원
-- id `aafa1e009d4c` · 제안 slug `preview-html-files-natively-google-drive` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 PRODUCT_UPDATE
-- 원문: [Google Workspace Updates — Preview HTML files natively in Google Drive](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) · 발표 2026-12-10
-- 요약: 구글 드라이브 웹상에서 HTML 파일을 코드 형태가 아닌 렌더링된 대화형 화면으로 직접 미리 볼 수 있게 되었습니다.
-- 사용자 영향: 사용자는 HTML 파일을 내려받지 않고도 드라이브 내에서 AI가 생성한 결과물을 직접 열람하고, 공유하거나 의견을 나누는 작업을 효율적으로 수행할 수 있습니다.
-- 추천 이유: 사건 신호 PRODUCT_LAUNCH·PREVIEW·CONSUMER (우선순위 8) · 근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD) (중요도 2/5, 한국 관련 0/3)
-- 근거: 원문 OK · 근거 문장 13개 · 서로 다른 확인 사실 11개 · 판정 PASS · DEEP 아님(중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
-- 검증: 확인 필요 없음
-- 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/aafa1e009d4c.md`
-
-### 4. 구글, Gemini 앱에 맞춤형 기능 제공하는 플러그인 도입
-- id `47efa10d2a0d` · 제안 slug `get-more-out-gemini-app-plugins` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 PRODUCT_UPDATE
-- 원문: [Google Workspace Updates — Get more out of the Gemini app with new plugins](https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html) · 발표 2026-12-10
-- 요약: 구글이 Gemini 앱에서 비즈니스, 여행 등 관심사에 맞춰 앱과 기능을 연결하고 관리할 수 있는 플러그인 기능을 선보였습니다.
-- 사용자 영향: 사용자는 직접 필요한 플러그인을 설치하고 관리할 수 있으며, 기존보다 세분화된 대화형 보조 기능을 활용할 수 있게 됩니다.
-- 추천 이유: 사건 신호 PRODUCT_LAUNCH·CONSUMER (우선순위 8) · 근거 확인 통과 (확인 사실 8개, SUFFICIENT_STANDARD) (중요도 2/5, 한국 관련 0/3)
-- 근거: 원문 OK · 근거 문장 13개 · 서로 다른 확인 사실 8개 · 판정 PASS · DEEP 아님(중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
-- 검증: 확인 필요 숫자가 근거에 그대로 없음
-- 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/47efa10d2a0d.md`
-
-### 5. 앤스로픽, AI 시대 보안 강화 위한 방어 전략 발표
+### 2. 앤스로픽, AI 시대 보안 강화 위한 방어 전략 발표
 - id `d44f0834d8ab` · 제안 slug `giving-defenders-advantage-ai-transition` · 깊이 **STANDARD** (근거 기준 최대 STANDARD) · 분류 SECURITY
 - 원문: [Claude (claude.com articles) — Giving defenders the advantage in the AI transition](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition) · 발표 2026-12-11
 - 요약: 앤스로픽이 AI가 공격자와 방어자 모두에게 영향을 미치는 상황에서, 방어자가 장기적으로 우위를 점할 수 있는 보안 전략을 제시했습니다.
@@ -62,21 +32,18 @@
 - 검증: 확인 필요 없음
 - 원고: gemini (gemini-3.1-flash-lite) · 초안 QA ✅ PASS · `drafts/d44f0834d8ab.md`
 
-## AI 초안 (5) — 편집자 검토용 · 발행 승인 아님
+## AI 초안 (2) — 편집자 검토용 · 발행 승인 아님
 
 > 자동 QA PASS도 발행 승인이 아닙니다. 모든 초안은 사람이 원문과 대조해 확인합니다. FAIL 초안은 승인 대기에서 빠집니다.
 
 | 초안 | 유형 | QA | FACT | EVIDENCE | EDITORIAL | STRUCTURE | DUPLICATE | SAFETY | 파일 |
 |---|---|---|---|---|---|---|---|---|---|
 | Amazon Bedrock, 'Claude Managed Agents'… | STANDARD | ✅ PASS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `drafts/4763bfe7d1fa.md` |
-| 구글 드라이브 HTML 파일을 구글 사이트 도구에서 바로 편집 | STANDARD | ✅ PASS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `drafts/f8d186a3ef05.md` |
-| 구글 드라이브에서 HTML 파일 미리보기 지원 | STANDARD | ✅ PASS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `drafts/aafa1e009d4c.md` |
-| 구글, Gemini 앱에 맞춤형 기능 제공하는 플러그인 도입 | STANDARD | ✅ PASS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `drafts/47efa10d2a0d.md` |
 | 앤스로픽, AI 시대 보안 강화 위한 방어 전략 발표 | STANDARD | ✅ PASS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `drafts/d44f0834d8ab.md` |
 
 ### ✅ Amazon Bedrock, 'Claude Managed Agents' 프리뷰 발표
 - 후보 `4763bfe7d1fa` · 원문 [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/) · 발표 2026-12-11 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 674자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2600/806 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2600/806 · $0.0000
 - 수정 필요 사항: 자동 점검 항목 없음
 
 <details><summary>초안 본문 보기</summary>
@@ -105,100 +72,9 @@
 
 </details>
 
-### ✅ 구글 드라이브 HTML 파일을 구글 사이트 도구에서 바로 편집
-- 후보 `f8d186a3ef05` · 원문 [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html) · 발표 2026-12-10 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 675자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2564/701 · $0.0000
-- 수정 필요 사항: 자동 점검 항목 없음
-
-<details><summary>초안 본문 보기</summary>
-
-**구글 드라이브 HTML 파일을 구글 사이트 도구에서 바로 편집**
-
-**핵심 요약** 구글 드라이브에 저장된 HTML 파일을 구글 사이트 도구로 열어 웹사이트 초안으로 바로 변환하고 편집할 수 있는 기능이 추가되었습니다.
-
-**무엇이 달라졌나** (공식 발표로 확인된 사실)
-- 구글 드라이브의 HTML 파일을 구글 사이트 도구에서 직접 열어 편집할 수 있는 기능이 제공됩니다. `E0,E4`
-- 사용자는 HTML 파일을 열고 'Google 사이트 도구로 편집(Edit with Google Sites)'을 선택하거나 우클릭 메뉴를 통해 해당 기능을 실행할 수 있습니다. `E5,E8`
-- 변환된 파일은 새로운 비공개 사이트 초안으로 생성되며, 사용자는 이를 편집하고 게시하거나 공유할 수 있습니다. `E0,E9`
-- 구글 사이트 도구 사용 권한이 활성화되어 있고 사이트 생성 및 편집이 허용된 사용자만 이 기능을 사용할 수 있습니다. `E6`
-- 해당 기능은 모든 구글 워크스페이스 고객, 워크스페이스 개인 구독자, 개인 구글 계정 사용자에게 제공됩니다. `E10`
-
-**왜 중요한가** (AI마중의 해석) 기존 드라이브 내 HTML 파일을 별도의 복잡한 절차 없이 구글 사이트 도구의 편집 환경으로 즉시 가져와 웹 콘텐츠로 활용할 수 있게 되었습니다.
-
-웹사이트 제작 시 HTML 파일을 초기화하여 초안 형태로 간편하게 변환할 수 있어, 제작 작업의 효율성이 높아질 것으로 예상됩니다.
-
-**독자가 확인할 사항**
-- 사용자의 조직이나 계정 설정에서 구글 사이트 도구 사용 권한이 부여되어 있는지 확인해야 합니다.
-- 생성된 사이트는 조직 내 기존 구글 사이트 도구 및 구글 드라이브 정책을 따릅니다.
-
-**아직 확인되지 않은 부분**
-- 근거에는 한국을 포함한 특정 국가별 서비스 제공 여부가 명시되어 있지 않습니다.
-
-</details>
-
-### ✅ 구글 드라이브에서 HTML 파일 미리보기 지원
-- 후보 `aafa1e009d4c` · 원문 [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) · 발표 2026-12-10 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 585자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2569/641 · $0.0000
-- 수정 필요 사항: 자동 점검 항목 없음
-
-<details><summary>초안 본문 보기</summary>
-
-**구글 드라이브에서 HTML 파일 미리보기 지원**
-
-**핵심 요약** 구글 드라이브 웹상에서 HTML 파일을 코드 형태가 아닌 렌더링된 대화형 화면으로 직접 미리 볼 수 있게 되었습니다.
-
-**무엇이 달라졌나** (공식 발표로 확인된 사실)
-- 구글 드라이브에서 HTML(.html) 파일을 직접 미리 볼 수 있는 기능이 추가되었습니다. `E0,E4`
-- 기존에는 원시 코드 형태로 표시되던 HTML 파일이 이제 웹 드라이브 미리보기 창에서 렌더링된 대화형 버전으로 표시됩니다. `E5`
-- HTML 파일은 안전하게 격리된 환경에서 미리보기로 표시되며, 드라이브의 기존 공유 및 접근 제어 설정을 그대로 적용받습니다. `E7,E8`
-- 해당 기능은 모든 구글 워크스페이스 고객과 개인용 구글 계정 사용자에게 제공됩니다. `E10`
-
-**왜 중요한가** (AI마중의 해석) 제미나이와 같은 AI 도구 사용이 늘어남에 따라 데이터, 프레젠테이션, 논리 구조가 하나의 파일에 포함된 대화형 대시보드나 프로토타입 같은 자체 포함형 HTML 파일의 활용도가 높아졌기 때문입니다.
-
-사용자는 HTML 파일을 내려받지 않고도 드라이브 내에서 AI가 생성한 결과물을 직접 열람하고, 공유하거나 의견을 나누는 작업을 효율적으로 수행할 수 있습니다.
-
-**독자가 확인할 사항**
-- 구글 워크스페이스 고객 및 개인용 구글 계정 사용자는 별도의 설정 없이 드라이브에서 HTML 파일을 열어 바로 미리보기를 확인할 수 있습니다.
-
-**아직 확인되지 않은 부분**
-- 해당 기능의 구체적인 한국 지역 제공 여부는 근거에 명시되어 있지 않습니다.
-
-</details>
-
-### ✅ 구글, Gemini 앱에 맞춤형 기능 제공하는 플러그인 도입
-- 후보 `47efa10d2a0d` · 원문 [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html) · 발표 2026-12-10 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 632자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2546/676 · $0.0000
-- 수정 필요 사항: 자동 점검 항목 없음
-
-<details><summary>초안 본문 보기</summary>
-
-**구글, Gemini 앱에 맞춤형 기능 제공하는 플러그인 도입**
-
-**핵심 요약** 구글이 Gemini 앱에서 비즈니스, 여행 등 관심사에 맞춰 앱과 기능을 연결하고 관리할 수 있는 플러그인 기능을 선보였습니다.
-
-**무엇이 달라졌나** (공식 발표로 확인된 사실)
-- Gemini 앱에 연결된 앱과 기술을 묶어 맞춤형 채팅 경험을 제공하는 플러그인 기능이 도입되었습니다. `E0,E4,E5`
-- 사용자는 설치한 플러그인을 대화창에서 @ 언급 기능을 통해 직접 호출하여 사용할 수 있습니다. `E5`
-- 현재 18세 이상 사용자를 대상으로 3가지 초기 플러그인이 제공되며, 여행 계획 및 예약 플러그인은 목적지 탐색부터 항공편·숙박 검색, 일정 관리, 가격 알림 등의 기능을 포함합니다. `E6,E7`
-- 해당 기능은 학생, 교사, 전문가 등이 학습 일정 관리, 수업 계획, 프로젝트 기획 등을 효율화할 수 있도록 지원합니다. `E3,E8`
-
-**왜 중요한가** (AI마중의 해석) 이번 업데이트는 사용자가 Gemini 앱 내에서 필요한 외부 앱과 기능을 직접 결합해 활용함으로써 개인별 맞춤형 업무 환경을 구성할 수 있도록 돕는 데 목적이 있습니다.
-
-사용자는 직접 필요한 플러그인을 설치하고 관리할 수 있으며, 기존보다 세분화된 대화형 보조 기능을 활용할 수 있게 됩니다.
-
-**독자가 확인할 사항**
-- 사용자가 만 18세 이상이어야 하며, 모든 구글 워크스페이스 고객, 워크스페이스 개인 구독자, 개인 구글 계정 사용자에게 제공됩니다.
-- 플러그인 기능은 사용자가 직접 설정에서 활성화해야 이용할 수 있습니다.
-
-**아직 확인되지 않은 부분**
-- 대한민국 내 서비스 제공 여부
-- 플러그인 기능 사용을 위한 추가 요금 발생 여부
-
-</details>
-
 ### ✅ 앤스로픽, AI 시대 보안 강화 위한 방어 전략 발표
 - 후보 `d44f0834d8ab` · 원문 [Claude (claude.com articles)](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition) · 발표 2026-12-11 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 569자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2659/698 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2659/698 · $0.0000
 - 수정 필요 사항: 자동 점검 항목 없음
 
 <details><summary>초안 본문 보기</summary>
@@ -225,7 +101,7 @@
 
 </details>
 
-## 보류 (345)
+## 보류 (344)
 
 - **Verizon and Samsung Launch Sites With Next-Generation vRAN** (Samsung Newsroom, 2026-12-10) — 근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
 - **Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth** (Samsung Newsroom, 2026-12-09) — 근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
@@ -249,27 +125,27 @@
 - AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay (AWS Machine Learning Blog, 2026-12-09) — 2026-12-10 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Programmatic tool calling in GitHub Copilot (GitHub Changelog, 2026-12-10) — 2026-12-11 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Image generation in GitHub Copilot is generally available (GitHub Changelog, 2026-12-10) — 중복 불확실: 원문 제목이 기존 기사와 비슷함 (0.50)
+- Edit HTML files from Google Drive in Google Sites (Google Workspace Updates, 2026-12-10) — 2026-12-11 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
+- Preview HTML files natively in Google Drive (Google Workspace Updates, 2026-12-10) — 2026-12-11 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
+- Get more out of the Gemini app with new plugins (Google Workspace Updates, 2026-12-10) — 2026-12-11 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Develop NVIDIA OptiX Applications Faster with MockOptix (NVIDIA Technical Blog, 2026-12-10) — 2026-12-11 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기 (NAVER D2, 2026-12-10) — 2026-12-03 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - 자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기 (Kakao Tech, 2026-12-10) — 2026-12-11 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
-- 미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·PARTNERSHIP·REGULATION)
-- 베트남, 2027년까지 지붕형 태양광 5.63GW 보급 추진 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
-- 정부, 국가직무능력표준 개발에 AI 활용 추진…전문가가 검토·승인 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
-- [12월11일] "2028년이면 인간 최고 전문가 능가"...구체화하는 초지능의 시간표 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 "우리가 돌아왔다" (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·SECURITY)
-- 메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·AVAILABILITY)
-- 앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 미국, 중국산 AI 모델 다운로드 시 신원 확인 의무화 추진 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·SECURITY·MODEL_MENTION)
-- 앤트로픽 "개별 AI가 합리적이어도 집단은 실패"...협업 관리 체계 필요 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임..."무모한 경쟁" (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 대우건설, 모듈러 데이터센터 사업으로 보폭 확장 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·INFRA)
-- 엔스케일, 앤트로픽 데이터센터 건설 잠정 중단...엔비디아 신용보증 지연 (AI타임스, 2026-12-11) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
-- … 외 307건 (run.json)
+- 영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다” (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·MODEL_MENTION)
+- 텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
+- 미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·MODEL_MENTION)
+- 무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
+- 영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·REGULATION)
+- MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
+- GPT-6.2, 분자 구조 분석서 전문가 수준…프로그램도 직접 개발 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH·MODEL_MENTION)
+- 미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION·PRODUCT_LAUNCH)
+- 미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
+- 머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설 (AI타임스, 2026-12-12) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)
+- … 외 306건 (run.json)
 
-## 제외 (247)
+## 제외 (249)
 
-- 가치 낮음 247건: Investing in San Francisco · Honoring human rights defenders · Additional privacy information for Australian user · Reconstructing molecular structures with AI · OpenAI and Moonshot partner to introduce earlier i · How Mazda and OpenAI are rethinking automotive des · Easing power grid congestion · Accurate, robust transcription for real-world audi …
+- 가치 낮음 249건: Investing in San Francisco · Honoring human rights defenders · Additional privacy information for Australian user · Reconstructing molecular structures with AI · OpenAI and Moonshot partner to introduce earlier i · How Mazda and OpenAI are rethinking automotive des · Easing power grid congestion · Accurate, robust transcription for real-world audi …
 
 ## 소스 상태 (정상 20, 그중 기간 안 새 글 0건 3 · 경고 8 · 저하 3 · 실패 0 · 비활성 9)
 
@@ -291,15 +167,15 @@
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 23건 · 원고 작성 5건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 3건 · 원고 작성 0건
 - 지난 실행에서 넘어온 일: 근거 확인 60건 · 원고 작성 0건
 - 남은 일 (다음 실행으로 이월): 근거 확인 대기 **60**건 · 원고 작성 대기 **0**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
 - 수집 범위가 기간 전체를 덮지 못한 소스 5곳 (놓쳤을 수 있음):
   - Claude (claude.com articles): 피드의 가장 오래된 항목(2026-12-11)이 시작일(2026-12-09)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - AI타임스: 피드의 가장 오래된 항목(2026-12-10)이 시작일(2026-12-09)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - AI타임스: 피드의 가장 오래된 항목(2026-12-11)이 시작일(2026-12-09)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
   - 지디넷코리아: 피드의 가장 오래된 항목(2026-12-11)이 시작일(2026-12-09)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
   - 전자신문: 피드의 가장 오래된 항목(2026-12-11)이 시작일(2026-12-09)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - arXiv cs.AI (신규 논문): 피드의 가장 오래된 항목(2026-12-11)이 시작일(2026-12-09)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - arXiv cs.AI (신규 논문): 피드의 가장 오래된 항목(2026-12-12)이 시작일(2026-12-09)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
 
 ## 선정 진단 (Selection Diagnostics)
 
@@ -315,14 +191,11 @@
 - 10 · 소식 · PRODUCT_LAUNCH·PRICING — Introducing usage-based pricing for Amazon SageMaker AI bid… → **HOLD**
 - 10 · 소식 · PRICING·SECURITY_MENTION·API_PLATFORM — Run agents securely and efficiently with the next generatio… → **HOLD**
 
-**근거 확인 명단 23건** (원문 요청 상한 40, 최종 추천 상한 0)
+**근거 확인 명단 20건** (원문 요청 상한 40, 최종 추천 상한 0)
 - Verizon and Samsung Launch Sites With Next-Generation vRAN — 원문 TIMEOUT · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
 - Samsung Electronics To Acquire Modexus Solutions, Expanding… — 원문 TIMEOUT · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
 - Introducing Claude Managed Agents for Amazon Bedrock (previ… — 원문 OK · 확인 사실 10 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - Samsung Advances AI RAN in Korea on the Road to 6G — 원문 SKIPPED_HOST_BLOCKED · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
-- Edit HTML files from Google Drive in Google Sites — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
-- Preview HTML files natively in Google Drive — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
-- Get more out of the Gemini app with new plugins — 원문 OK · 확인 사실 8 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - Giving defenders the advantage in the AI transition — 원문 OK · 확인 사실 10 · SUFFICIENT_STANDARD · 깊이 STANDARD → **PUBLISH**
 - Introducing GPT‑6.3 Astra — 원문 OK · 확인 사실 12 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - How much water and electricity does AI use? — 원문 OK · 확인 사실 9 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
@@ -348,13 +221,13 @@
 **DEEP 판단**
 - Introducing Claude Managed Agents for Amazon Bedrock (previ… → STANDARD (DEEP 아님: 중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
 
-**보류 이유 (345건)**: 언론 보도 260 · N-N-N DAILY에서 이미 추천함 65 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 15 · 근거 부족 3 · 중복 불확실: 기존 기사와 같은 제품 1 · 중복 불확실: 원문 제목이 기존 기사와 비슷함 1
+**보류 이유 (344건)**: 언론 보도 256 · N-N-N DAILY에서 이미 추천함 68 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 15 · 근거 부족 3 · 중복 불확실: 기존 기사와 같은 제품 1 · 중복 불확실: 원문 제목이 기존 기사와 비슷함 1
 
 ## 비용
 
-원고 생성 gemini (gemini-3.1-flash-lite) · 호출 5/12 · 입력 12938 · 출력 3522 토큰 · 예상 비용 $0.0000 / 상한 $0.5
+원고 생성 gemini (gemini-3.1-flash-lite) · 호출 0/12 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-12-12T03:15:21.010Z → 2026-12-12T03:19:02.329Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-12-12T11:49:59.279Z → 2026-12-12T11:52:03.662Z · 상세: run.json, candidates/*.json</sub>
 
 ## 편집 승인 대기 원고
 
