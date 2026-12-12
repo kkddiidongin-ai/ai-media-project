@@ -1,0 +1,230 @@
+{
+  "candidateId": "4763bfe7d1fa",
+  "date": "2026-12-12",
+  "status": "draft_for_editor_review",
+  "title": "Amazon Bedrock, 'Claude Managed Agents' 프리뷰 발표",
+  "source": {
+    "name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+    "publishedAt": "2026-12-11T16:12:47.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "PASS",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 10,
+    "checkedAt": "2026-12-12T03:17:25.582Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk t"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Introducing Claude Managed Agents for Amazon Bedrock (preview) | Artificial Intelligence"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Introducing Claude Managed Agents for Amazon Bedrock (preview)"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock ."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Claude Managed Agents for Amazon Bedrock provides that loop and infrastructure as a managed service on AWS, with tools running in an environment you control, and with the AWS controls and services you already use."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "In this post, we explain what an agent is, show how Claude Managed Agents for Amazon Bedrock works and walk through setting up your first agent."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Now, with Claude Managed Agents for Amazon Bedrock, AWS operates the service and processes the data."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "How Claude Managed Agents for Amazon Bedrock works"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Claude Managed Agents for Amazon Bedrock runs in two places, which match the two zones in Figure 2."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Figure 2: Architecture of Claude Managed Agents for Amazon Bedrock"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "You can also run the tool runner yourself, on any compute that can run its container image or binary, such as Amazon Elastic Compute Cloud (Amazon EC2) , Amazon Elastic Container Service (Amazon ECS) , Amazon Elastic Kubernetes Service (Amazon EKS) , AWS Lambda MicroVMs , or y…"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Claude Managed Agents for Amazon Bedrock supports three kinds of tools: built-in tools, custom tools, and Model Context Protocol (MCP) tools."
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Claude Managed Agents for Amazon Bedrock runs the agent loop for Claude models as a managed service, with tools in your environment and access through AWS IAM."
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "Amazon Bedrock, 'Claude Managed Agents' 프리뷰 발표",
+    "summary": "AWS가 2026년 12월 1일 Anthropic의 Claude 모델을 위한 관리형 에이전트 서비스를 프리뷰로 공개했습니다.",
+    "category": "AI_AGENT",
+    "topics": [
+      "amazon",
+      "anthropic",
+      "claude",
+      "ai-agent"
+    ],
+    "companies": [
+      "Amazon Web Services",
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Managed Agents for Amazon Bedrock",
+      "Amazon Elastic Compute Cloud",
+      "Amazon Elastic Container Service",
+      "Amazon Elastic Kubernetes Service",
+      "AWS Lambda MicroVMs",
+      "AgentCore Gateway"
+    ],
+    "facts": [
+      {
+        "text": "AWS는 Claude 모델을 위한 에이전트 루프와 인프라를 관리형 서비스로 제공하는 'Claude Managed Agents for Amazon Bedrock'을 프리뷰로 출시했습니다.",
+        "evidence": [
+          "E0",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "text": "이번 서비스는 기본 도구, 사용자 지정 도구, 모델 컨텍스트 프로토콜 도구 등 세 가지 도구 유형을 지원합니다.",
+        "evidence": [
+          "E11"
+        ]
+      },
+      {
+        "text": "에이전트 루프는 AWS가 운영하며, 도구는 사용자가 제어하는 환경에서 실행하고 접근은 AWS IAM 역할을 통해 관리합니다.",
+        "evidence": [
+          "E0",
+          "E6",
+          "E12"
+        ]
+      },
+      {
+        "text": "사용자는 도구 실행기를 Amazon EC2, Amazon ECS, Amazon EKS, AWS Lambda MicroVM 등 컨테이너 이미지나 바이너리를 실행할 수 있는 컴퓨팅 자원에서 직접 운영할 수 있습니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "why": {
+      "text": "기존에는 사용자가 에이전트 루프와 인프라를 직접 구성해야 했으나, AWS가 이를 관리형 서비스로 제공함으로써 에이전트 구축 과정의 인프라 관리 부담을 줄이고 AWS 보안 및 제어 기능을 활용할 수 있게 되었습니다.",
+      "evidence": [
+        "E4",
+        "E6"
+      ]
+    },
+    "change": {
+      "text": "사용자는 기존에 사용 중인 AWS 제어 및 서비스 환경 안에서 Claude 모델 기반 에이전트를 구성하고, 도구 실행 환경을 직접 통제하면서 데이터 처리의 일관성을 확보할 수 있습니다.",
+      "evidence": [
+        "E4",
+        "E6"
+      ]
+    },
+    "checks": [
+      {
+        "text": "본 서비스는 현재 프리뷰 상태로 제공됩니다.",
+        "evidence": [
+          "E0",
+          "E3"
+        ]
+      }
+    ],
+    "unknowns": [
+      "정식 출시 일정",
+      "사용 요금 정보",
+      "한국을 포함한 서비스 제공 국가 및 지역"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "프리뷰 단계임을 명시하고, 서비스의 특징인 관리형 에이전트 루프와 도구 실행 환경의 분리 구조를 중점으로 작성함."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 674,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [],
+  "approvable": true,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2600,
+      "outputTokens": 806,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": true,
+    "generatedAt": "2026-12-12T03:17:48.163Z",
+    "evidenceHash": "73cec2c2b29f"
+  }
+}
