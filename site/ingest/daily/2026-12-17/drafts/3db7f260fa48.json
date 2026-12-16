@@ -1,0 +1,203 @@
+{
+  "candidateId": "3db7f260fa48",
+  "date": "2026-12-17",
+  "status": "draft_for_editor_review",
+  "title": "네이버, 양자내성암호로 서비스 보안 체계 전환",
+  "source": {
+    "name": "NAVER D2",
+    "url": "https://d2.naver.com/helloworld/8385956",
+    "title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
+    "publishedAt": "2026-12-15T07:49:16.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "LIMITED",
+    "sentences": 10,
+    "bodySentences": 9,
+    "distinctFacts": 6,
+    "checkedAt": "2026-12-16T19:56:08.119Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "2026년 12월 초 미국 정부와 빅테크가 지금의 공개키 암호를 대체할 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 서두르자는 발표를 잇달아 냈습니다. AI 기업들은 인터넷에서 사용되는 일부 암호의 수학적 약점을 발견해 미국 정부에 알렸다고 밝히기도 했습니다. 약점의 정체는 아직 밝혀지지 않았지만 결론은 같습니다. 양자내성암호로의 전환을 서둘러야 한다는 것입니다. 네이버는 이 발표들보다 열 달 넘게 앞선 2026년 1월부터 주요 서비스의 HTTPS 연결에 양자내성암호 키 교환을 적용해 운영하고 있"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "• • • • • • • • • • • • • 선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정 • •"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "글쓴이 공진호 | NAVER CLOUD 소개 네이버 전체 서비스의 관문으로 대규모 트래픽 처리와 DDoS/WAF 방어를 수행하는 Edge Platform인 nFront를 직접 만들고 운영합니다."
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "글쓴이 김해랑 | NAVER CLOUD 소개 네이버의 L7 엣지 인프라를 개발하고 운영하며 대규모 트래픽 처리 문제를 다룹니다."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "글쓴이 이영광 | NAVER CLOUD 소개 TEAM NAVER의 Edge Platform을 개발하고 운영하고 있으며, 자동화와 데이터에 관심이 있습니다."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "글쓴이 김영기 | NAVER CLOUD 소개 네이버 전체 서비스의 트래픽이 지나는 Edge Platform, nFront 를 개발하고 운영합니다."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "DDoS 방어 기능과 WAF 를 개발하고, 전체 트래픽 로그를 실시간으로 분석해 공격과 장애를 찾아내는 시스템을 함께 맡고 있습니다."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "글쓴이 김동현 | NAVER CLOUD 소개 TEAM NAVER 의 Hyper 규모의 트래픽을 처리하는 Edge Platform 을 개발하고 운영중인 EdgeOps 엔지니어입니다."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "글쓴이 장동원 | NAVER CLOUD 소개 대규모 트래픽과 사이버 공격, 그리고 자전거에 관심이 많은 엔지니어입니다. nFront와 YESSL 플랫폼을 통해 TEAM NAVER 전체의 SSL/TLS를 책임지고 있습니다."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "글쓴이 최민기 | NAVER CLOUD 소개 TEAM NAVER 의 Edge Platform, nFront 를 개발하고 운영하는 엔지니어입니다."
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "네이버, 양자내성암호로 서비스 보안 체계 전환",
+    "summary": "네이버가 2026년 1월부터 주요 서비스의 HTTPS 연결에 양자내성암호를 적용해 운영하고 있습니다.",
+    "category": "SECURITY",
+    "topics": [
+      "ai-security"
+    ],
+    "companies": [
+      "네이버",
+      "네이버 클라우드"
+    ],
+    "products": [
+      "nFront",
+      "YESSL"
+    ],
+    "facts": [
+      {
+        "text": "네이버는 2026년 1월부터 주요 서비스의 HTTPS 연결에 기존의 공개키 암호 대신 양자내성암호 키 교환 방식을 도입해 운영하고 있습니다.",
+        "evidence": [
+          "E0",
+          "E1"
+        ]
+      },
+      {
+        "text": "네이버의 엣지 플랫폼인 nFront는 대규모 트래픽 처리와 함께 DDoS 및 WAF 방어 기능을 수행합니다.",
+        "evidence": [
+          "E2",
+          "E6"
+        ]
+      },
+      {
+        "text": "TEAM NAVER는 YESSL 플랫폼을 통해 전체 SSL/TLS 보안 체계를 관리하고 있습니다.",
+        "evidence": [
+          "E8"
+        ]
+      }
+    ],
+    "why": {
+      "text": "미국 정부와 빅테크 기업들이 현재 사용하는 공개키 암호의 수학적 약점을 지적하며 양자내성암호로의 전환을 촉구하는 가운데, 네이버는 이에 앞서 선제적인 기술 대응을 수행하고 있습니다.",
+      "evidence": [
+        "E0"
+      ]
+    },
+    "change": {
+      "text": "독자가 사용하는 네이버 주요 서비스의 HTTPS 연결은 현재 양자내성암호 키 교환이 적용된 환경에서 처리되고 있습니다.",
+      "evidence": [
+        "E0"
+      ]
+    },
+    "checks": [
+      {
+        "text": "본 기술은 네이버의 주요 서비스에 한하여 적용되고 있습니다.",
+        "evidence": [
+          "E0"
+        ]
+      }
+    ],
+    "unknowns": [
+      "양자내성암호 적용 대상인 '주요 서비스'의 구체적인 목록",
+      "해당 기술이 적용된 암호의 정확한 알고리즘 명칭",
+      "일반 사용자가 설정을 변경해야 하는지 여부"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "네이버가 2026년 12월 15일 공개한 NAVER D2 기술 블로그 내용을 바탕으로 작성했습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "FAIL",
+    "checks": {
+      "FACT": {
+        "result": "FAIL",
+        "issues": [
+          "근거에 없는 날짜 '2026년 1월' (summary)",
+          "근거에 없는 지역 '미국' (why)"
+        ]
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 454,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [
+    "[FACT/FAIL] 근거에 없는 날짜 '2026년 1월' (summary)",
+    "[FACT/FAIL] 근거에 없는 지역 '미국' (why)"
+  ],
+  "approvable": false,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2679,
+      "outputTokens": 646,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-16T19:57:54.788Z",
+    "evidenceHash": "3cdf70b073b9"
+  }
+}

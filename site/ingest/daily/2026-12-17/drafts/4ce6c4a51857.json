@@ -1,0 +1,218 @@
+{
+  "candidateId": "4ce6c4a51857",
+  "date": "2026-12-17",
+  "status": "draft_for_editor_review",
+  "title": "GitHub, REST API로 코드 스캔 알림을 Agentic Autofix에 할당 기능 추가",
+  "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+    "title": "Assign code scanning alerts to agentic autofix via REST API",
+    "publishedAt": "2026-12-16T19:42:21.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "LIMITED",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 9,
+    "checkedAt": "2026-12-16T19:56:09.317Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub Bl"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Assign code scanning alerts to agentic autofix via REST API - GitHub Changelog • • • • • • • • • • • • • Back to changelog"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Improvement December 16, 2026 • 1 minute read"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Assign code scanning alerts to agentic autofix via REST API"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "This lets you automate the same workflow as selecting alerts and assigning them to Copilot in the alert list."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Check out our code scanning docs to learn how to send code scanning alerts to agentic autofix."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Agentic autofix is available to GitHub Code Security and GitHub Advanced Security customers on GitHub Enterprise Cloud, including GitHub Enterprise Cloud with data residency."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "It is not available for GitHub Enterprise Server."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Manage custom pattern dry runs via REST API"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Secret scanning for GitHub Actions workflow logs is generally available"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Repository code coverage view is now in public preview"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "CodeQL 2.27.5/6 improves precision and updates bundled JDK"
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "GitHub, REST API로 코드 스캔 알림을 Agentic Autofix에 할당 기능 추가",
+    "summary": "GitHub REST API를 사용하여 동일한 저장소 내 코드 스캔 알림을 Agentic Autofix 세션으로 할당할 수 있게 되었습니다.",
+    "category": "AI_CODING",
+    "topics": [
+      "ai-coding",
+      "ai-agent",
+      "ai-security"
+    ],
+    "companies": [
+      "GitHub"
+    ],
+    "products": [
+      "GitHub Code Security",
+      "GitHub Advanced Security",
+      "GitHub Enterprise Cloud",
+      "GitHub Enterprise Server",
+      "GitHub REST API",
+      "Agentic Autofix",
+      "CodeQL"
+    ],
+    "facts": [
+      {
+        "text": "GitHub REST API를 통해 동일한 저장소의 코드 스캔 알림을 한 번에 최대 25개까지 Agentic Autofix 세션으로 할당할 수 있습니다.",
+        "evidence": [
+          "E0",
+          "E4"
+        ]
+      },
+      {
+        "text": "이번 업데이트로 알림 목록에서 경고를 선택해 Copilot에 할당하던 기존 워크플로우를 자동화할 수 있게 되었습니다.",
+        "evidence": [
+          "E5"
+        ]
+      }
+    ],
+    "why": {
+      "text": "개발자가 수동으로 개별 경고를 할당하던 과정을 API를 통해 자동화함으로써 대규모 코드베이스 보안 관리의 효율성을 높일 수 있습니다.",
+      "evidence": [
+        "E0",
+        "E5"
+      ]
+    },
+    "change": {
+      "text": "기존에 알림 목록에서 수동으로 선택하던 작업을 코드나 외부 툴을 통해 API로 처리할 수 있어, 개발 환경의 자동화 수준을 높일 수 있습니다.",
+      "evidence": [
+        "E4",
+        "E5"
+      ]
+    },
+    "checks": [
+      {
+        "text": "Agentic Autofix는 GitHub Enterprise Cloud를 사용하는 GitHub Code Security 및 GitHub Advanced Security 고객에게 제공됩니다.",
+        "evidence": [
+          "E7"
+        ]
+      },
+      {
+        "text": "GitHub Enterprise Server 환경에서는 사용할 수 없습니다.",
+        "evidence": [
+          "E8"
+        ]
+      }
+    ],
+    "unknowns": [
+      "해당 기능의 구체적인 요금 체계는 근거에 명시되지 않았습니다.",
+      "한국 내 상세 서비스 제공 범위나 제한 사항은 근거에 언급되지 않았습니다."
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "근거에 2026년 12월 16일 자 Changelog 내용이 포함되어 있습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 535,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [],
+  "approvable": true,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2520,
+      "outputTokens": 586,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-16T19:58:31.126Z",
+    "evidenceHash": "d153967879a1"
+  }
+}
