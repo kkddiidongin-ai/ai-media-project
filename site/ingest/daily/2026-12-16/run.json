@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "mode": "draft",
-  "startedAt": "2026-12-15T16:00:52.551Z",
+  "startedAt": "2026-12-16T04:44:50.689Z",
   "status": "INCOMPLETE",
   "limits": {
     "windowDays": 3,
@@ -34,11 +34,11 @@
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 1467,
-      "matched": 1467,
-      "found": 1467,
-      "inWindow": 8,
-      "kept": 8,
+      "parsed": 1470,
+      "matched": 1470,
+      "found": 1470,
+      "inWindow": 11,
+      "kept": 11,
       "since": "2026-12-13",
       "coverage": {
         "complete": true
@@ -54,17 +54,17 @@
       "id": "anthropic",
       "name": "Anthropic",
       "status": "success",
-      "requests": 10,
+      "requests": 12,
       "http": {
         "status": 200,
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 627,
-      "matched": 286,
-      "found": 9,
-      "inWindow": 0,
-      "kept": 0,
+      "parsed": 636,
+      "matched": 288,
+      "found": 11,
+      "inWindow": 2,
+      "kept": 2,
       "since": "2026-12-13",
       "coverage": {
         "complete": true
@@ -94,12 +94,11 @@
       ],
       "health": "WARNING",
       "healthReasons": [
-        "발행일을 확인하지 못한 글 9건 (후보에서 제외)",
-        "기간 안 새 글 0건 5회 연속 (마지막 수집 2026-12-11)"
+        "발행일을 확인하지 못한 글 9건 (후보에서 제외)"
       ],
       "lastOkDate": "2026-12-16",
-      "lastItemDate": "2026-12-11",
-      "zeroStreak": 5
+      "lastItemDate": "2026-12-16",
+      "zeroStreak": 0
     },
     {
       "id": "anthropic-launch",
@@ -140,69 +139,15 @@
       "id": "claude-blog",
       "name": "Claude (claude.com articles)",
       "status": "success",
-      "requests": 1,
+      "requests": 4,
       "http": {
         "status": 200,
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 306,
-      "matched": 10,
-      "found": 0,
-      "inWindow": 0,
-      "kept": 0,
-      "since": "2026-12-13",
-      "coverage": {
-        "complete": true
-      },
-      "undated": 0,
-      "health": "OK",
-      "healthReasons": [],
-      "healthNote": "NO_NEW",
-      "lastOkDate": "2026-12-16",
-      "lastItemDate": "2026-12-15",
-      "zeroStreak": 1
-    },
-    {
-      "id": "google-deepmind",
-      "name": "Google DeepMind",
-      "status": "success",
-      "requests": 1,
-      "http": {
-        "status": 200,
-        "redirected": false,
-        "finalUrl": null
-      },
-      "parsed": 100,
-      "matched": 100,
-      "found": 100,
-      "inWindow": 0,
-      "kept": 0,
-      "since": "2026-12-13",
-      "coverage": {
-        "complete": true
-      },
-      "undated": 0,
-      "health": "OK",
-      "healthReasons": [],
-      "healthNote": "NO_NEW",
-      "lastOkDate": "2026-12-16",
-      "lastItemDate": "2026-12-14",
-      "zeroStreak": 2
-    },
-    {
-      "id": "google-ai",
-      "name": "Google (The Keyword · AI)",
-      "status": "success",
-      "requests": 3,
-      "http": {
-        "status": 200,
-        "redirected": false,
-        "finalUrl": null
-      },
-      "parsed": 12007,
-      "matched": 1719,
-      "found": 2,
+      "parsed": 315,
+      "matched": 13,
+      "found": 3,
       "inWindow": 2,
       "kept": 2,
       "since": "2026-12-13",
@@ -217,8 +162,8 @@
       "zeroStreak": 0
     },
     {
-      "id": "microsoft",
-      "name": "Microsoft (Official Blog)",
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
       "status": "success",
       "requests": 1,
       "http": {
@@ -226,9 +171,57 @@
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 10,
-      "matched": 10,
-      "found": 10,
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 3,
+      "kept": 3,
+      "since": "2026-12-13",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-16",
+      "lastItemDate": "2026-12-16",
+      "zeroStreak": 0
+    },
+    {
+      "id": "google-ai",
+      "name": "Google (The Keyword · AI)",
+      "status": "success",
+      "requests": 9,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 12014,
+      "matched": 1725,
+      "found": 8,
+      "inWindow": 8,
+      "kept": 8,
+      "since": "2026-12-13",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-16",
+      "lastItemDate": "2026-12-16",
+      "zeroStreak": 0
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft (Official Blog)",
+      "status": "failed",
+      "requests": 0,
+      "http": {},
+      "parsed": null,
+      "matched": null,
+      "found": 0,
       "inWindow": 0,
       "kept": 0,
       "since": "2026-12-13",
@@ -236,13 +229,16 @@
         "complete": true
       },
       "undated": 0,
-      "health": "WARNING",
+      "errors": [
+        "The operation was aborted due to timeout"
+      ],
+      "health": "FAILED",
       "healthReasons": [
-        "기간 안 새 글 0건 5회 연속 (마지막 수집 2026-12-11)"
+        "요청 실패 (failed)"
       ],
       "lastOkDate": "2026-12-16",
       "lastItemDate": "2026-12-11",
-      "zeroStreak": 5
+      "zeroStreak": 0
     },
     {
       "id": "meta",
@@ -311,8 +307,8 @@
       "parsed": 10,
       "matched": 10,
       "found": 10,
-      "inWindow": 0,
-      "kept": 0,
+      "inWindow": 1,
+      "kept": 1,
       "since": "2026-12-13",
       "coverage": {
         "complete": true
@@ -323,8 +319,8 @@
         "리다이렉트 → https://blog.github.com/feed/"
       ],
       "lastOkDate": "2026-12-16",
-      "lastItemDate": "2026-12-12",
-      "zeroStreak": 4
+      "lastItemDate": "2026-12-16",
+      "zeroStreak": 0
     },
     {
       "id": "huggingface",
@@ -336,11 +332,11 @@
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 938,
-      "matched": 938,
-      "found": 938,
-      "inWindow": 3,
-      "kept": 3,
+      "parsed": 939,
+      "matched": 939,
+      "found": 939,
+      "inWindow": 5,
+      "kept": 5,
       "since": "2026-12-13",
       "coverage": {
         "complete": true
@@ -393,8 +389,8 @@
       "parsed": 20,
       "matched": 20,
       "found": 20,
-      "inWindow": 2,
-      "kept": 2,
+      "inWindow": 8,
+      "kept": 8,
       "since": "2026-12-13",
       "coverage": {
         "complete": true
@@ -447,8 +443,8 @@
       "parsed": 20,
       "matched": 20,
       "found": 20,
-      "inWindow": 7,
-      "kept": 7,
+      "inWindow": 8,
+      "kept": 8,
       "since": "2026-12-13",
       "coverage": {
         "complete": true
@@ -475,8 +471,8 @@
       "parsed": 150,
       "matched": 150,
       "found": 150,
-      "inWindow": 0,
-      "kept": 0,
+      "inWindow": 1,
+      "kept": 1,
       "since": "2026-12-13",
       "coverage": {
         "complete": true
@@ -484,10 +480,9 @@
       "undated": 0,
       "health": "OK",
       "healthReasons": [],
-      "healthNote": "NO_NEW",
       "lastOkDate": "2026-12-16",
-      "lastItemDate": "2026-12-14",
-      "zeroStreak": 2
+      "lastItemDate": "2026-12-16",
+      "zeroStreak": 0
     },
     {
       "id": "microsoft-365",
@@ -757,8 +752,8 @@
       "parsed": 100,
       "matched": 100,
       "found": 100,
-      "inWindow": 0,
-      "kept": 0,
+      "inWindow": 1,
+      "kept": 1,
       "since": "2026-12-13",
       "coverage": {
         "complete": true
@@ -766,10 +761,9 @@
       "undated": 0,
       "health": "OK",
       "healthReasons": [],
-      "healthNote": "NO_NEW",
       "lastOkDate": "2026-12-16",
-      "lastItemDate": "2026-12-14",
-      "zeroStreak": 2
+      "lastItemDate": "2026-12-16",
+      "zeroStreak": 0
     },
     {
       "id": "microsoft-research",
@@ -836,8 +830,8 @@
       "parsed": 100,
       "matched": 100,
       "found": 100,
-      "inWindow": 3,
-      "kept": 3,
+      "inWindow": 4,
+      "kept": 4,
       "since": "2026-12-13",
       "coverage": {
         "complete": true
@@ -921,8 +915,8 @@
       "since": "2026-12-13",
       "coverage": {
         "complete": false,
-        "reason": "피드의 가장 오래된 항목(2026-12-14)이 시작일(2026-12-13)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
-        "oldest": "2026-12-14"
+        "reason": "피드의 가장 오래된 항목(2026-12-15)이 시작일(2026-12-13)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-15"
       },
       "undated": 0,
       "health": "OK",
@@ -944,13 +938,13 @@
       "parsed": 30,
       "matched": 30,
       "found": 30,
-      "inWindow": 16,
-      "kept": 16,
+      "inWindow": 17,
+      "kept": 17,
       "since": "2026-12-13",
       "coverage": {
         "complete": false,
-        "reason": "피드의 가장 오래된 항목(2026-12-15)이 시작일(2026-12-13)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
-        "oldest": "2026-12-15"
+        "reason": "피드의 가장 오래된 항목(2026-12-16)이 시작일(2026-12-13)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-16"
       },
       "undated": 0,
       "health": "OK",
@@ -972,8 +966,8 @@
       "parsed": 30,
       "matched": 30,
       "found": 30,
-      "inWindow": 12,
-      "kept": 12,
+      "inWindow": 14,
+      "kept": 14,
       "since": "2026-12-13",
       "coverage": {
         "complete": false,
@@ -1018,28 +1012,28 @@
   ],
   "sourceHealth": {
     "OK": 19,
-    "WARNING": 8,
+    "WARNING": 7,
     "DEGRADED": 4,
-    "FAILED": 0,
+    "FAILED": 1,
     "SKIPPED": 9
   },
   "counts": {
-    "collected": 863,
+    "collected": 895,
     "carriedFromQueue": 60,
-    "NEW": 918,
+    "NEW": 947,
     "UPDATE_EXISTING": 0,
-    "DUPLICATE": 1,
+    "DUPLICATE": 4,
     "UNCERTAIN": 4,
-    "PUBLISH": 1,
-    "HOLD": 532,
-    "EXCLUDE": 390,
-    "shortlisted": 13,
-    "evidenceChecked": 13,
-    "drafts": 2,
+    "PUBLISH": 3,
+    "HOLD": 543,
+    "EXCLUDE": 409,
+    "shortlisted": 27,
+    "evidenceChecked": 27,
+    "drafts": 6,
     "draftQa": {
-      "PASS": 1,
+      "PASS": 3,
       "REVIEW": 0,
-      "FAIL": 1
+      "FAIL": 3
     },
     "validationFailures": 0,
     "generationSkippedOrFailed": 0
@@ -1047,13 +1041,13 @@
   "llm": {
     "provider": "gemini",
     "model": "gemini-3.1-flash-lite",
-    "calls": 2,
-    "inputTokens": 5280,
-    "outputTokens": 1390,
+    "calls": 5,
+    "inputTokens": 13172,
+    "outputTokens": 3604,
     "estimatedCostUsd": 0,
     "generation": {
-      "attempted": 2,
-      "ok": 2,
+      "attempted": 5,
+      "ok": 5,
       "failed": 0,
       "skipped": 0,
       "successRate": 1,
@@ -1068,7 +1062,7 @@
       "evidence": 60,
       "draft": 0,
       "meta": 0,
-      "retrySources": 0
+      "retrySources": 1
     },
     "carriedIn": {
       "evidence": 60,
@@ -1076,19 +1070,19 @@
     },
     "resolvedFromQueue": 0,
     "processed": {
-      "evidenceFetches": 13,
-      "drafted": 2
+      "evidenceFetches": 17,
+      "drafted": 5
     },
     "coverageGaps": [
       {
         "id": "aitimes",
         "name": "AI타임스",
-        "reason": "피드의 가장 오래된 항목(2026-12-14)이 시작일(2026-12-13)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+        "reason": "피드의 가장 오래된 항목(2026-12-15)이 시작일(2026-12-13)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
       },
       {
         "id": "zdnet-korea",
         "name": "지디넷코리아",
-        "reason": "피드의 가장 오래된 항목(2026-12-15)이 시작일(2026-12-13)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+        "reason": "피드의 가장 오래된 항목(2026-12-16)이 시작일(2026-12-13)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
       },
       {
         "id": "etnews",
@@ -1105,6 +1099,91 @@
     "queueFile": "pipeline-queue.json"
   },
   "items": [
+    {
+      "id": "3234257a61f6",
+      "title": "The judgement bubble",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "4474ad40f155",
+      "title": "Dynamic Weird Machine Programming",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 SECURITY·SECURITY_MENTION (우선순위 6)",
+        "근거 확인 통과 (확인 사실 8개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY",
+        "SECURITY_MENTION"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 8,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "b998739adf02",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 API_PLATFORM (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "API_PLATFORM"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
     {
       "id": "6276ecf02783",
       "title": "AI use is accelerating. So is the gap between companies.",
@@ -1211,46 +1290,6 @@
       "stage": "metadata"
     },
     {
-      "id": "b14c2b6f4293",
-      "title": "How teams across MIXI build software with Codex",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "OpenAI",
-      "stage": "metadata"
-    },
-    {
-      "id": "9c6dcac455d4",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "OpenAI",
-      "stage": "metadata"
-    },
-    {
       "id": "e7d1442e1656",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "source": "OpenAI",
@@ -1282,6 +1321,399 @@
         "standardWouldOmit"
       ],
       "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "9c6dcac455d4",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "b14c2b6f4293",
+      "title": "How teams across MIXI build software with Codex",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "a8710bda1c0d",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 REGULATION (우선순위 6)",
+        "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)",
+        "초안 QA FAIL: 근거에 없는 수치 '15' — \"…가지 정책 원칙을 2026년 12월 15일에 발표했습니다.\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "Anthropic",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "3c1ab42e2e54",
+      "title": "Disrupting a deceptive recruitment operation",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Anthropic",
+      "stage": "metadata"
+    },
+    {
+      "id": "9956a96ff034",
+      "title": "Making Claude Science easier to use and share",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Anthropic",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "84ec13387d6f",
+      "title": "Salesforce in Claude",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Anthropic",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "ae32fbd774cb",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "duplicate": "DUPLICATE",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "중복: 같은 날 다른 출처의 같은 발표 (Google (The Keyword · AI))"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "175c6ba53705",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "547eb3e54a83",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "duplicate": "DUPLICATE",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "중복: 같은 날 다른 출처의 같은 발표 (Google (The Keyword · AI))"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "e04ac360ed23",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 API_PLATFORM (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "API_PLATFORM"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "49283106f727",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "116f61e384ea",
+      "title": "A more helpful creative agent in Google Flow",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PREVIEW (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PREVIEW"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "4a027f04eea3",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "duplicate": "DUPLICATE",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "중복: 같은 날 다른 출처의 같은 발표 (Google DeepMind)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "c061f56dae5c",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL (우선순위 6)",
+        "근거 확인 통과 (확인 사실 9개, SUFFICIENT_STANDARD)",
+        "초안 QA FAIL: 근거에 없는 수치 '15' — \"구글이 2026년 12월 15일 공개한 Lyria 4는 음악적 이해도와 스튜디오…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "3068b48e9764",
+      "title": "Announcing the first research projects selected for REPLIQA",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
     },
     {
       "id": "aaba4e5903a3",
@@ -1357,6 +1789,59 @@
       "suggestedDepth": "SHORT"
     },
     {
+      "id": "66e7b70f0312",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "source": "GitHub Blog",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "0eed3d618a97",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL_MENTION (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION"
+      ],
+      "company": "Hugging Face",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
       "id": "ba2aeecae33d",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "source": "Hugging Face Blog",
@@ -1397,6 +1882,39 @@
       "stage": "metadata"
     },
     {
+      "id": "1c1029e3ac6a",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Hugging Face",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
       "id": "a914997cff1f",
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
       "source": "Hugging Face Blog",
@@ -1414,6 +1932,144 @@
       "typePenalty": 0,
       "signals": [],
       "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "37677f219d8a",
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-15T20:43:18.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 API_PLATFORM (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "73c23ddeead2",
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-15T19:38:01.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": 5,
+      "importance": 2,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata"
+    },
+    {
+      "id": "5d98f51fd5af",
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-15T19:22:56.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Amazon",
+      "stage": "metadata"
+    },
+    {
+      "id": "a6dff007c9ef",
+      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-15T16:39:10.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Amazon",
+      "stage": "metadata"
+    },
+    {
+      "id": "814537fb5609",
+      "title": "Harness engineering in practice: moving Deep Insight from development to production",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-15T16:34:45.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Amazon",
+      "stage": "metadata"
+    },
+    {
+      "id": "74ce1881f894",
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-15T16:32:34.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 HOW_TO — 강한 사건 신호 없음"
+      ],
+      "score": 2,
+      "importance": 1,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
       "stage": "metadata"
     },
     {
@@ -1491,6 +2147,94 @@
       "signals": [],
       "company": "xAI",
       "stage": "metadata"
+    },
+    {
+      "id": "7d3070a693a6",
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-16T02:12:13.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 AVAILABILITY·API_PLATFORM·CONSUMER (우선순위 8)",
+        "근거 확인 통과 (확인 사실 9개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY",
+        "API_PLATFORM",
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "dd2892fcdd23",
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-15T21:59:30.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "2da9cdc89c36",
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-15T21:31:11.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY (우선순위 8)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
     },
     {
       "id": "89d93e8c9fdc",
@@ -1613,73 +2357,6 @@
       "suggestedDepth": "STANDARD"
     },
     {
-      "id": "38b54824f4fe",
-      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-      "source": "GitHub Changelog",
-      "publishedAt": "2026-12-15T15:42:40.000Z",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "PUBLISH",
-      "reasons": [
-        "사건 신호 AVAILABILITY·SECURITY_MENTION (우선순위 7)",
-        "근거 확인 통과 (확인 사실 8개, SUFFICIENT_STANDARD)"
-      ],
-      "score": 7,
-      "importance": 2,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "AVAILABILITY",
-        "SECURITY_MENTION"
-      ],
-      "company": "GitHub",
-      "stage": "evidence",
-      "evidenceStatus": "OK",
-      "distinctFacts": 8,
-      "sufficiency": "SUFFICIENT_STANDARD",
-      "deepMissing": [
-        "importance",
-        "userImpact",
-        "contextNeed",
-        "standardWouldOmit"
-      ],
-      "suggestedDepth": "STANDARD"
-    },
-    {
-      "id": "0aef98838fe5",
-      "title": "GitHub Noodles is in technical preview",
-      "source": "GitHub Changelog",
-      "publishedAt": "2026-12-15T15:42:40.000Z",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "사건 신호 PREVIEW (우선순위 4)",
-        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PREVIEW"
-      ],
-      "company": "GitHub",
-      "stage": "evidence",
-      "evidenceStatus": "OK",
-      "distinctFacts": 9,
-      "sufficiency": "SUFFICIENT_STANDARD",
-      "deepMissing": [
-        "importance",
-        "userImpact",
-        "contextNeed",
-        "standardWouldOmit"
-      ],
-      "suggestedDepth": "SHORT"
-    },
-    {
       "id": "f03449fe69ae",
       "title": "New ways to build and test with Copilot in the cloud",
       "source": "GitHub Changelog",
@@ -1700,6 +2377,39 @@
         "PRODUCT_LAUNCH"
       ],
       "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "f9b2a5d8fa12",
+      "title": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-15T23:22:40.628Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
       "stage": "evidence",
       "evidenceStatus": "OK",
       "distinctFacts": 11,
@@ -1745,6 +2455,26 @@
         "standardWouldOmit"
       ],
       "suggestedDepth": null
+    },
+    {
+      "id": "5bdd54ba6886",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-12-15T20:59:02.000Z",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
     },
     {
       "id": "1337d9e9ba80",
@@ -1802,6 +2532,39 @@
       "company": "Amazon",
       "stage": "metadata",
       "carriedFrom": "2026-12-15"
+    },
+    {
+      "id": "a5cb5e940bbc",
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 API_PLATFORM (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "API_PLATFORM"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
     },
     {
       "id": "5bd7598fafbd",
@@ -1972,6 +2735,232 @@
       "typePenalty": 0,
       "signals": [],
       "company": "Kakao Tech",
+      "stage": "metadata"
+    },
+    {
+      "id": "650b705fc543",
+      "title": "서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T13:39:18.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218504",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "f8b9bdbb53ec",
+      "title": "뉴욕타임스, 구글과 AI 콘텐츠 라이선스 계약 체결",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T12:16:46.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218502",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·PARTNERSHIP·MODEL_MENTION)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PARTNERSHIP",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "871a7f51986f",
+      "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T11:54:24.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218501",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "REGULATION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "28038b5f7a22",
+      "title": "메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T11:51:32.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218496",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "9626ba4387d5",
+      "title": "크릿벤처스, AI 수학교육 ‘올마이티캠퍼스’에 시리즈A 투자",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T11:51:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218497",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "SECURITY"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "87ca25d22c1a",
+      "title": "오픈AI, 100만달러 수학 난제 증명 주장...외부 형식 검증도 통과",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T11:48:10.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218499",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "0cfe943574c0",
+      "title": "엔비디아, 중국 수출 가능한 AI 칩마저 공급 중단",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T11:36:05.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218498",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA·MODEL_MENTION)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "INFRA",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "003aae04ce55",
+      "title": "오픈AI, 완전한 RSI 추진 않기로...\"인간 이해 못 따라가면 중단\"",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T09:40:16.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218495",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "e4cf24d4dc31",
+      "title": "[AI리더의 서가] 뚫려도 털리지 않는 회사",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T09:00:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218280",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "SECURITY"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "ca201b9883d7",
+      "title": "[12월15일] 누가 AI 개발을 멈출 것인가...보험회사라는 새로운 대안",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-16T07:00:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218456",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "AI타임스",
       "stage": "metadata"
     },
     {
@@ -2312,6 +3301,26 @@
       "source": "AI타임스",
       "publishedAt": "2026-12-15T16:36:32.000Z",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218448",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "8e2b98315f02",
+      "title": "일상 속에서 만나는 마을의 역사… 시흥시 신현동 석재 안내지도 조성",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-15T16:35:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218494",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "EXCLUDE",
@@ -2831,11 +3840,11 @@
       "stage": "metadata"
     },
     {
-      "id": "963cdd3f3ecf",
-      "title": "[12월14일] \"인간은 더 이상 지성의 중심이 아니다\"...세계 최고 수학자의 지난 1년",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-15T07:00:00.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218410",
+      "id": "49eb38488e53",
+      "title": "더존비즈온, AX 리더십 포럼 개최…AI 거버넌스·업무 혁신 해법 제시",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T02:45:50.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216114540",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "EXCLUDE",
@@ -2847,106 +3856,37 @@
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "892c5be5f72c",
-      "title": "구글, 개인용 '제미나이 에이전트' 무료 출시...한국 등 4개국 우선 제공",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-15T05:50:10.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
+      "id": "a135e048aed1",
+      "title": "나무AX, 국내 클라우드 우수기업 선정…과기정통부 장관상 수상",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T02:41:09.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216114102",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
       ],
-      "score": 5,
-      "importance": 1,
+      "score": 6,
+      "importance": 2,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "PRODUCT_LAUNCH"
-      ],
-      "company": "AI타임스",
-      "stage": "metadata"
-    },
-    {
-      "id": "20ef16616650",
-      "title": "오픈AI, '스카이다이브' 공개...컴퓨터 제어 속도 최대 26배 높여",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-15T05:13:36.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218444",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
-      ],
-      "score": 5,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH"
-      ],
-      "company": "AI타임스",
-      "stage": "metadata"
-    },
-    {
-      "id": "711d8ddc7d44",
-      "title": "무료 기간·공공 API 개방·사고 시 책임은...모두의 AI Q&A",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-14T18:26:06.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 API_PLATFORM·PRODUCT_LAUNCH·REGULATION)"
-      ],
-      "score": 10,
-      "importance": 3,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "API_PLATFORM",
-        "PRODUCT_LAUNCH",
         "REGULATION"
       ],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "fe2430ae6422",
-      "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-14T18:17:05.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218406",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
-      ],
-      "score": 7,
-      "importance": 2,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH",
-        "MODEL_MENTION"
-      ],
-      "company": "AI타임스",
-      "stage": "metadata"
-    },
-    {
-      "id": "cf906546d91b",
-      "title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218422",
+      "id": "cefd63d601d8",
+      "title": "오픈베이스, 서초구서 감사패 수상…지역사회 나눔 공로 인정",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T02:37:01.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216113649",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "EXCLUDE",
@@ -2958,38 +3898,95 @@
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "b1f19bd50a22",
-      "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-14T17:50:00.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
+      "id": "cbc5c81e4956",
+      "title": "인디게임사는 왜 스팀으로 향하나…부담 커진 모바일 마케팅",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T02:14:17.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216110523",
       "duplicate": "NEW",
       "matchSlug": null,
-      "decision": "HOLD",
+      "decision": "EXCLUDE",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
       ],
-      "score": 7,
-      "importance": 2,
+      "score": 2,
+      "importance": 0,
       "contentType": "NEWS",
       "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH",
-        "MODEL_MENTION"
-      ],
-      "company": "AI타임스",
+      "signals": [],
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "04aaa76b62e0",
-      "title": "웨이모, 3억5500만km 주행 분석...인간보다 보험 청구 95% 적어",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-14T17:44:27.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218436",
+      "id": "d59f5b234d9a",
+      "title": "퀄컴, 내년 'CES 파운드리' 기조연설 참여",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T02:05:00.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216110442",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "3c9f31cb89ce",
+      "title": "'드론' 승부수 적중…SES AI, 배터리 증설 박차",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T02:00:01.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216084711",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "3e3b9f240875",
+      "title": "AI 시대 대비해 '원앱' 키운다지만…정작 AI는 앱을 열지 않는다",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:58:02.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216085126",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "e71daad60296",
+      "title": "MS, 기업용 코파일럿 주간 이용자 8천만명 돌파…1년 만에 2배↑",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:57:32.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216085604",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
@@ -3003,66 +4000,171 @@
       "signals": [
         "PRODUCT_LAUNCH"
       ],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "d3c1e19500b8",
-      "title": "AI 해킹 에이전트, '테트리스' 함정에 빠져 수시간 허비",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-14T17:40:00.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218423",
+      "id": "ae2d84739d74",
+      "title": "[AI 고속도로] 코어위브, 43억 달러 조달…메타 공급용 GPU 6만개 확보 나선다",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:57:13.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216090337",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
       ],
-      "score": 7,
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "488e9d7bc2e6",
+      "title": "AI 위험에 머리 맞대는 미·중…트럼프, 규제 가능성 시사",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:56:14.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216084656",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
       "importance": 2,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "PRODUCT_LAUNCH",
-        "SECURITY"
+        "REGULATION"
       ],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "09b65ac6e8da",
-      "title": "소리 내지 않고 전화 통화...AI로 입 움직임 해석하는 이어폰 '리버' 등장",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-14T17:35:00.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218433",
+      "id": "82e84d26f66b",
+      "title": "딥엑스, 국산 NPU 기반 '피지컬 AI 경진대회' 개최...28일부터 접수",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:48:51.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216101755",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·PRICING)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
       ],
-      "score": 10,
-      "importance": 3,
+      "score": 4,
+      "importance": 1,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "PRODUCT_LAUNCH",
-        "PRICING"
+        "INFRA"
       ],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "2d0224098788",
-      "title": "LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-14T17:21:33.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218443",
+      "id": "1df6141cfb9b",
+      "title": "클루커스, 국내 클라우드 우수기업 선정…NIPA 원장상 수상",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:42:57.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216104247",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "353d60c1d84a",
+      "title": "가온아이, 'AI·클라우드인의 밤'서 클라우드 MVP 수상…SaaS 확산 공로",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:37:22.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216103712",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·SECURITY)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 AVAILABILITY)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "4d0775f0e418",
+      "title": "넵튠 ‘총잡이 고양이’, 누적 매출 350억원…다운로드 800만회 기록",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:30:01.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216101222",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "ec0355face8d",
+      "title": "닻 올린 '모두의 AI' 성공 조건은…AI 모델에 물어보니",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:29:11.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216094324",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·MODEL_MENTION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "95cec0a9b13b",
+      "title": "클라비·호두랩스, 공공·교육기관 AI 전화상담 시장 공략 맞손",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-16T01:20:06.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216101950",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·MODEL_MENTION)"
       ],
       "score": 6,
       "importance": 2,
@@ -3070,318 +4172,87 @@
       "typePenalty": 0,
       "signals": [
         "PARTNERSHIP",
-        "SECURITY"
+        "MODEL_MENTION"
       ],
-      "company": "AI타임스",
-      "stage": "metadata"
-    },
-    {
-      "id": "50b9892609a9",
-      "title": "[카드뉴스] 청년 고용보험 가입자가 51개월째 줄었어요",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T12:14:35.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215093809",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
       "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "fa48b2057f04",
-      "title": "쿤텍, AI 사이버공방 핵심기술 개발 성과 발표",
+      "id": "0fec247a7071",
+      "title": "솔트룩스, KT '모두의 AI' 공공 에이전트 개발·운영 맡는다",
       "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T11:07:25.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215200725",
+      "publishedAt": "2026-12-16T01:19:51.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261216101447",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·MODEL_MENTION)"
       ],
-      "score": 6,
-      "importance": 2,
+      "score": 9,
+      "importance": 3,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "REGULATION"
+        "PRODUCT_LAUNCH",
+        "REGULATION",
+        "MODEL_MENTION"
       ],
       "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "853c6dfce9af",
-      "title": "어윤호 한국상용AI소프트웨어협회장 \"AI 투자, 국산 SW 성장으로 이어져야\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T10:07:30.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215190520",
+      "id": "48384621324f",
+      "title": "[동남정보보호클러스터] AI 보안 위협 대응할 '초광역 클러스터' 협력 이끈다",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "url": "https://www.etnews.com/20261216000115",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY·PARTNERSHIP·REGULATION)"
       ],
-      "score": 6,
-      "importance": 2,
+      "score": 10,
+      "importance": 4,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "REGULATION"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "11558906e418",
-      "title": "한 해 결실 나눈 韓 AI·SW 업계…새해 화두는 '수출'",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T09:35:50.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215181159",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "7b1875661a9e",
-      "title": "김용남 신임 KT클라우드 대표 \"AI 성장 기회, 산업 경쟁력으로 전환해야\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T09:29:32.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215182712",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP)"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PARTNERSHIP"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "1966af253048",
-      "title": "임성근 셰프도 AI로 구현…KT알파 쇼핑, 방송 제작에 AI 활용 확대",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T09:09:58.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215180830",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "d32547f945ba",
-      "title": "'에이닷올'에 약속 장소 묻고, '이음큐브'로 주차장 찾아보니",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T09:01:32.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215173804",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "3ed6cd917663",
-      "title": "강유정 문체부 장관 \"문화 절정기 취임에 사명감…기초예술 지원 대폭 확대\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T09:01:07.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215180107",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
-      ],
-      "score": 6,
-      "importance": 2,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "REGULATION"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "1cf652e26276",
-      "title": "뱀파이어AI 튜터와 영어로 대화했더니…말하기 학습량 27% 늘었다",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T08:55:34.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215174936",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
-      ],
-      "score": 5,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "7a206667e355",
-      "title": "\"카카오페이로 결제할까요\"… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T08:34:31.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215172102",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
-      ],
-      "score": 5,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "f5246ea55968",
-      "title": "LG이노텍, FC-BGA에 3조원 추가투자…서버용 겨냥",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T08:34:25.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215172527",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "INFRA"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "c62dc9f3983c",
-      "title": "팀네이버, 티오리와 '정보보호 역량 강화' 맞손",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T08:33:57.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215171718",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·SECURITY)"
-      ],
-      "score": 6,
-      "importance": 2,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
+        "SECURITY",
         "PARTNERSHIP",
+        "REGULATION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "7e38e15bd8fe",
+      "title": "[동남정보보호클러스터] 부·울·경 주력산업 지키는 방패에서 기업·인재 생태계 조성까지",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "url": "https://www.etnews.com/20261216000110",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
         "SECURITY"
       ],
-      "company": "지디넷코리아",
+      "company": "전자신문",
       "stage": "metadata"
     },
     {
-      "id": "d61aede4cc4b",
-      "title": "HD현대일렉트릭, AI발 전력 수요에 6000억 베팅…한미 동시 증설",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T08:28:23.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215171605",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "INFRA"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "854018ebc323",
-      "title": "엠브이아이, 마포시니어클럽과 '고령층 디지털 접근성 개선' 협약",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T08:10:57.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215171057",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP)"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PARTNERSHIP"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "e9b2f6d22c0c",
-      "title": "올해 네이버 블로그에 글 3억편 쌓였다…신규 개설 283만개",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T08:07:48.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215164650",
+      "id": "6b3313a77220",
+      "title": "젠슨 황, 'CES 2027'서 대외 활동 재개…'AI 서버 임대' 전환 전략 주목",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T03:59:09.000Z",
+      "url": "https://www.etnews.com/20261216000215",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
@@ -3395,15 +4266,61 @@
       "signals": [
         "PRODUCT_LAUNCH"
       ],
-      "company": "지디넷코리아",
+      "company": "전자신문",
       "stage": "metadata"
     },
     {
-      "id": "443e7380256b",
-      "title": "\"올 세계 반도체 장비 매출 244조원\"…역대 최대치 경신",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-15T07:59:10.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261215163052",
+      "id": "9a0a2c122583",
+      "title": "엔비디아, 中 수출 허용 AI 칩마저 출하 중단…주가 52주 신저가",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T03:58:05.000Z",
+      "url": "https://www.etnews.com/20261216000214",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "0a5c02e16990",
+      "title": "과기정통부, 국가전략기술 혁신로드맵 공개…“과학기술 주권 국가 실현”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T02:35:27.000Z",
+      "url": "https://www.etnews.com/20261216000183",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·INFRA)"
+      ],
+      "score": 11,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "REGULATION",
+        "INFRA"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "ddb8cb36ca9c",
+      "title": "“젠슨 황 못살게 굴면 중국 가서 일할 수도”…트럼프 “단순 가정 아냐, 그래서 복귀시켰다”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T02:10:39.000Z",
+      "url": "https://www.etnews.com/20261216000171",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
@@ -3417,7 +4334,135 @@
       "signals": [
         "INFRA"
       ],
-      "company": "지디넷코리아",
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "d0d040a8a8ab",
+      "title": "[제조 AX, 산업을 깨우다] 숙련자의 감각을 AI로…씨앤씨인터내셔널, K뷰티 제조 혁신",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T01:20:11.000Z",
+      "url": "https://www.etnews.com/20261216000129",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "9692c9b975e9",
+      "title": "“변호사 대신 '챗GPT' 도움으로”… 대형 보험사에 승소한 30대 여성",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T01:20:01.000Z",
+      "url": "https://www.etnews.com/20261216000128",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "08142a1d3216",
+      "title": "업비트 “비트코인 암호 해독 사실상 불가능…양자컴퓨터도 역부족”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T00:22:23.000Z",
+      "url": "https://www.etnews.com/20261216000062",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "54249fb4a0ea",
+      "title": "네이버 AI 에이전트 '버드' 베일 벗었다…친구와 약속 잡고 식당 예약까지",
+      "source": "전자신문",
+      "publishedAt": "2026-12-15T23:49:19.000Z",
+      "url": "https://www.etnews.com/20261216000029",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "b45a3ebc49fd",
+      "title": "오픈AI·앤트로픽·메타, 러시아군 병력 모집에 AI 악용 적발…관련 계정 차단",
+      "source": "전자신문",
+      "publishedAt": "2026-12-15T22:59:26.000Z",
+      "url": "https://www.etnews.com/20261216000018",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "8c995889d92b",
+      "title": "오픈AI, 美 정치권에 AI 전담 연방 규제기구 신설 촉구",
+      "source": "전자신문",
+      "publishedAt": "2026-12-15T22:35:07.000Z",
+      "url": "https://www.etnews.com/20261216000016",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "전자신문",
       "stage": "metadata"
     },
     {
@@ -3460,224 +4505,6 @@
       "typePenalty": 0,
       "signals": [
         "SECURITY"
-      ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "79f5a8314b01",
-      "title": "[단독]카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T07:46:47.000Z",
-      "url": "https://www.etnews.com/20261215000399",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
-      ],
-      "score": 5,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH"
-      ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "25aa125dc5b7",
-      "title": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T07:26:00.000Z",
-      "url": "https://www.etnews.com/20261215000269",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
-      ],
-      "score": 5,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH"
-      ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "d92975d4b8cf",
-      "title": "박채근 피클 대표 “내 편인 AI 비서가 차별점…보안도 철저히”",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T07:00:00.000Z",
-      "url": "https://www.etnews.com/20261215000353",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "3610313ca858",
-      "title": "“AI·보안·미디어 급변…정보통신 법제도 재설계해야”",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T06:30:22.000Z",
-      "url": "https://www.etnews.com/20261215000323",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY)"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "SECURITY"
-      ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "8c761e0cc720",
-      "title": "[WACON 2026]“AI 활용한 해킹 등 사이버위협에 선제 대응 환경 필수”",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T06:00:00.000Z",
-      "url": "https://www.etnews.com/20261214000495",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·SECURITY)"
-      ],
-      "score": 8,
-      "importance": 3,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "REGULATION",
-        "SECURITY"
-      ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "c01efce5e8bb",
-      "title": "AI 해킹에 美 정부 무더기 피격…韓도 국가 핵심 인프라 보안 시급",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T05:51:23.000Z",
-      "url": "https://www.etnews.com/20261215000292",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·SECURITY)"
-      ],
-      "score": 8,
-      "importance": 3,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "REGULATION",
-        "SECURITY"
-      ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "6473ddbfc9c3",
-      "title": "“내년 글로벌 D램 매출 사상 첫 1조달러 돌파”…韓 수출 2년 연속 1조달러 기대",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T05:50:23.000Z",
-      "url": "https://www.etnews.com/20261215000291",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "INFRA"
-      ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "1f713543df9e",
-      "title": "전 국민 무료 AI 시대 개막…국내외 AI 비서 6종 써보니",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T05:24:58.000Z",
-      "url": "https://www.etnews.com/20261215000264",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
-      ],
-      "score": 5,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH"
-      ],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "75197c8e52a8",
-      "title": "“좋아하면 움직인다”…커머스·독서·AI업계가 본 '취향 소비'",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T05:01:28.000Z",
-      "url": "https://www.etnews.com/20261215000247",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "전자신문",
-      "stage": "metadata"
-    },
-    {
-      "id": "467509105524",
-      "title": "[AI 신뢰성 혁신 실증 전북(전주)형 사업] AI 기술개발 넘어 신뢰성 확보…전주, AI 검증 기반 마련",
-      "source": "전자신문",
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "url": "https://www.etnews.com/20261213000057",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
-      ],
-      "score": 6,
-      "importance": 2,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "REGULATION"
       ],
       "company": "전자신문",
       "stage": "metadata"
@@ -21183,5 +22010,5 @@
       "fromQueue": "evidence"
     }
   ],
-  "finishedAt": "2026-12-15T16:03:01.228Z"
+  "finishedAt": "2026-12-16T04:48:39.115Z"
 }

@@ -1,0 +1,228 @@
+{
+  "candidateId": "7d3070a693a6",
+  "date": "2026-12-16",
+  "status": "draft_for_editor_review",
+  "title": "GitHub, VS Code Chat에 온디맨드 비밀 정보 스캔 기능 추가",
+  "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+    "title": "On-demand secret scanning expands to VS Code Chat",
+    "publishedAt": "2026-12-16T02:12:13.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "PASS",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 9,
+    "checkedAt": "2026-12-16T04:46:31.411Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog ."
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "On-demand secret scanning expands to VS Code Chat - GitHub Changelog • • • • • • • • • • • • • Back to changelog"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "On-demand secret scanning expands to VS Code Chat"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "It remains opt-in until January 29, 2027, when it will run by default during on-demand security reviews across these surfaces."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "In the VS Code 1.149 public preview , /security-review can use GitHub’s purpose-built secret detection model to find credentials without a recognizable format, such as passwords."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Starting January 29, 2027 , secret scanning in security-review becomes generally available and runs by default when you request a security-review in Copilot CLI, the Copilot app, VS Code Chat’s Copilot harness sessions, and supported Copilot SDK integrations authenticated with…"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "SDK integrations must meet the authentication requirements described in the on-demand secret scanning announcement ."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Secret scanning scans the changes under review—not repository history—and doesn’t run on unrelated chat requests."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "For current setup instructions, see the on-demand secret scanning announcement."
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "On-demand security-review agent for VS Code Chat, Copilot CLI, Copilot app, and the Copilot SDK 2 to 10 AI Credits ($0.02 USD to $0.10 USD)"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Copilot code review at the Balanced or Max review effort level 2 to 10 AI Credits ($0.02 USD to $0.10 USD)"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount"
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "GitHub, VS Code Chat에 온디맨드 비밀 정보 스캔 기능 추가",
+    "summary": "GitHub가 VS Code Chat의 Copilot 세션에서 온디맨드 비밀 정보 스캔 기능을 제공하기 시작했습니다. 해당 기능은 2027년 1월 29일부터 기본값으로 설정될 예정입니다.",
+    "category": "AI_CODING",
+    "topics": [
+      "copilot",
+      "ai-coding",
+      "ai-security"
+    ],
+    "companies": [
+      "GitHub"
+    ],
+    "products": [
+      "VS Code Chat",
+      "Copilot CLI",
+      "Copilot app",
+      "Copilot SDK",
+      "VS Code 1.149"
+    ],
+    "facts": [
+      {
+        "text": "온디맨드 비밀 정보 스캔 기능이 VS Code Chat의 Copilot 하네스 세션까지 확대되어 기존의 Copilot CLI, Copilot 앱, Copilot SDK 통합 환경과 함께 제공됩니다.",
+        "evidence": [
+          "E0",
+          "E3"
+        ]
+      },
+      {
+        "text": "VS Code 1.149 공개 프리미어 버전의 /security-review 명령어를 통해 비밀번호와 같이 형식을 식별하기 어려운 자격 증명을 탐지할 수 있습니다.",
+        "evidence": [
+          "E5"
+        ]
+      },
+      {
+        "text": "현재는 선택형(opt-in) 기능이나, 2027년 1월 29일부터는 온디맨드 보안 검토 시 기본으로 실행되는 정식 제공 버전으로 전환됩니다.",
+        "evidence": [
+          "E4",
+          "E6"
+        ]
+      },
+      {
+        "text": "비밀 정보 스캔은 저장소 전체가 아닌 변경 사항만 검토하며, 관련 없는 채팅 요청에는 작동하지 않습니다.",
+        "evidence": [
+          "E8"
+        ]
+      }
+    ],
+    "why": {
+      "text": "개발자가 코드를 작성하거나 검토하는 과정에서 의도치 않게 노출될 수 있는 비밀 정보와 자격 증명을 실시간으로 탐지하여 보안 위협을 예방할 수 있습니다.",
+      "evidence": [
+        "E5",
+        "E8"
+      ]
+    },
+    "change": {
+      "text": "VS Code Chat 사용자는 별도의 과정 없이 보안 검토 기능을 활용해 자격 증명 유출을 방지할 수 있게 됩니다. 2027년 1월 29일 이후에는 자동으로 해당 기능이 적용됩니다.",
+      "evidence": [
+        "E4",
+        "E6"
+      ]
+    },
+    "checks": [
+      {
+        "text": "온디맨드 보안 검토 에이전트 이용 시 2~10 AI 크레딧(0.02~0.10 달러)의 비용이 발생합니다.",
+        "evidence": [
+          "E10"
+        ]
+      },
+      {
+        "text": "SDK를 통해 연동하는 경우, 사전에 안내된 인증 요건을 충족해야 합니다.",
+        "evidence": [
+          "E7"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 시장에서의 구체적인 지원 여부나 시점은 별도로 언급되지 않았습니다."
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "보안 스캔 기능이 일반 사용자에게 기본 제공되는 시점이 명시되어 있어 해당 내용을 중심으로 정리했습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 734,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [],
+  "approvable": true,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2666,
+      "outputTokens": 752,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-16T04:47:13.904Z",
+    "evidenceHash": "1edcc8e8095e"
+  }
+}

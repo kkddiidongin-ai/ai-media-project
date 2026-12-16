@@ -1,0 +1,212 @@
+{
+  "id": "0eed3d618a97",
+  "date": "2026-12-16",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 12,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Hugging Face",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "name": "Hugging Face Blog",
+      "type": "official",
+      "publishedAt": "2026-12-15T18:00:53.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "0eed3d618a97",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "canonicalUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "excerpt": "",
+    "publishedAt": "2026-12-15T18:00:53.000Z",
+    "sourceId": "huggingface",
+    "sourceName": "Hugging Face Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://huggingface.co/blog/feed.xml",
+    "fetchedAt": "2026-12-16T04:44:50.689Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 8685,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabular data.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Kumo-Labs TLP was pre-trained on synthetic data only and is available through our open-source library under the OpenMDW-1.1 license for commercial use.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Part of the NVIDIA Kumo Structured model collection, this research model is openly available on Hugging Face, with model code available on GitHub.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Separately, TFMs have changed the landscape of tabular data science, much as LLMs have changed natural language processing.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Our published model uses the NVIDIA KumoTabular model as the TFM and NVIDIA Nemotron 3 Nano as the LLM.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "This lets Kumo-Labs TLP learn from tables far too large to serialize: the 71,000-row table in our timing tests would take over 21 million tokens as text, about 80x the 262K-token context window of Nemotron 3 Nano and 20x the context window of frontier LLMs at the time of writing.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "We train the model for 10,000 steps on over 1 million generated examples, which will be released soon together with the code.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "We evaluated Kumo-Labs TLP against its component TFM and LLM on 31 datasets compiled from those tables from the popular tabular benchmarks TabArena, BeyondArena & STRABLE, which are designed for classification on up to 8 classes, and support up to 8192 context rows.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "At the largest context size where the LLM still runs, Kumo-Labs TLP demonstrates 15x faster inference.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Kumo-Labs TLP is trained for classification tasks only, on up to 10 target classes.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "In training and our main results, Kumo-Labs TLP saw at least 1 example of each class in its tabular context rows; in the paper, we present a case study on unseen-class prediction that shows promise for this architecture in future research.",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "checkedAt": "2026-12-16T04:46:39.132Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 2,
+    "signals": [
+      "MODEL_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 MODEL_MENTION (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}

@@ -1,11 +1,195 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T16:03:04.337Z",
+  "generatedAt": "2026-12-16T04:48:43.111Z",
   "status": "draft_for_editor_review",
   "source": "2026-12-16",
   "drafts": [
     {
       "rank": 1,
+      "verdict": "REVIEW",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "demand-secret-scanning-expands-vs-code-chat",
+        "title": "GitHub, VS Code Chat에 온디맨드 비밀 정보 스캔 기능 추가",
+        "summary": "GitHub가 VS Code Chat의 Copilot 세션에서 온디맨드 비밀 정보 스캔 기능을 제공하기 시작했습니다. 해당 기능은 2027년 1월 29일부터 기본값으로 설정될 예정입니다.",
+        "category": "AI_CODING",
+        "topics": [
+          "copilot",
+          "ai-coding",
+          "ai-security"
+        ],
+        "companies": [
+          "GitHub"
+        ],
+        "products": [
+          "VS Code Chat",
+          "Copilot CLI",
+          "Copilot app",
+          "Copilot SDK",
+          "VS Code 1.149"
+        ],
+        "facts": [
+          "온디맨드 비밀 정보 스캔 기능이 VS Code Chat의 Copilot 하네스 세션까지 확대되어 기존의 Copilot CLI, Copilot 앱, Copilot SDK 통합 환경과 함께 제공됩니다.",
+          "VS Code 1.149 공개 프리미어 버전의 /security-review 명령어를 통해 비밀번호와 같이 형식을 식별하기 어려운 자격 증명을 탐지할 수 있습니다.",
+          "현재는 선택형(opt-in) 기능이나, 2027년 1월 29일부터는 온디맨드 보안 검토 시 기본으로 실행되는 정식 제공 버전으로 전환됩니다.",
+          "비밀 정보 스캔은 저장소 전체가 아닌 변경 사항만 검토하며, 관련 없는 채팅 요청에는 작동하지 않습니다."
+        ],
+        "whyItMatters": "개발자가 코드를 작성하거나 검토하는 과정에서 의도치 않게 노출될 수 있는 비밀 정보와 자격 증명을 실시간으로 탐지하여 보안 위협을 예방할 수 있습니다.",
+        "whatChanges": "VS Code Chat 사용자는 별도의 과정 없이 보안 검토 기능을 활용해 자격 증명 유출을 방지할 수 있게 됩니다. 2027년 1월 29일 이후에는 자동으로 해당 기능이 적용됩니다.",
+        "priority": 3,
+        "secondarySources": [],
+        "editorialDepth": "standard",
+        "eventDate": "2026-12-16",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "GitHub Changelog",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+        "sourcePublishedAt": "2026-12-16T02:12:13.000Z",
+        "sourceTitle": "On-demand secret scanning expands to VS Code Chat",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "quote": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog . … On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations."
+        },
+        {
+          "fact": 2,
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "quote": "In the VS Code 1.149 public preview , /security-review can use GitHub’s purpose-built secret detection model to find credentials without a recognizable format, such as passwords."
+        },
+        {
+          "fact": 3,
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "quote": "It remains opt-in until January 29, 2027, when it will run by default during on-demand security reviews across these surfaces. … Starting January 29, 2027 , secret scanning in security-review becomes generally available and runs by default when you request a security-review in Copilot CLI, the Copilot app, VS Code Chat’s Copilot harness sessions, and supported Copilot SDK integrations authenticated with…"
+        },
+        {
+          "fact": 4,
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "quote": "Secret scanning scans the changes under review—not repository history—and doesn’t run on unrelated chat requests."
+        },
+        {
+          "fact": "why",
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "quote": "In the VS Code 1.149 public preview , /security-review can use GitHub’s purpose-built secret detection model to find credentials without a recognizable format, such as passwords. … Secret scanning scans the changes under review—not repository history—and doesn’t run on unrelated chat requests."
+        },
+        {
+          "fact": "change",
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "quote": "It remains opt-in until January 29, 2027, when it will run by default during on-demand security reviews across these surfaces. … Starting January 29, 2027 , secret scanning in security-review becomes generally available and runs by default when you request a security-review in Copilot CLI, the Copilot app, VS Code Chat’s Copilot harness sessions, and supported Copilot SDK integrations authenticated with…"
+        }
+      ],
+      "unverified": [
+        "한국 시장에서의 구체적인 지원 여부나 시점은 별도로 언급되지 않았습니다."
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-16T04:47:13.904Z"
+      },
+      "draftQa": "PASS",
+      "reviewReasons": [
+        "확인 필요: rollout_uncertain"
+      ]
+    },
+    {
+      "rank": 2,
+      "verdict": "PUBLISHABLE",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "kimi-k3-1-pro-available-github-copilot",
+        "title": "GitHub Copilot에서 Moonshot AI의 Kimi K3.1 Pro 이용 가능",
+        "summary": "GitHub Copilot이 다단계 코딩 작업에 특화된 Moonshot AI의 오픈 웨이트 모델 'Kimi K3.1 Pro'를 정식 출시했습니다. Fireworks AI를 통해 호스팅되며, 요금제별로 순차 제공됩니다.",
+        "category": "AI_CODING",
+        "topics": [
+          "copilot",
+          "ai-coding",
+          "open-models"
+        ],
+        "companies": [
+          "GitHub",
+          "Moonshot AI",
+          "Fireworks AI"
+        ],
+        "products": [
+          "GitHub Copilot",
+          "Kimi K3.1 Pro",
+          "Copilot Pro",
+          "Copilot Pro+",
+          "Copilot Max",
+          "Copilot Business",
+          "Copilot Enterprise"
+        ],
+        "facts": [
+          "Moonshot AI의 오픈 웨이트 모델인 Kimi K3.1 Pro가 GitHub Copilot에서 정식으로 제공됩니다.",
+          "해당 모델은 Fireworks AI를 통해 호스팅되며, GitHub Copilot 내에서 Moonshot AI의 토큰당 가격 체계에 따라 GitHub AI 크레딧으로 과금됩니다.",
+          "Copilot Pro, Copilot Pro+, Copilot Max, Copilot Business, Copilot Enterprise 요금제 사용자를 대상으로 순차 출시됩니다.",
+          "Copilot Business 및 Copilot Enterprise 요금제에서는 해당 모델이 기본적으로 비활성화되어 있으며, 관리자가 Copilot 정책 설정에서 직접 활성화해야 합니다."
+        ],
+        "whyItMatters": "다단계 코딩 작업에 최적화된 오픈 웨이트 모델이 도입되면서, 사용자는 작업 성격에 맞춰 더 다양한 모델을 선택해 코딩 환경에서 활용할 수 있게 되었습니다.",
+        "whatChanges": "기존에 Copilot Business와 Copilot Enterprise를 이용하던 팀은 관리자의 설정 변경 없이는 Kimi K3.1 Pro 모델을 사용할 수 없습니다.",
+        "priority": 3,
+        "secondarySources": [],
+        "editorialDepth": "standard",
+        "eventDate": "2026-12-15",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "GitHub Changelog",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+        "sourcePublishedAt": "2026-12-15T21:31:11.000Z",
+        "sourceTitle": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "quote": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog . … Kimi K3.1 Pro , Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot."
+        },
+        {
+          "fact": 2,
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "quote": "GitHub hosts Kimi K3.1 Pro on Fireworks AI. … Copilot meters usage in GitHub AI Credits at Moonshot AI's per-token list rates."
+        },
+        {
+          "fact": 3,
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "quote": "Kimi K3.1 Pro is rolling out to customers on Copilot Pro, Copilot Pro+, Copilot Max, Copilot Business, and Copilot Enterprise plans with usage-based billing."
+        },
+        {
+          "fact": 4,
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "quote": "Kimi K3.1 Pro is off by default for Copilot Business and Copilot Enterprise. … To make it available to your team, enable the model in your Copilot policy settings ."
+        },
+        {
+          "fact": "why",
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "quote": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog . … Kimi K3.1 Pro , Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot."
+        },
+        {
+          "fact": "change",
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "quote": "Kimi K3.1 Pro is off by default for Copilot Business and Copilot Enterprise. … To make it available to your team, enable the model in your Copilot policy settings ."
+        }
+      ],
+      "unverified": [
+        "한국 내 정식 제공 여부와 구체적인 토큰당 단가 정보는 확인할 수 없습니다."
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-16T04:47:33.455Z"
+      },
+      "draftQa": "PASS",
+      "reviewReasons": []
+    },
+    {
+      "rank": 3,
       "verdict": "REVIEW",
       "handsOn": false,
       "relatedStory": null,
@@ -91,6 +275,89 @@
       "reviewReasons": [
         "확인 필요: numeric_claim, rollout_uncertain"
       ]
+    },
+    {
+      "rank": 4,
+      "verdict": "PUBLISHABLE",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "dynamic-weird-machine-programming",
+        "title": "OpenAI, NGINX 취약점 실증 '동적 기이한 기계 프로그래밍' 공개",
+        "summary": "OpenAI가 GPT-6 Cyber 모델을 활용해 대상에 따라 페이로드를 실시간으로 변경하는 새로운 취약점 분석 기법을 발표했습니다.",
+        "category": "SECURITY",
+        "topics": [
+          "openai",
+          "ai-security",
+          "ai-research"
+        ],
+        "companies": [
+          "OpenAI",
+          "Ikotas Labs"
+        ],
+        "products": [
+          "GPT-6 Cyber",
+          "NGINX",
+          "Codex"
+        ],
+        "facts": [
+          "OpenAI는 GPT-6 Cyber와 동적 기이한 기계 프로그래밍 기술을 활용해 NGINX HTTP/2 취약점을 평가했습니다.",
+          "기존의 고정된 익스플로잇 로직과 달리, GPT-6 Cyber가 직접 검사 대상과 해석 결과에 따라 다음 동작을 결정하는 방식으로 변경되었습니다.",
+          "실험 결과, 기존 방식의 익스플로잇이 실패하는 조건에서도 GPT-6 Cyber는 매번 코드 실행에 성공했습니다."
+        ],
+        "whyItMatters": "기존 취약점 분석은 실시간으로 변화하는 서버 환경에 대응하기 어려웠으나, AI가 실시간으로 메모리 상태를 파악해 익스플로잇을 조정함으로써 분석의 신뢰성을 높일 수 있음을 시사합니다.",
+        "whatChanges": "공격자가 모든 설정 환경에 대응하는 단일 익스플로잇을 미리 생성할 필요 없이, 대상 환경에 맞춰 실시간으로 공격 기법을 최적화할 수 있게 되었습니다.",
+        "priority": 3,
+        "secondarySources": [],
+        "editorialDepth": "standard",
+        "eventDate": "2026-12-15",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "OpenAI",
+        "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+        "sourcePublishedAt": "2026-12-15T18:00:00.000Z",
+        "sourceTitle": "Dynamic Weird Machine Programming",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "quote": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        },
+        {
+          "fact": 2,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "quote": "Rather than relying entirely on a set grooming plan and exploit logic, we let GPT‑6 Cyber decide what to inspect, interpret the results, and choose the next action. … We call this approach “ dynamic weird machine programming .”"
+        },
+        {
+          "fact": 3,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "quote": "In our tests against an NGINX HTTP/2 vulnerability, GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed."
+        },
+        {
+          "fact": "why",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "quote": "As anyone who has tried to use their 100% reliable-in-the-lab exploit on a real-world busy server knows, the heap constantly changes as other clients make requests and objects are allocated and freed. … The HTTP/2 bug gave the exploit a live memory reader, which it used to identify its own objects in the server’s heap and recover the details it needed from the running binary. … Rather than relying entirely on a set grooming plan and exploit logic, we let GPT‑6 Cyber decide what to inspect, interpret the results, and choose the next action."
+        },
+        {
+          "fact": "change",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "quote": "We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents. … With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration."
+        }
+      ],
+      "unverified": [
+        "일반 사용자의 접근 권한 및 사용 가능 여부",
+        "서비스 제공 범위 및 구체적인 공개 일정"
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-16T04:47:51.702Z"
+      },
+      "draftQa": "PASS",
+      "reviewReasons": []
     }
   ]
 }
