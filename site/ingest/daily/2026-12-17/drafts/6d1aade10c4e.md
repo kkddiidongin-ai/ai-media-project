@@ -60,6 +60,6 @@
 - `E12` (body) On our internal Cyber Range Investigation benchmark, which evaluates alert triage and incident investigation in complex simulated corporate environments, Titanium improves over other Gemini models with 16% fewer tool calls than Neon.
 
 ### 생성 정보
-- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4
+- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4 · 이전 생성 재사용(추가 호출 없음)
 - 토큰 입력 2570 · 출력 725 · 예상 비용 $0.0000 · 생성 2026-12-16T19:58:12.699Z
 - 승인: 편집자가 확인 후 `npm run daily:approve`

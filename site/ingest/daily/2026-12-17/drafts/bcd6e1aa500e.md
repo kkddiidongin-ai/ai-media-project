@@ -59,6 +59,6 @@
 - `E12` (body) Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount
 
 ### 생성 정보
-- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4
+- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4 · 이전 생성 재사용(추가 호출 없음)
 - 토큰 입력 2519 · 출력 629 · 예상 비용 $0.0000 · 생성 2026-12-16T19:58:51.557Z
 - 승인: 편집자가 확인 후 `npm run daily:approve`
