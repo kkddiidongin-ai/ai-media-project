@@ -1,0 +1,232 @@
+{
+  "id": "0712a927f50d",
+  "date": "2026-12-05",
+  "proposedSlug": "measure-gpu-compute-efficiency-scale-nvidia-tensor",
+  "title": null,
+  "sourceTitle": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+  "depth": null,
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 11,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": true,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": true
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact"
+    ]
+  },
+  "company": "NVIDIA",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "name": "NVIDIA Technical Blog",
+      "type": "official",
+      "publishedAt": "2026-12-04T16:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "0712a927f50d",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+    "canonicalUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "excerpt": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+    "publishedAt": "2026-12-04T16:00:00.000Z",
+    "sourceId": "nvidia-developer",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://developer.nvidia.com/blog/feed",
+    "fetchedAt": "2026-12-05T03:35:01.054Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 15832,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization | NVIDIA Technical Blog",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Instant GPU Efficiency Visibility at Fleet Scale introduces Tensor Flop Utilization (TFU), a proxy for Model FLOPs Utilization (MFU) derived from GPU telemetry instead of workload-specific FLOPs formulas.",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Collect Tensor Core activity and SM clock fields via DCGM Exporter, then compute TFU for your own workloads using the reference clocks in Table 2.",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "This post introduces Tensor Flop Utilization (TFU), a proxy for MFU that comes from GPU telemetry instead of a FLOPs formula, so it can be collected across large fleets of NVIDIA GPUs.",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "To address these problems, we introduce Tensor Flop Utilization (TFU) , a proxy for MFU that comes from GPU telemetry instead of a FLOPs formula.",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "As Figure 1 shows, above, CUDA cores deliver far fewer FLOP/s than Tensor Cores, so we can assume a GPU reaches its peak FLOP/s at a given precision when its Tensor Cores are busy on every cycle and the SM clock is at its max reference clock, the clock behind the GPU’s publish…",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Max reference clock is the clock used for the GPU’s published peak Tensor Core FLOP/s (1,830 MHz on H100).",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Compute TFU for each sample: Tensor Core activity × SM clock ÷ reference clock, using the reference clock for the GPU model from Table 2, below (for a GPU that isn’t listed, use its max SM clock).",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "To get started, read the full method and validation results in our paper, Instant GPU Efficiency Visibility at Fleet Scale (Note: the metric Tensor Flops Utilization (TFU) replaces the initial term Overall Flops Utilization (OFU) coined in the paper).",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "He co-developed Tensor Flops Utilization and other methods for measuring GPU efficiency and idle waste, which are used across NVIDIA’s fleet of more than 100,000 GPUs.",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "He architected NVIDIA Recovery, which is integrated into NVIDIA Mission Control and DGX Cloud and used across NVIDIA’s fleet of more than 100,000 GPUs.",
+        "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "checkedAt": "2026-12-04T19:00:54.591Z"
+      }
+    ],
+    "pageDate": "2026-12-04T16:00:00.000Z"
+  },
+  "score": {
+    "importance": 2,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "INFRA",
+      "MODEL_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 6,
+    "total": 6
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 INFRA·MODEL_MENTION (우선순위 6)",
+    "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "none",
+    "model": null,
+    "status": "skipped",
+    "error": "Shadow Mode — 원고를 만들지 않음",
+    "promptVersion": "draft-v2",
+    "at": "2026-12-05T03:36:10.806Z",
+    "evidenceHash": "27566a402151"
+  },
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "draftPending": true,
+  "approval": {
+    "status": "pending"
+  }
+}
