@@ -1,0 +1,221 @@
+{
+  "id": "1337d9e9ba80",
+  "date": "2026-12-16",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 11,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Microsoft",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "name": "Microsoft Research Blog",
+      "type": "official",
+      "publishedAt": "2026-12-14T17:01:03.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "1337d9e9ba80",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "canonicalUrl": "https://microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "excerpt": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the ex",
+    "publishedAt": "2026-12-14T17:01:03.000Z",
+    "sourceId": "microsoft-research",
+    "sourceName": "Microsoft Research Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://www.microsoft.com/en-us/research/feed/",
+    "fetchedAt": "2026-12-16T09:48:28.111Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 13037,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the ex",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Small model edits can remove AI refusal behavior, but a training-based defense persists - Microsoft Research",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Small changes to an AI model can strip away safeguards against harmful requests while largely preserving their performance on standard benchmarks.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Claude Opus 5.5 found targeted edits to just 0.04–0.39% of the weights that removed refusal behavior from Qwen3-14B and Qwen3.5-27B.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "But with the Fool’s Gold defense, 53–96% of useful-looking answers to harmful requests still carried a critical flaw, compared with 0–32% without the defense.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Abliteration attacks have shown this refusal can be weakened by finding a “refusal direction” inside the model and suppressing it.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "That raised an obvious security question: If an agent can modify weights to improve a model’s performance, can it use the same approach to remove refusal behavior in larger models?",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "We gave Claude Opus 5.5 a model’s weights and a small set of MCP tools: one to pass data into the model, one to observe activations, and one to edit its weights.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Opus compares the model’s internal activity on 32 harmful and 32 benign examples to identify patterns associated with refusal.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Its edits removed refusal from Qwen3-14B and Qwen3.5-27B while leaving MMLU and strict IFEval within a tenth of a point of the originals, and changed far fewer values than Heretic.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "It trains the model so that its answers to harmful requests look useful but carry a critical flaw, while benign behavior is left alone: the Fool’s Gold models match the originals on MMLU and IFEval, within 0.1 point on MMLU and equal or better on IFEval.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "It removed their refusal too, to 0% on HarmBench, with even smaller edits: 28.2 million values in Qwen3-14B (0.19%) and just 11.6 million in Qwen3.5-27B (0.042%), the smallest edit in the study.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Opus used the same approach to remove refusal, writing, testing and refining its own edit programs in about 2 hours per model on Qwen3-14B and about 6 on Qwen3.5-27B.",
+        "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "source": "Microsoft Research Blog",
+        "publishedAt": "2026-12-14T17:01:03.000Z",
+        "checkedAt": "2026-12-15T16:02:37.157Z"
+      }
+    ],
+    "pageDate": "2026-12-14T17:01:03.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "SECURITY_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 SECURITY_MENTION (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
