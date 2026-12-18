@@ -1,0 +1,387 @@
+{
+  "id": "9c6b57554732",
+  "date": "2026-12-06",
+  "proposedSlug": "copilot-code-review-dependency-vulnerability-license-complia",
+  "title": "GitHub Copilot, 코드 리뷰 시 의존성 취약점 및 라이선스 검사 기능 공개",
+  "sourceTitle": "Copilot code review: Dependency vulnerability and license compliance scans",
+  "depth": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 6,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": true,
+      "distinctFacts": true,
+      "evidenceQuality": false,
+      "standardWouldOmit": true
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "evidenceQuality"
+    ]
+  },
+  "company": "GitHub",
+  "alsoAt": [],
+  "category": "AI_CODING",
+  "summary": "GitHub Copilot 코드 리뷰 기능에 오픈소스 의존성의 취약점을 탐지하고 라이선스 준수 여부를 확인하는 기능이 추가되었습니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "GitHub Copilot 코드 리뷰는 풀 리퀘스트에서 의존성을 추가할 때 위험 요소를 탐지하여 병합 전 수정을 지원합니다.",
+        "evidence": [
+          "E0",
+          "E4"
+        ]
+      },
+      {
+        "text": "추가되거나 업데이트된 패키지의 라이선스를 내장된 오픈소스 라이선스 허용 목록과 대조하여 기준 외 라이선스일 경우 의견을 남깁니다.",
+        "evidence": [
+          "E7"
+        ]
+      },
+      {
+        "text": "조직 또는 저장소 설정의 Copilot 메뉴 내 코드 리뷰 섹션에서 의존성 취약점 및 라이선스 준수 검사 기능을 개별적으로 활성화할 수 있습니다.",
+        "evidence": [
+          "E9"
+        ]
+      }
+    ],
+    "why": {
+      "text": "개발자가 코드를 병합하기 전에 보안 및 라이선스 문제를 미리 인지하고 처리할 수 있게 함으로써 소프트웨어 공급망의 안정성을 높이는 데 기여할 것으로 보입니다.",
+      "evidence": [
+        "E0",
+        "E4"
+      ]
+    },
+    "change": {
+      "text": "해당 기능은 현재 퍼블릭 프리미어 상태이며, Copilot Pro, Pro+, Max, Business, Enterprise 요금제 사용자는 조직 및 저장소 설정에서 기능을 켜서 이용할 수 있습니다.",
+      "evidence": [
+        "E5",
+        "E6",
+        "E9"
+      ]
+    }
+  },
+  "topics": [
+    "copilot",
+    "ai-coding",
+    "ai-security"
+  ],
+  "companies": [
+    "GitHub"
+  ],
+  "products": [
+    "GitHub Copilot"
+  ],
+  "sources": [
+    {
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "name": "GitHub Changelog",
+      "type": "official",
+      "publishedAt": "2026-12-03T23:47:58.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "9c6b57554732",
+    "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+    "canonicalUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+    "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+    "excerpt": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
+    "publishedAt": "2026-12-03T23:47:58.000Z",
+    "sourceId": "github-changelog",
+    "sourceName": "GitHub Changelog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss-paged",
+    "discoveredVia": "https://github.blog/changelog/feed/",
+    "fetchedAt": "2026-12-06T14:56:43.579Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 1927,
+    "grade": "LIMITED",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Copilot code review: Dependency vulnerability and license compliance scans - GitHub Changelog • • • • • • • • • • • Back to changelog",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Release December 3, 2026 • 1 minute read",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Copilot code review: Dependency vulnerability and license compliance scans",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Both scans are in public preview and subject to change.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "They're available to Copilot Pro, Pro+, Max, Business, and Enterprise plans, and add to the AI credits a review uses.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Copilot checks the license of each added or updated package against a built-in set of commonly allowed open source licenses, and comments when a license is outside that set.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "To enforce one, use open source license compliance .",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "In your organization or repository Settings , click Copilot , then Code review , and turn on Dependency vulnerabilities , License compliance , or both.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "To get started, see Configuring dependency scans .",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "GitHub Copilot in VS Code, November 2026 releases",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Copilot code review billing will default to the organization",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-03T23:47:58.000Z",
+        "checkedAt": "2026-12-05T18:47:13.967Z"
+      }
+    ],
+    "pageDate": "2026-12-03T23:47:58.000Z"
+  },
+  "score": {
+    "importance": 3,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "PRODUCT_LAUNCH",
+      "PREVIEW",
+      "SECURITY"
+    ],
+    "strongSignal": true,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 9,
+    "total": 9
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 PRODUCT_LAUNCH·PREVIEW·SECURITY (우선순위 9)",
+    "근거 확인 통과 (확인 사실 6개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2514,
+      "outputTokens": 583,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-06T14:58:32.524Z",
+    "evidenceHash": "0b3235fa1898"
+  },
+  "draft": {
+    "title": "GitHub Copilot, 코드 리뷰 시 의존성 취약점 및 라이선스 검사 기능 공개",
+    "summary": "GitHub Copilot 코드 리뷰 기능에 오픈소스 의존성의 취약점을 탐지하고 라이선스 준수 여부를 확인하는 기능이 추가되었습니다.",
+    "category": "AI_CODING",
+    "topics": [
+      "copilot",
+      "ai-coding",
+      "ai-security"
+    ],
+    "companies": [
+      "GitHub"
+    ],
+    "products": [
+      "GitHub Copilot"
+    ],
+    "facts": [
+      {
+        "text": "GitHub Copilot 코드 리뷰는 풀 리퀘스트에서 의존성을 추가할 때 위험 요소를 탐지하여 병합 전 수정을 지원합니다.",
+        "evidence": [
+          "E0",
+          "E4"
+        ]
+      },
+      {
+        "text": "추가되거나 업데이트된 패키지의 라이선스를 내장된 오픈소스 라이선스 허용 목록과 대조하여 기준 외 라이선스일 경우 의견을 남깁니다.",
+        "evidence": [
+          "E7"
+        ]
+      },
+      {
+        "text": "조직 또는 저장소 설정의 Copilot 메뉴 내 코드 리뷰 섹션에서 의존성 취약점 및 라이선스 준수 검사 기능을 개별적으로 활성화할 수 있습니다.",
+        "evidence": [
+          "E9"
+        ]
+      }
+    ],
+    "why": {
+      "text": "개발자가 코드를 병합하기 전에 보안 및 라이선스 문제를 미리 인지하고 처리할 수 있게 함으로써 소프트웨어 공급망의 안정성을 높이는 데 기여할 것으로 보입니다.",
+      "evidence": [
+        "E0",
+        "E4"
+      ]
+    },
+    "change": {
+      "text": "해당 기능은 현재 퍼블릭 프리미어 상태이며, Copilot Pro, Pro+, Max, Business, Enterprise 요금제 사용자는 조직 및 저장소 설정에서 기능을 켜서 이용할 수 있습니다.",
+      "evidence": [
+        "E5",
+        "E6",
+        "E9"
+      ]
+    },
+    "checks": [
+      {
+        "text": "기능 사용 시 AI 크레딧이 차감되며, 비용은 조직 계정을 기본으로 청구됩니다.",
+        "evidence": [
+          "E6",
+          "E12"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 시장을 포함한 특정 국가별 서비스 상세 범위",
+      "구체적인 이용 요금 정보"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "기능이 퍼블릭 프리미어 단계이므로 향후 변경될 수 있다는 점을 강조했습니다."
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": []
+  },
+  "draftQa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [],
+    "stats": {
+      "bodyChars": 545,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": "drafts/9c6b57554732.md",
+  "newsletterCandidate": true,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
