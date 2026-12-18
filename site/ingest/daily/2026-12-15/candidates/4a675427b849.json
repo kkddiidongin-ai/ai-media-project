@@ -1,0 +1,221 @@
+{
+  "id": "4a675427b849",
+  "date": "2026-12-15",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Don't let infrastructure slow down your agent build",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 8,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Anthropic",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "name": "Claude (claude.com articles)",
+      "type": "official",
+      "publishedAt": "2026-12-14T00:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "4a675427b849",
+    "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+    "canonicalUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+    "title": "Don't let infrastructure slow down your agent build",
+    "excerpt": "What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "sourceId": "claude-blog",
+    "sourceName": "Claude (claude.com articles)",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "listing-meta",
+    "discoveredVia": "https://claude.com/resources/articles",
+    "fetchedAt": "2026-12-15T07:34:48.397Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 17939,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "• • • • • • • • • • • • Don't let infrastructure slow down your agent build | Claude by Anthropic • • •",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "In our experience, the agent itself is rarely what slows a project down.",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "When we asked 15 of our forward deployed engineers about their recent deployments, 14 said the infrastructure the agent needed wasn't in place when work began.",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "In this post, we describe the main pieces of infrastructure an enterprise needs and how teams can gather them so they don't discover what's missing on the first eval run.",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "A production-ready agent (and your evals) depends on the following pieces of infrastructure.",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "An agent runtime runs your agent at scale, the same way in evals and in production.",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "An agent release CI/CD pipeline runs newly tagged versions of your agent against regression eval sets prior to release, only promoting agents that pass the thresholds you're comfortable with.",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "We don't cover them in depth in this article, because most enterprises settle them when they first adopt Claude, not when they build a particular agent.",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "The evaluation harness takes the test cases and an agent config (2) and starts trials in the runtime (3).",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "The agent's tool calls go through the gateway to the frozen copy (4).",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "For the invoice agent, 100 test cases with five trials each is already 500 runs.",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Agent runtime A place to run the agent (usually a sandboxed container), plus the agent harness and the infrastructure that starts and manages runs Platform, security Security review of the sandbox and its outbound network access",
+        "sourceUrl": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+        "source": "Claude (claude.com articles)",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "checkedAt": "2026-12-15T07:35:54.803Z"
+      }
+    ],
+    "pageDate": "2026-12-14T00:00:00.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "INFRA"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 INFRA (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
