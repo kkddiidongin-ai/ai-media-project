@@ -237,13 +237,33 @@ async function geminiProvider(candidate, evidence, ctx) {
   if (!chk.ok) return { status: "skipped", error: chk.reason, model };
   state.inFlight = true;
   const usage = { inputTokens: 0, outputTokens: 0, costUsd: 0, attempts: 0 };
+  const sleep = ctx.sleep ?? wait;
+  // 일시 오류(5xx·timeout) 재시도: llmRetries회까지(최대 GEMINI_RETRY.maxRetries). 매 시도가 하루 예산 1회 · 간격 20초 규칙을 그대로 따른다
+  const retries = Math.max(0, Math.min(Number(ctx.limits.llmRetries) || 0, GEMINI_RETRY.maxRetries));
+  let timeoutMs = ctx.limits.llmTimeoutMs;
   try {
-    if (chk.waitMs > 0) await (ctx.sleep ?? wait)(chk.waitMs);
+    if (chk.waitMs > 0) await sleep(chk.waitMs);
     chk = checkGeminiBudget({ ...state, inFlight: false }, { now: now() });
     if (!chk.ok || chk.waitMs > 0) return { status: "skipped", error: chk.reason ?? "요청 간격 20초 미달 — 호출 안 함", model };
-    recordGeminiCall(state, now());
-    ctx.persist?.(); // 요청 전에 저장: 실행이 끊기거나 요청이 실패해도 사용량에 남는다
-    return await geminiRequest(candidate, evidence, ctx, { key, model, usage, state });
+    for (let attempt = 0; ; attempt++) {
+      recordGeminiCall(state, now());
+      ctx.persist?.(); // 요청 전에 저장: 실행이 끊기거나 요청이 실패해도 사용량에 남는다
+      const r = await geminiRequest(candidate, evidence, ctx, { key, model, usage, state, timeoutMs });
+      const transient = r.transient;
+      delete r.transient;
+      if (!transient) return r;
+      const tried = `${attempt + 1}회 시도`;
+      if (attempt >= retries) return { ...r, error: `${r.error} (${tried}, 일시 오류 재시도 끝)` };
+      // 다시 부르기 전에 예산·배치 확인 — 남은 예산이 없으면 재시도하지 않는다
+      if (ctx.budget.calls >= ctx.limits.maxLlmCalls) return { ...r, error: `${r.error} (${tried} · 이번 실행 배치 소진으로 재시도 안 함)` };
+      const backoff = Math.min(GEMINI_RETRY.maxDelayMs, GEMINI_RETRY.baseDelayMs * 2 ** attempt);
+      chk = checkGeminiBudget({ ...state, inFlight: false }, { now: now() });
+      if (!chk.ok) return { ...r, error: `${r.error} (${tried} · 재시도 안 함: ${chk.reason})` };
+      await sleep(Math.max(backoff, chk.waitMs));
+      chk = checkGeminiBudget({ ...state, inFlight: false }, { now: now() });
+      if (!chk.ok || chk.waitMs > 0) return { ...r, error: `${r.error} (${tried} · 재시도 안 함: ${chk.reason ?? "요청 간격 20초 미달"})` };
+      if (r.error === "timeout") timeoutMs = Math.min(GEMINI_RETRY.maxTimeoutMs, Math.round(timeoutMs * GEMINI_RETRY.timeoutGrowth));
+    }
   } finally {
     state.inFlight = false;
     ctx.persist?.();
@@ -267,7 +287,17 @@ export function geminiHttpError(status, bodyText = "", env = {}) {
   return redact(`HTTP ${status} · ${detail}`, env).slice(0, 200);
 }
 
-async function geminiRequest(candidate, evidence, ctx, { key, model, usage, state }) {
+/**
+ * Gemini 일시 오류 재시도 규칙 (2026-12-18, PR #86: 무료 등급 'HTTP 503 UNAVAILABLE · high demand'와 timeout으로 원고가 바로 실패)
+ *   - 대상: HTTP 500·502·503·504(본문이 RESOURCE_EXHAUSTED가 아닐 때)와 timeout만. 429·RESOURCE_EXHAUSTED는 지금처럼 즉시 중단.
+ *   - 4xx(400·403·404 등)·JSON 형식 오류·MAX_TOKENS·빈 응답은 다시 불러도 같으므로 재시도하지 않는다.
+ *   - 대기: 20초 → 40초 (최대 60초), 하루 예산의 요청 간격(20초)보다 짧지 않게. 재시도도 하루 예산 1회로 센다.
+ *   - timeout 뒤 재시도는 제한 시간을 1.5배(최대 120초)로 늘린다.
+ */
+export const GEMINI_RETRY = { maxRetries: 2, baseDelayMs: 20_000, maxDelayMs: 60_000, timeoutGrowth: 1.5, maxTimeoutMs: 120_000 };
+export const isTransientGeminiStatus = (status) => [500, 502, 503, 504].includes(status);
+
+async function geminiRequest(candidate, evidence, ctx, { key, model, usage, state, timeoutMs = ctx.limits.llmTimeoutMs }) {
   const prompt = buildPrompt(candidate, evidence, ctx);
   ctx.budget.calls++;
   usage.attempts++;
@@ -280,7 +310,7 @@ async function geminiRequest(candidate, evidence, ctx, { key, model, usage, stat
         contents: [{ role: "user", parts: [{ text: prompt }] }],
         generationConfig: { responseMimeType: "application/json", maxOutputTokens: ctx.limits.maxOutputTokens },
       }),
-      signal: AbortSignal.timeout(ctx.limits.llmTimeoutMs),
+      signal: AbortSignal.timeout(timeoutMs),
     });
     if (!res.ok) {
       const errText = res.status === 429 ? "" : String(await res.text().catch(() => "")).slice(0, 2000);
@@ -291,7 +321,7 @@ async function geminiRequest(candidate, evidence, ctx, { key, model, usage, stat
         state.exhausted = true;
         return { status: "skipped", error: "무료 등급 한도(429·RESOURCE_EXHAUSTED) — 재시도·유료 전환 없이 중단, 다음 날 작성", model, usage };
       }
-      return { status: "failed", error: geminiHttpError(res.status, errText, ctx.env), model, usage };
+      return { status: "failed", error: geminiHttpError(res.status, errText, ctx.env), model, usage, transient: isTransientGeminiStatus(res.status) };
     }
     const json = await res.json();
     usage.inputTokens = json.usageMetadata?.promptTokenCount ?? 0;
@@ -304,7 +334,8 @@ async function geminiRequest(candidate, evidence, ctx, { key, model, usage, stat
     if (!text.trim()) return { status: "failed", error: `빈 응답 (${c?.finishReason ?? "후보 없음"})`, model, usage };
     return { status: "ok", draft: parseJsonReply(text), model, usage };
   } catch (e) {
-    return { status: "failed", error: e?.name === "TimeoutError" ? "timeout" : e instanceof SyntaxError ? "JSON 형식 오류" : redact(String(e?.message ?? e), ctx.env).slice(0, 120), model, usage };
+    const timedOut = e?.name === "TimeoutError";
+    return { status: "failed", error: timedOut ? "timeout" : e instanceof SyntaxError ? "JSON 형식 오류" : redact(String(e?.message ?? e), ctx.env).slice(0, 120), model, usage, transient: timedOut };
   }
 }
 
