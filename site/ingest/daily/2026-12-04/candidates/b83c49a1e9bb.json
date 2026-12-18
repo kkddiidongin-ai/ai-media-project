@@ -1,0 +1,221 @@
+{
+  "id": "b83c49a1e9bb",
+  "date": "2026-12-04",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 10,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "NVIDIA",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+      "name": "NVIDIA Technical Blog",
+      "type": "official",
+      "publishedAt": "2026-12-03T18:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "b83c49a1e9bb",
+    "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+    "canonicalUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
+    "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+    "excerpt": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....",
+    "publishedAt": "2026-12-03T18:00:00.000Z",
+    "sourceId": "nvidia-developer",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://developer.nvidia.com/blog/feed",
+    "fetchedAt": "2026-12-04T11:01:02.123Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 16214,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile | NVIDIA Technical Blog",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "CUDA 13.5 introduces a preview of Tile/SIMT interoperability that lets tile kernels call device functions from supported NVIDIA SIMT libraries, avoiding intermediate data exchange through global memory.",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "The compiler uses tilelib files shipped with libraries such as MathDx Tile 0.5.0 , NVSHMEM 3.9.0 , and NVIDIA Warp 1.20.0 to select implementations that match tile shapes, data types, and target GPUs.",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Before CUDA 13.5, tile kernels could not call SIMT (single instruction, multiple threads) library device functions directly.",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "CUDA 13.5 introduces a preview of Tile/SIMT interoperability.",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "The tile compiler, tileiras , selects an implementation that fits the rest of the kernel, arranges the tile data to match it, allocates the required shared memory, inserts barriers if necessary, and links the SIMT code into the kernel.",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "In this implementation, a tile is a group of 32 query points; one thread block owns it and works through the Cholesky factor in panels of 64 rows, loading one panel at a time (the factor is shared by every tile and stays resident in L2).",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "CUDA 13.5 Tile/SIMT interop supports calls to a Warp function and a MathDx routine from a cuTile kernel, so the ray cast, the covariance gather, the Tensor Core updates, and the solves share one kernel:",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Enable the CUDA 13.5 Tile/SIMT interoperability preview",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Tile/SIMT interop is available in CUDA 13.5 as a preview, so you can start building with it now and tell us what works for you.",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "In CUDA 13.5, tile code can call the library functions that tilelibs provide.",
+        "sourceUrl": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "checkedAt": "2026-12-03T21:30:49.970Z"
+      }
+    ],
+    "pageDate": "2026-12-03T18:00:00.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "INFRA"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 INFRA (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
