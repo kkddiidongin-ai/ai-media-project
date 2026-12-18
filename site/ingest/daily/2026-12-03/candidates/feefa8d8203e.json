@@ -1,0 +1,212 @@
+{
+  "id": "feefa8d8203e",
+  "date": "2026-12-03",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 11,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Mistral",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "name": "Mistral AI",
+      "type": "official",
+      "publishedAt": "2026-12-02T10:46:44.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "feefa8d8203e",
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+    "canonicalUrl": "https://mistral.ai/news/keyrings-textorca-watermark",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "excerpt": "",
+    "publishedAt": "2026-12-02T10:46:44.000Z",
+    "sourceId": "mistral",
+    "sourceName": "Mistral AI",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://mistral.ai/news/rss",
+    "fetchedAt": "2026-12-03T12:32:13.903Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 25426,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding | Mistral • • • • • • • • • • • • Skip to content Research",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "At matched diversity cost on 256-token ML4 outputs and 0.1% FPR target, Keyrings and Keyrings + Copula detect 91–95% of watermarked responses, ahead of comparable SynthID-Text, textGrain, and TextSeal-2 (both official and with TextOrca), and keep that lead on Qwen3.6-27B and Q…",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "In the rest of this post we describe Keyrings , which restores diversity via banks of hidden keys (and optionally Gaussian-copula mixing); TextOrca , an exact closed-form probability-binned detector that avoids calibration and also boosts existing TextSeal outputs; and a share…",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "We evaluate on three models: ML4 (FP8) under plain autoregressive decoding (AR) and DSpark speculative decoding, Qwen3.6-27B and Qwen3.5-9B (AR and speculative decoding with their native MTP draft heads).",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Detection (TPR at 256 tokens, nominal FPR 0.1%) vs. diversity cost (ΔSB@256) across all six model × decoding cohorts: ML4 (top), Qwen3.6-27B (middle), and Qwen3.5-9B (bottom), under autoregressive decoding (left) and speculative decoding (right).",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Against TextSeal-2 + TextOrca ρ0.8 (89.5% at +3.1; 74.2% official), Keyrings m8/L16 (+4.7 [+0.6, +9.7]) and Keyrings + Copula m8/L4 (+5.6 [+2.2, +9.6]) lead significantly, while Keyrings + Copula m8/L16 (+1.8 [−1.9, +6.0]) ties at one-tenth the distortion (+0.3 vs. +3.1).",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Under DSpark speculative decoding, the finalists keep their ordering (88.4% / 90.3% / 83.8%); SynthID-Text drops to ≤ 19.5% with its binomial detector (≤ 27.0% with weighted-mean or trained Bayesian detectors — we have not diagnosed why).",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Keyrings and Keyrings + Copula with the same m and L share a detector and cluster tightly around the 0.1% target (dashed line), whereas TextSeal-2's official entropy detector exhibits a heavy right tail reaching 5.34%.",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "On DSpark speculative decoding , Keyrings and Keyrings + Copula sustain 0.74–0.76× stock throughput at concurrency 1 and 0.33× at concurrency 160 — over 3× faster than TextSeal-2 at max concurrency (0.10×) and already faster than AR Keyrings up to concurrency 8.",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Crucially, inside our relay engine the watermark itself adds zero overhead (1.00× vs. the unwatermarked relay control) and leaves the speculative draft-token acceptance rate unchanged: 0.449 for Keyrings and 0.448–0.453 for Keyrings + Copula, vs.",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "For speculative decoding (Leviathan, Kalman, and Matias, 2023), Hu and Huang (2024) analyze the fundamental trade-off between watermark strength and speculative acceptance, He et al.",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "source": "Mistral AI",
+        "publishedAt": "2026-12-02T10:46:44.000Z",
+        "checkedAt": "2026-12-02T17:25:33.159Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 2,
+    "signals": [
+      "SECURITY"
+    ],
+    "strongSignal": true,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 SECURITY (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
