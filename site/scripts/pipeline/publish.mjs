@@ -21,7 +21,15 @@ import { buildPackage, writePackage } from "../daily/apply-editorial-package.mjs
 export const PUBLICATIONS_FILE = path.join(ROOT, "ingest", "publications.json");
 const SITE_URL = "https://aimajung.com";
 
-export const loadPublications = (file = PUBLICATIONS_FILE) => readJson(file, []);
+/**
+ * 승인자 이름 형식: 영문·숫자·_ . - 공백 2~60자, 끝에 GitHub 앱 계정 표시 "[bot]"을 붙일 수 있다.
+ * DAILY가 `gh workflow run`(GITHUB_TOKEN)으로 publish.yml을 부르면 github.actor가 "github-actions[bot]"이 된다 —
+ * 대괄호를 막으면 자동 발행이 매번 승인 단계에서 멈춘다 (2026-12-07~).
+ */
+export const APPROVER_RE = /^[\w.\- ]{2,60}(?:\[bot\])?$/;
+export const isValidApprover = (s) => typeof s === "string" && APPROVER_RE.test(s);
+
+export const loadPublications =(file = PUBLICATIONS_FILE) => readJson(file, []);
 export function savePublications(list, file = PUBLICATIONS_FILE) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, JSON.stringify(list, null, 2) + "\n");
@@ -46,7 +54,8 @@ export function publishApproved(o) {
   const log = o.log ?? console.log;
   const now = o.now ?? new Date().toISOString();
   const runStep = o.runStep ?? npmRun;
-  if (!o.approvedBy || !/^[\w.\- ]{2,60}$/.test(o.approvedBy)) return { ok: false, stage: "approval", problems: ["승인자(--approved-by)가 없음 — 승인 없이 발행하지 않는다"] };
+  if (!o.approvedBy) return { ok: false, stage: "approval", problems: ["승인자(--approved-by)가 없음 — 승인 없이 발행하지 않는다"] };
+  if (!isValidApprover(o.approvedBy)) return { ok: false, stage: "approval", problems: [`승인자(--approved-by) 형식이 올바르지 않음: ${JSON.stringify(String(o.approvedBy).slice(0, 80))} — 영문·숫자·_ . - 공백 2~60자(끝에 [bot] 허용)`] };
   if (o.mode === "auto" && String(process.env.AUTO_PUBLISH_ENABLED ?? "") !== "true" && !o.allowAuto) return { ok: false, stage: "approval", problems: ["자동 발행이 꺼져 있음 (AUTO_PUBLISH_ENABLED=true가 아님)"] };
   // Phase 7.3: Gemini가 쓴 원고는 사람이 실행한 발행(manual)으로만 나간다 — 자동 발행 대상에서 뺀다
   // 2026-12: 운영자가 AUTO_PUBLISH_AI_DRAFTS=true로 켜면 자동 QA(PUBLISHABLE)를 통과한 Gemini 원고도 자동 발행한다

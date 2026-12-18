@@ -308,10 +308,10 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
   const cand = { title: "t", sourceName: "S", url: "https://x.test/a", publishedAt: "2026-10-15T00:00:00Z" };
   const ev = { ledger: [] };
   const okReply = () => new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: '{"title":"x"}' }] } }], usageMetadata: {} }), { status: 200 });
-  const gctx = ({ env = {}, state = {}, fetch, clock = fakeClock(), maxLlmCalls = 50 } = {}) => ({
+  const gctx = ({ env = {}, state = {}, fetch, clock = fakeClock(), maxLlmCalls = 50, limits = {} } = {}) => ({
     provider: "gemini",
     env: { GEMINI_API_KEY: KEY, DAILY_GEMINI_FREE_TIER_CONFIRMED: "true", DAILY_GEMINI_BILLING_TIER: "free", ...env },
-    limits: { ...lib.DEFAULTS, maxLlmCalls },
+    limits: { ...lib.DEFAULTS, maxLlmCalls, ...limits },
     budget: { calls: 0, inputTokens: 0, outputTokens: 0, costUsd: 0 },
     categories: ["PRODUCT_UPDATE"],
     topics: [],
@@ -356,7 +356,8 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
     const clock = fakeClock();
     const state = {};
     let n = 0;
-    const f = async () => (++n % 2 ? new Response("{}", { status: 500 }) : okReply());
+    // 실패는 재시도하지 않는 400으로 (5xx는 2026-12-18부터 일시 오류로 재시도 — 아래 7.3-6b)
+    const f = async () => (++n % 2 ? new Response("{}", { status: 400 }) : okReply());
     const res = [];
     for (let i = 0; i < 26; i++) res.push((await providers.generateArticle(cand, ev, gctx({ state, fetch: f, clock }))).status);
     eq(n, 24, "요청 수");
@@ -392,17 +393,108 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
     }
   });
 
-  await t("7.3-6b 503: 재시도 없이 실패 기록 · Google 오류 status·message 남김 · 한도 중단 아님 · 키 노출 없음", async () => {
+  await t("7.3-6b 503 계속: 제한된 재시도(기본 1회) 뒤 실패 기록 · Google 오류 status·message 남김 · 한도 중단 아님 · 키 노출 없음", async () => {
     const state = {};
+    const clock = fakeClock();
     const body = JSON.stringify({ error: { code: 503, message: `The model is overloaded. key=${KEY}`, status: "UNAVAILABLE" } });
     const f = counter(() => new Response(body, { status: 503 }));
-    const r = await providers.generateArticle(cand, ev, gctx({ state, fetch: f }));
-    eq([r.status, f.n, state.calls, state.exhausted, r.usage.attempts], ["failed", 1, 1, false, 1]);
-    ok(r.error.startsWith("HTTP 503 · UNAVAILABLE: The model is overloaded."), r.error);
+    const r = await providers.generateArticle(cand, ev, gctx({ state, fetch: f, clock }));
+    eq([r.status, f.n, state.calls, state.exhausted, r.usage.attempts], ["failed", 2, 2, false, 2]);
+    ok(r.error.startsWith("HTTP 503 · UNAVAILABLE: The model is overloaded.") && /2회 시도, 일시 오류 재시도 끝/.test(r.error), r.error);
+    eq(clock.slept, [20_000], "재시도 전 백오프 20초 (요청 간격 20초 이상)");
     ok(!r.error.includes(KEY) && r.error.includes("[REDACTED]"), "키 지움");
     ok(/본문 Google 오류 형식 아님: <html>/.test(providers.geminiHttpError(503, "<html>\n busy </html>")), "비 JSON 본문");
     eq(providers.geminiHttpError(500, ""), "HTTP 500 · 본문 없음");
     ok(providers.geminiHttpError(503, JSON.stringify({ error: { message: "x".repeat(500) } })).length <= 200, "200자");
+  });
+
+  await t("2026-12-18 Gemini 일시 오류 재시도: 503→성공 · 500·502·504 재시도 · 백오프 20→40초 · 최대 2회 상한", async () => {
+    // PR #86 실제 오류: 'HTTP 503 · UNAVAILABLE: This model is currently experiencing high demand.' → 다시 부르면 대개 성공
+    const busy = JSON.stringify({ error: { code: 503, message: "This model is currently experiencing high demand. Spikes in demand are usually temporary.", status: "UNAVAILABLE" } });
+    for (const code of [503, 500, 502, 504]) {
+      const clock = fakeClock();
+      const state = {};
+      let n = 0;
+      const f = async () => (++n === 1 ? new Response(busy, { status: code }) : okReply());
+      const r = await providers.generateArticle(cand, ev, gctx({ state, fetch: f, clock }));
+      eq([r.status, n, state.calls, r.usage.attempts, state.exhausted ?? false, state.inFlight], ["ok", 2, 2, 2, false, false], `HTTP ${code} 한 번 뒤 성공`);
+      eq(clock.slept, [20_000], `HTTP ${code} 백오프`);
+    }
+    // 재시도 2회(상한): 20초 → 40초, 총 3번 요청
+    const clock = fakeClock();
+    const f = counter(() => new Response(busy, { status: 503 }));
+    const r = await providers.generateArticle(cand, ev, gctx({ state: {}, fetch: f, clock, limits: { llmRetries: 2 } }));
+    eq([r.status, f.n, r.usage.attempts], ["failed", 3, 3]);
+    eq(clock.slept, [20_000, 40_000], "지수 백오프");
+    ok(/3회 시도/.test(r.error), r.error);
+    // 설정을 크게 줘도 2회를 넘지 않음 · 0이면 재시도 안 함
+    const big = counter(() => new Response(busy, { status: 503 }));
+    await providers.generateArticle(cand, ev, gctx({ state: {}, fetch: big, limits: { llmRetries: 9 } }));
+    eq(big.n, 1 + providers.GEMINI_RETRY.maxRetries, "재시도 상한");
+    const none = counter(() => new Response(busy, { status: 503 }));
+    await providers.generateArticle(cand, ev, gctx({ state: {}, fetch: none, limits: { llmRetries: 0 } }));
+    eq(none.n, 1, "llmRetries=0");
+  });
+
+  await t("2026-12-18 Gemini timeout 재시도: 제한 시간 1.5배(최대 120초)로 늘려 다시 · 계속 timeout이면 실패", async () => {
+    const orig = AbortSignal.timeout;
+    const asked = [];
+    AbortSignal.timeout = (ms) => (asked.push(ms), orig.call(AbortSignal, 3_600_000));
+    try {
+      const tErr = () => Object.assign(new Error("The operation was aborted due to timeout"), { name: "TimeoutError" });
+      let n = 0;
+      const f = async () => {
+        if (++n === 1) throw tErr();
+        return okReply();
+      };
+      const clock = fakeClock();
+      const r = await providers.generateArticle(cand, ev, gctx({ state: {}, fetch: f, clock }));
+      eq([r.status, n, r.usage.attempts], ["ok", 2, 2], "timeout 한 번 뒤 성공");
+      eq(asked, [60_000, 90_000], "제한 시간 60초 → 90초");
+      asked.length = 0;
+      const always = counter(async () => {
+        throw tErr();
+      });
+      const r2 = await providers.generateArticle(cand, ev, gctx({ state: {}, fetch: always, limits: { llmRetries: 2 } }));
+      eq([r2.status, always.n], ["failed", 3]);
+      eq(asked, [60_000, 90_000, 120_000], "최대 120초");
+      ok(/^timeout \(3회 시도, 일시 오류 재시도 끝\)$/.test(r2.error), r2.error);
+    } finally {
+      AbortSignal.timeout = orig;
+    }
+  });
+
+  await t("2026-12-18 재시도하지 않는 경우: 429·RESOURCE_EXHAUSTED(503 본문 포함)는 즉시 중단 · 4xx·네트워크 오류·JSON 오류는 1번 · 예산 끝이면 재시도 안 함", async () => {
+    // 한도는 상태 코드가 5xx여도 본문이 RESOURCE_EXHAUSTED면 재시도 없이 그날 중단
+    for (const reply of [() => new Response("{}", { status: 429 }), () => new Response('{"error":{"status":"RESOURCE_EXHAUSTED"}}', { status: 503 })]) {
+      const state = {};
+      const f = counter(reply);
+      const r = await providers.generateArticle(cand, ev, gctx({ state, fetch: f, limits: { llmRetries: 2 } }));
+      eq([r.status, f.n, state.exhausted], ["skipped", 1, true]);
+    }
+    for (const [name, reply] of [
+      ["400", () => new Response('{"error":{"status":"INVALID_ARGUMENT"}}', { status: 400 })],
+      ["404", () => new Response("{}", { status: 404 })],
+      ["501", () => new Response("{}", { status: 501 })],
+      ["JSON 형식 오류", () => new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: "not json" }] } }] }), { status: 200 })],
+      ["네트워크", async () => { throw new TypeError("fetch failed"); }],
+    ]) {
+      const f = counter(reply);
+      const r = await providers.generateArticle(cand, ev, gctx({ state: {}, fetch: f, limits: { llmRetries: 2 } }));
+      eq([r.status, f.n], ["failed", 1], name);
+    }
+    // 하루 예산 24회 중 23회를 쓴 상태: 503 뒤 재시도하지 않고 예산 사유를 남김 (24회를 넘지 않음)
+    const clock = fakeClock();
+    const state = { day: G.pacificDay(clock.now()), calls: 23, lastAt: clock.now() - 60_000 };
+    const f = counter(() => new Response("{}", { status: 503 }));
+    const r = await providers.generateArticle(cand, ev, gctx({ state, fetch: f, clock, limits: { llmRetries: 2 } }));
+    eq([r.status, f.n, state.calls], ["failed", 1, 24]);
+    ok(/재시도 안 함: AI마중 Gemini 하루 예산 24회 소진/.test(r.error), r.error);
+    // 이번 실행 배치(maxLlmCalls)가 끝났으면 재시도 안 함
+    const b = counter(() => new Response("{}", { status: 503 }));
+    const rb = await providers.generateArticle(cand, ev, gctx({ state: {}, fetch: b, maxLlmCalls: 1, limits: { llmRetries: 2 } }));
+    eq([rb.status, b.n], ["failed", 1]);
+    ok(/배치 소진으로 재시도 안 함/.test(rb.error), rb.error);
   });
 
   await t("7.3-7 동시 요청 1개 · 사용 기록 없으면 차단 · 실행끼리 같은 예산 (대기열 파일)", async () => {
@@ -479,6 +571,28 @@ await t("무료 생성 성공: 원고·QA·생성 통계 기록, 응답 형식 �
     const r = pub.publishApproved({ doc, approvedBy: "auto-bot", mode: "auto", allowAuto: true, env: { AUTO_PUBLISH_AI_DRAFTS: "" }, runId: "t", runStep: () => ({ ok: true, out: "" }), publicationsFile: path.join(tmp, `pub-${rid()}.json`) });
     eq([r.ok, r.stage], [false, "approval"]);
     ok(/자동 발행 불가/.test(r.problems[0]), r.problems[0]);
+  });
+
+  await t("2026-12 승인자 형식: github-actions[bot](자동 발행 액터)은 통과 · 빈 값·잘못된 형식은 승인 단계에서 막음", async () => {
+    for (const good of ["github-actions[bot]", "aimajung-daily[bot]", "kkddiidongin-ai", "auto-bot", "editor", "Kim Editor"]) ok(pub.isValidApprover(good), `허용 ${good}`);
+    for (const bad of ["", "x", "[bot]", "github-actions[bot] ", "a[bot]x", "evil[admin]", "a;rm -rf", "$(id)", "a\nb", "a".repeat(61), null, undefined]) ok(!pub.isValidApprover(bad), `거부 ${JSON.stringify(bad)}`);
+    const doc = { drafts: [{ verdict: "PUBLISHABLE", story: { slug: "g-1" }, generation: { provider: "gemini" } }] };
+    const call = (approvedBy) => {
+      try {
+        return pub.publishApproved({ doc, approvedBy, mode: "auto", allowAuto: true, env: { AUTO_PUBLISH_AI_DRAFTS: "true" }, runId: "t", runStep: () => ({ ok: true, out: "" }), publicationsFile: path.join(tmp, `pub-${rid()}.json`) });
+      } catch {
+        return null; // 승인 단계 뒤(원고 반영)의 실패는 이 시험의 대상이 아님
+      }
+    };
+    // 실제 장애(2026-12-07~): publish.yml이 --approved-by "github-actions[bot]"을 넘겨 '승인자가 없음'으로 매번 실패했다
+    const r = call("github-actions[bot]");
+    ok(r?.stage !== "approval", `github-actions[bot]은 승인 단계 통과: ${JSON.stringify(r?.problems)}`);
+    const none = call("");
+    eq([none.ok, none.stage], [false, "approval"]);
+    ok(/승인자\(--approved-by\)가 없음/.test(none.problems[0]), none.problems[0]);
+    const bad = call("evil[admin]");
+    eq([bad.ok, bad.stage], [false, "approval"]);
+    ok(/형식이 올바르지 않음/.test(bad.problems[0]), bad.problems[0]);
   });
 
   await t("2026-12 글꼴 내려받기 실패 판별", async () => {
