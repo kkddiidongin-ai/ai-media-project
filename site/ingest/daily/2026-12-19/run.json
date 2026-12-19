@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "mode": "draft",
-  "startedAt": "2026-12-18T16:11:48.069Z",
+  "startedAt": "2026-12-19T01:12:52.011Z",
   "status": "INCOMPLETE",
   "limits": {
     "windowDays": 3,
@@ -34,11 +34,11 @@
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 1474,
-      "matched": 1474,
-      "found": 1474,
-      "inWindow": 4,
-      "kept": 4,
+      "parsed": 1481,
+      "matched": 1481,
+      "found": 1481,
+      "inWindow": 11,
+      "kept": 11,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
@@ -60,7 +60,7 @@
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 639,
+      "parsed": 641,
       "matched": 288,
       "found": 8,
       "inWindow": 0,
@@ -138,11 +138,11 @@
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 343,
-      "matched": 22,
+      "parsed": 331,
+      "matched": 20,
       "found": 5,
-      "inWindow": 1,
-      "kept": 1,
+      "inWindow": 3,
+      "kept": 3,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
@@ -184,28 +184,51 @@
       "id": "google-ai",
       "name": "Google (The Keyword · AI)",
       "status": "success",
-      "requests": 1,
+      "requests": 14,
       "http": {
         "status": 200,
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 12030,
-      "matched": 1733,
-      "found": 0,
-      "inWindow": 0,
-      "kept": 0,
+      "parsed": 12032,
+      "matched": 1735,
+      "found": 13,
+      "inWindow": 2,
+      "kept": 2,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
       },
-      "undated": 0,
-      "health": "OK",
-      "healthReasons": [],
-      "healthNote": "NO_NEW",
+      "undated": 11,
+      "undatedItems": [
+        {
+          "title": "Gemini App",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/"
+        },
+        {
+          "title": "Gemini Notebook",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/"
+        },
+        {
+          "title": "Gemini Models",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/"
+        },
+        {
+          "title": "Google Research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/"
+        },
+        {
+          "title": "Google Labs",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/"
+        }
+      ],
+      "health": "WARNING",
+      "healthReasons": [
+        "발행일을 확인하지 못한 글 11건 (후보에서 제외)"
+      ],
       "lastOkDate": "2026-12-19",
-      "lastItemDate": "2026-12-18",
-      "zeroStreak": 1
+      "lastItemDate": "2026-12-19",
+      "zeroStreak": 0
     },
     {
       "id": "microsoft",
@@ -248,8 +271,8 @@
       "parsed": 10,
       "matched": 10,
       "found": 10,
-      "inWindow": 2,
-      "kept": 2,
+      "inWindow": 3,
+      "kept": 3,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
@@ -380,8 +403,8 @@
       "parsed": 20,
       "matched": 20,
       "found": 20,
-      "inWindow": 9,
-      "kept": 9,
+      "inWindow": 12,
+      "kept": 12,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
@@ -425,17 +448,17 @@
       "id": "github-changelog",
       "name": "GitHub Changelog",
       "status": "success",
-      "requests": 2,
+      "requests": 3,
       "http": {
         "status": 200,
         "redirected": true,
         "finalUrl": "https://blog.github.com/changelog/feed/"
       },
-      "parsed": 20,
-      "matched": 20,
-      "found": 20,
-      "inWindow": 12,
-      "kept": 12,
+      "parsed": 30,
+      "matched": 30,
+      "found": 30,
+      "inWindow": 14,
+      "kept": 14,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
@@ -462,8 +485,8 @@
       "parsed": 150,
       "matched": 150,
       "found": 150,
-      "inWindow": 2,
-      "kept": 2,
+      "inWindow": 7,
+      "kept": 7,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
@@ -636,20 +659,18 @@
       "parsed": 20,
       "matched": 20,
       "found": 20,
-      "inWindow": 0,
-      "kept": 0,
+      "inWindow": 1,
+      "kept": 1,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
       },
       "undated": 0,
-      "health": "WARNING",
-      "healthReasons": [
-        "기간 안 새 글 0건 8회 연속 (마지막 수집 2026-12-11)"
-      ],
+      "health": "OK",
+      "healthReasons": [],
       "lastOkDate": "2026-12-19",
-      "lastItemDate": "2026-12-11",
-      "zeroStreak": 8
+      "lastItemDate": "2026-12-19",
+      "zeroStreak": 0
     },
     {
       "id": "techcrunch",
@@ -742,8 +763,8 @@
       "parsed": 100,
       "matched": 100,
       "found": 100,
-      "inWindow": 1,
-      "kept": 1,
+      "inWindow": 4,
+      "kept": 4,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
@@ -822,8 +843,8 @@
       "parsed": 100,
       "matched": 100,
       "found": 100,
-      "inWindow": 6,
-      "kept": 6,
+      "inWindow": 7,
+      "kept": 7,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
@@ -865,28 +886,29 @@
     {
       "id": "kakao-tech",
       "name": "Kakao Tech",
-      "status": "failed",
-      "requests": 0,
-      "http": {},
-      "parsed": null,
-      "matched": null,
-      "found": 0,
-      "inWindow": 0,
-      "kept": 0,
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://tech.kakao.com/feed"
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 1,
+      "kept": 1,
       "since": "2026-12-16",
       "coverage": {
         "complete": true
       },
       "undated": 0,
-      "errors": [
-        "fetch failed"
-      ],
-      "health": "FAILED",
+      "health": "WARNING",
       "healthReasons": [
-        "요청 실패 (failed)"
+        "리다이렉트 → https://tech.kakao.com/feed"
       ],
-      "lastOkDate": "2026-12-18",
-      "lastItemDate": "2026-12-18",
+      "lastOkDate": "2026-12-19",
+      "lastItemDate": "2026-12-19",
       "zeroStreak": 0
     },
     {
@@ -948,28 +970,29 @@
     {
       "id": "etnews",
       "name": "전자신문",
-      "status": "failed",
-      "requests": 0,
-      "http": {},
-      "parsed": null,
-      "matched": null,
-      "found": 0,
-      "inWindow": 0,
-      "kept": 0,
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 30,
+      "matched": 30,
+      "found": 30,
+      "inWindow": 9,
+      "kept": 9,
       "since": "2026-12-16",
       "coverage": {
-        "complete": true
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-16)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-18"
       },
       "undated": 0,
-      "errors": [
-        "fetch failed"
-      ],
-      "health": "FAILED",
-      "healthReasons": [
-        "요청 실패 (failed)"
-      ],
-      "lastOkDate": "2026-12-18",
-      "lastItemDate": "2026-12-18",
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-19",
+      "lastItemDate": "2026-12-19",
       "zeroStreak": 0
     },
     {
@@ -1002,29 +1025,29 @@
     }
   ],
   "sourceHealth": {
-    "OK": 20,
-    "WARNING": 6,
+    "OK": 21,
+    "WARNING": 7,
     "DEGRADED": 3,
-    "FAILED": 2,
+    "FAILED": 0,
     "SKIPPED": 9
   },
   "counts": {
-    "collected": 596,
+    "collected": 633,
     "carriedFromQueue": 60,
-    "NEW": 645,
+    "NEW": 679,
     "UPDATE_EXISTING": 0,
-    "DUPLICATE": 4,
-    "UNCERTAIN": 7,
-    "PUBLISH": 1,
-    "HOLD": 379,
-    "EXCLUDE": 276,
-    "shortlisted": 16,
-    "evidenceChecked": 16,
-    "drafts": 3,
+    "DUPLICATE": 5,
+    "UNCERTAIN": 9,
+    "PUBLISH": 6,
+    "HOLD": 396,
+    "EXCLUDE": 291,
+    "shortlisted": 28,
+    "evidenceChecked": 28,
+    "drafts": 10,
     "draftQa": {
-      "PASS": 1,
+      "PASS": 6,
       "REVIEW": 0,
-      "FAIL": 2
+      "FAIL": 4
     },
     "validationFailures": 0,
     "generationSkippedOrFailed": 0
@@ -1032,13 +1055,13 @@
   "llm": {
     "provider": "gemini",
     "model": "gemini-3.1-flash-lite",
-    "calls": 3,
-    "inputTokens": 7792,
-    "outputTokens": 1971,
+    "calls": 8,
+    "inputTokens": 21283,
+    "outputTokens": 5705,
     "estimatedCostUsd": 0,
     "generation": {
-      "attempted": 3,
-      "ok": 3,
+      "attempted": 8,
+      "ok": 8,
       "failed": 0,
       "skipped": 0,
       "successRate": 1,
@@ -1053,7 +1076,7 @@
       "evidence": 60,
       "draft": 0,
       "meta": 0,
-      "retrySources": 2
+      "retrySources": 0
     },
     "carriedIn": {
       "evidence": 60,
@@ -1061,8 +1084,8 @@
     },
     "resolvedFromQueue": 0,
     "processed": {
-      "evidenceFetches": 16,
-      "drafted": 3
+      "evidenceFetches": 15,
+      "drafted": 8
     },
     "coverageGaps": [
       {
@@ -1076,6 +1099,11 @@
         "reason": "피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-16)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
       },
       {
+        "id": "etnews",
+        "name": "전자신문",
+        "reason": "피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-16)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
         "id": "arxiv-cs-ai",
         "name": "arXiv cs.AI (신규 논문)",
         "reason": "피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-16)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
@@ -1085,6 +1113,213 @@
     "queueFile": "pipeline-queue.json"
   },
   "items": [
+    {
+      "id": "7937d54a3be5",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "d7e1ba763c15",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 CONSUMER (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "3aeade938fba",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·API_PLATFORM·CONSUMER (우선순위 8)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)",
+        "초안 QA FAIL: 모델·버전 'GPT-Live 1' — 근거에는 GPT-Live 1.2 brings, GPT-Live 1.2 with · products의 'GPT-Live-1.2 Quip'가 근거에 없음"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM",
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "82e2ef08ecd1",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 CONSUMER (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "d0c14dbf5a76",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "73dd2a7b8870",
+      "title": "Market beyond your means",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 CONSUMER (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "d89c0cd582d7",
+      "title": "From better models to faster inference with Etched",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 INFRA (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 8,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
     {
       "id": "7379159793ef",
       "title": "Global post-election report",
@@ -1184,6 +1419,70 @@
       "stage": "metadata"
     },
     {
+      "id": "f9d3c054037b",
+      "title": "Seven security projects for defenders to start now",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 SECURITY·SECURITY_MENTION (우선순위 6)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY",
+        "SECURITY_MENTION"
+      ],
+      "company": "Anthropic",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "6b880b97414b",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "source": "Claude (claude.com articles)",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 SECURITY_MENTION·INFRA (우선순위 6)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY_MENTION",
+        "INFRA"
+      ],
+      "company": "Anthropic",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
       "id": "fd1261980777",
       "title": "Morgan Stanley works with Claude",
       "source": "Claude (claude.com articles)",
@@ -1246,6 +1545,81 @@
       "company": "Google",
       "stage": "metadata",
       "carriedFrom": "2026-12-17"
+    },
+    {
+      "id": "fb9ba942e81c",
+      "title": "Introducing Gemini Helium",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "introducing-gemini-4-neon",
+      "decision": "HOLD",
+      "reasons": [
+        "중복 불확실: 원문 제목이 기존 기사와 비슷함 (0.50)"
+      ],
+      "score": 7,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "6bce76f2428a",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "2d45cb422814",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "source": "Meta Newsroom",
+      "publishedAt": "2026-12-18T20:00:47.000Z",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·INFRA (우선순위 7)",
+        "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "Meta",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact"
+      ],
+      "suggestedDepth": "STANDARD"
     },
     {
       "id": "1347dd0f53a7",
@@ -1561,6 +1935,93 @@
       "stage": "metadata"
     },
     {
+      "id": "e8a3a402c6ac",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·AVAILABILITY·API_PLATFORM (우선순위 13)",
+        "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 13,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "f297deb1ca68",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Amazon",
+      "stage": "metadata"
+    },
+    {
+      "id": "892b55076662",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-18T18:17:12.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 API_PLATFORM (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
       "id": "f17cd330eb80",
       "title": "Build and refine dashboards through conversation in AWS Quick",
       "source": "AWS Machine Learning Blog",
@@ -1797,6 +2258,60 @@
       "stage": "metadata"
     },
     {
+      "id": "75a9bf7d0639",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-18T19:18:01.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "5fcd222e1512",
+      "title": "Gemini Helium in GitHub Copilot",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-18T18:58:43.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 AVAILABILITY (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY"
+      ],
+      "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
       "id": "5cd848dde971",
       "title": "AI Scan adds alerts for weak and classical cryptography",
       "source": "GitHub Changelog",
@@ -1836,14 +2351,13 @@
       "source": "GitHub Changelog",
       "publishedAt": "2026-12-18T13:32:36.000Z",
       "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "PUBLISH",
+      "duplicate": "DUPLICATE",
+      "matchSlug": "separate-policy-copilot-github-mobile",
+      "decision": "EXCLUDE",
       "reasons": [
-        "사건 신호 PRODUCT_LAUNCH·AVAILABILITY (우선순위 8)",
-        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+        "중복: 같은 원문으로 쓴 기사가 있음"
       ],
-      "score": 8,
+      "score": 6,
       "importance": 2,
       "contentType": "NEWS",
       "typePenalty": 0,
@@ -1852,17 +2366,7 @@
         "AVAILABILITY"
       ],
       "company": "GitHub",
-      "stage": "evidence",
-      "evidenceStatus": "OK",
-      "distinctFacts": 11,
-      "sufficiency": "SUFFICIENT_STANDARD",
-      "deepMissing": [
-        "importance",
-        "contextNeed",
-        "evidenceQuality",
-        "standardWouldOmit"
-      ],
-      "suggestedDepth": "STANDARD"
+      "stage": "metadata"
     },
     {
       "id": "1938c173d879",
@@ -2118,6 +2622,123 @@
       "carriedFrom": "2026-12-16"
     },
     {
+      "id": "b02f22995d4e",
+      "title": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T22:14:01.686Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "make-learning-more-engaging-immersive-audio-overviews",
+      "decision": "HOLD",
+      "reasons": [
+        "중복 불확실: 원문 제목이 기존 기사와 비슷함 (0.50)"
+      ],
+      "score": 2,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PREVIEW"
+      ],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "0c4d92c63b30",
+      "title": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T21:07:37.097Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "9d3b7f29b69e",
+      "title": "Choose from 200+ regional voices for voiceovers in Google Vids",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T18:54:16.004Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "a06bb67e4996",
+      "title": "Introducing Gemini Helium in Google Workspace",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T16:41:46.842Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL·PRODUCT_LAUNCH·CONSUMER (우선순위 10)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)",
+        "초안 QA FAIL: products의 'Google Sheets'가 근거에 없음 · products의 'Google Slides'가 근거에 없음"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "c6d970791a67",
+      "title": "Find and organize your AI agents in the new Agents section in Google Chat",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T16:18:56.232Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
       "id": "0bb7759f1f2a",
       "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
       "source": "Google Workspace Updates",
@@ -2202,9 +2823,10 @@
       "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
       "duplicate": "NEW",
       "matchSlug": null,
-      "decision": "HOLD",
+      "decision": "PUBLISH",
       "reasons": [
-        "근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음"
+        "사건 신호 PARTNERSHIP·KOREA (우선순위 11)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
       ],
       "score": 11,
       "importance": 3,
@@ -2216,16 +2838,13 @@
       ],
       "company": "Samsung",
       "stage": "evidence",
-      "evidenceStatus": "TIMEOUT",
-      "distinctFacts": 0,
-      "sufficiency": "INSUFFICIENT",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
       "deepMissing": [
-        "importance",
-        "distinctFacts",
-        "evidenceQuality",
-        "standardWouldOmit"
+        "importance"
       ],
-      "suggestedDepth": null
+      "suggestedDepth": "STANDARD"
     },
     {
       "id": "d0dae09765d6",
@@ -2322,6 +2941,86 @@
       "stage": "metadata"
     },
     {
+      "id": "d1cc674af69d",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-18T22:55:08.000Z",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Ars Technica",
+      "stage": "metadata"
+    },
+    {
+      "id": "d78bbcf7d262",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 THOUGHT_LEADERSHIP — 강한 사건 신호 없음"
+      ],
+      "score": 0,
+      "importance": 0,
+      "contentType": "THOUGHT_LEADERSHIP",
+      "typePenalty": -2,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "31f53144efef",
+      "title": "Mathematical proof discovery with Gemini",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "8f6c1dc47e7f",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-12-18T16:53:57.000Z",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
       "id": "fa3cb8f4cc19",
       "title": "Building planetary resilience against disease outbreaks",
       "source": "Google Research Blog",
@@ -2340,6 +3039,38 @@
       "signals": [],
       "company": "Google",
       "stage": "metadata"
+    },
+    {
+      "id": "d956c71f85e9",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "PUBLISH",
+      "reasons": [
+        "사건 신호 INFRA·MODEL_MENTION (우선순위 6)",
+        "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "MODEL_MENTION"
+      ],
+      "company": "NVIDIA",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact"
+      ],
+      "suggestedDepth": "STANDARD"
     },
     {
       "id": "bb6f3f5d4777",
@@ -2490,6 +3221,72 @@
       "stage": "metadata"
     },
     {
+      "id": "894b6dd3830b",
+      "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+      "source": "Kakao Tech",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "url": "https://tech.kakao.com/posts/856",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-18 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "Kakao Tech",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-18"
+    },
+    {
+      "id": "0c07f09df78a",
+      "title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T07:00:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218592",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "21d40864197c",
+      "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T06:07:52.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
       "id": "700f9afe07cd",
       "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
       "source": "AI타임스",
@@ -2534,7 +3331,7 @@
     },
     {
       "id": "aa99cb97b723",
-      "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 걸리던 분석도 수분 만에",
+      "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 분석 수분 만에",
       "source": "AI타임스",
       "publishedAt": "2026-12-18T16:38:31.000Z",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
@@ -3550,48 +4347,46 @@
       "stage": "metadata"
     },
     {
-      "id": "4658955f0c6d",
-      "title": "현대차그룹, 현대오토에버 수장에 SDS 출신 AI 전문가 신계영 부사장 영입",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-17T15:26:49.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218559",
+      "id": "7e2fbf51ff41",
+      "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-18T23:21:27.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261218170458",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·INFRA)"
       ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "MODEL_MENTION"
-      ],
-      "company": "AI타임스",
-      "stage": "metadata"
-    },
-    {
-      "id": "efd6023a69f3",
-      "title": "유모스원, 지능형 창고 관리 솔루션 '잇스탁' 출시",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-17T15:22:34.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218567",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·ACQ_INVEST)"
-      ],
-      "score": 9,
-      "importance": 3,
+      "score": 7,
+      "importance": 2,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
         "PRODUCT_LAUNCH",
-        "ACQ_INVEST"
+        "INFRA"
       ],
-      "company": "AI타임스",
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "9128fe534b4e",
+      "title": "[카드뉴스] 더 좋은 AI가 나올때까지 기다려도 될까",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-18T14:39:29.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261218102114",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
@@ -3749,11 +4544,170 @@
       "stage": "metadata"
     },
     {
-      "id": "e351834cc2b3",
-      "title": "AI, 인간의 창작 과정까지 흉내 낸다…예술계 ‘비상’",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-18T08:06:14.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261218152555",
+      "id": "ca7c11593717",
+      "title": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
+      "source": "전자신문",
+      "publishedAt": "2026-12-18T23:43:49.000Z",
+      "url": "https://www.etnews.com/20261219000005",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "84bb7281ccb4",
+      "title": "[무엇이든 리뷰] '갈아타영' 할 만해? 닷츠에 물어보니…올리브영 vs 무신사",
+      "source": "전자신문",
+      "publishedAt": "2026-12-18T23:43:18.000Z",
+      "url": "https://www.etnews.com/20261219000004",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "723fe185af68",
+      "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
+      "source": "전자신문",
+      "publishedAt": "2026-12-18T21:00:00.000Z",
+      "url": "https://www.etnews.com/20261218000413",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "bc9645e3ec67",
+      "title": "“메모리 없어서 못판다” 역대급 실적 마이크론의 자신감…“삼전닉스도 끄떡 없다”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-18T13:08:41.000Z",
+      "url": "https://www.etnews.com/20261218000472",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING·INFRA)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING",
+        "INFRA"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "fdcb3445aa3b",
+      "title": "모두의 AI, 일평균 활성 이용자 63만명…120만 다운로드",
+      "source": "전자신문",
+      "publishedAt": "2026-12-18T09:35:41.000Z",
+      "url": "https://www.etnews.com/20261218000455",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "REGULATION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "13f7a1154d26",
+      "title": "'엔비디아가 찾은' 삼성전기, 세종사업장서 '루빈'용 패키지 기판 샘플 투입 개시",
+      "source": "전자신문",
+      "publishedAt": "2026-12-18T09:23:55.000Z",
+      "url": "https://www.etnews.com/20261218000443",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PARTNERSHIP)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "PARTNERSHIP"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "d76eac9875a5",
+      "title": "'AI 정부 실험실' 해킹에 개발과제 69개 유출…행안부 “보안 관리 강화”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-18T09:10:18.000Z",
+      "url": "https://www.etnews.com/20261218000446",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·SECURITY)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "SECURITY"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "be21255c9464",
+      "title": "노동부, 13개 기관·88개 시스템 '데이터 지도' 연다…중앙부처 최초",
+      "source": "전자신문",
+      "publishedAt": "2026-12-18T08:54:28.000Z",
+      "url": "https://www.etnews.com/20261218000441",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
@@ -3767,31 +4721,29 @@
       "signals": [
         "PRODUCT_LAUNCH"
       ],
-      "company": "지디넷코리아",
+      "company": "전자신문",
       "stage": "metadata"
     },
     {
-      "id": "fd1a2ca202f4",
-      "title": "공장 살피고 안부 묻고…일상 파고든 국산 AI 에이전트",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-18T07:55:52.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261218162929",
+      "id": "9af4583950dd",
+      "title": "내년 정책금융 260조5000억원 공급…국민성장펀드와 역할 분담, AI·벤처 집중 지원",
+      "source": "전자신문",
+      "publishedAt": "2026-12-18T05:08:45.000Z",
+      "url": "https://www.etnews.com/20261218000299",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·INFRA)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
       ],
-      "score": 11,
-      "importance": 4,
+      "score": 6,
+      "importance": 2,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "PRODUCT_LAUNCH",
-        "REGULATION",
-        "INFRA"
+        "REGULATION"
       ],
-      "company": "지디넷코리아",
+      "company": "전자신문",
       "stage": "metadata"
     },
     {
@@ -15500,5 +16452,5 @@
       "fromQueue": "evidence"
     }
   ],
-  "finishedAt": "2026-12-18T16:15:21.287Z"
+  "finishedAt": "2026-12-19T01:17:06.541Z"
 }
