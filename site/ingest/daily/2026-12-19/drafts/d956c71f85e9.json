@@ -1,0 +1,224 @@
+{
+  "candidateId": "d956c71f85e9",
+  "date": "2026-12-19",
+  "status": "draft_for_editor_review",
+  "title": "NVIDIA Dynamo 1.8.0, 사이드카 배포 옵션 추가",
+  "source": {
+    "name": "NVIDIA Technical Blog",
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "publishedAt": "2026-12-18T17:00:00.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "PASS",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 10,
+    "checkedAt": "2026-12-19T01:14:39.395Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on..."
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo | NVIDIA Technical Blog"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "NVIDIA Dynamo 1.8.0 introduces a sidecar deployment option that runs alongside unmodified inference engine containers in Kubernetes pods."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "NVIDIA Dynamo 1.8.0, available now, introduces Dynamo as a sidecar."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "It’s a new deployment option alongside the existing in-process backend, where the inference engine now runs unmodified in its own container."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "With a Dynamo sidecar, the inference engine runs unmodified in the main container."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "In an AgentX benchmark, the sidecar helped deliver 20% more tokens than the in-process Dynamo at high concurrencies on NVIDIA GB200 NVL72."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "As a result, Dynamo now depends on a published contract and the engine can run unmodified in its own container."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Teams can keep their existing engine launch and serving workflows and add the Dynamo sidecar, without adopting a Dynamo-specific engine entry point."
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Separate logs and health checks for the Dynamo worker and the inference engine help operators trace a failure to the component responsible and focus debugging on Dynamo or the underlying inference framework."
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "The gRPC contract defines what Dynamo can ask an engine to do and what the engine returns. vLLM publishes its protocol through vllm-proto , SGLang uses sglang-api-types , and TensorRT-LLM exposes openengine , all available on crates.io."
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Streaming responses are processed across as many cores as are available, and both sides scale: Give the Dynamo components and the engine’s frontend more cores, and throughput rises with them."
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "NVIDIA Dynamo 1.8.0, 사이드카 배포 옵션 추가",
+    "summary": "NVIDIA Dynamo 1.8.0이 추론 엔진을 독립된 컨테이너에서 수정 없이 실행할 수 있는 사이드카 배포 옵션을 새롭게 도입했습니다.",
+    "category": "CHIPS_INFRA",
+    "topics": [
+      "nvidia",
+      "ai-chip"
+    ],
+    "companies": [
+      "NVIDIA"
+    ],
+    "products": [
+      "NVIDIA Dynamo 1.8.0",
+      "vLLM",
+      "SGLang",
+      "NVIDIA TensorRT-LLM",
+      "NVIDIA GB200 NVL72",
+      "AgentX",
+      "Kubernetes"
+    ],
+    "facts": [
+      {
+        "text": "NVIDIA Dynamo 1.8.0은 기존의 인프로세스(in-process) 백엔드 외에 쿠버네티스 파드에서 추론 엔진과 함께 실행되는 사이드카 배포 옵션을 추가했습니다.",
+        "evidence": [
+          "E3",
+          "E5"
+        ]
+      },
+      {
+        "text": "이 방식을 사용하면 추론 엔진을 별도의 컨테이너에서 수정 없이 그대로 실행할 수 있으며, 기존의 엔진 실행 및 서비스 워크플로우를 유지하면서 Dynamo 사이드카를 추가할 수 있습니다.",
+        "evidence": [
+          "E6",
+          "E9"
+        ]
+      },
+      {
+        "text": "NVIDIA GB200 NVL72 환경에서 수행한 AgentX 벤치마크 결과, 사이드카 배포 방식이 인프로세스 방식 대비 높은 동시성에서 20% 더 많은 토큰을 처리했습니다.",
+        "evidence": [
+          "E7"
+        ]
+      },
+      {
+        "text": "Dynamo 워커와 추론 엔진의 로그 및 상태 확인 기능이 분리되어 오류 발생 시 책임 컴포넌트를 파악하고 디버깅하는 과정을 개선했습니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "why": {
+      "text": "기존 워크플로우 변경 없이 Dynamo를 도입할 수 있게 되어, 운영자는 추론 엔진과 Dynamo를 독립적으로 관리하고 문제가 발생한 지점을 명확히 분리해 디버깅 효율을 높일 수 있습니다.",
+      "evidence": [
+        "E9",
+        "E10"
+      ]
+    },
+    "change": {
+      "text": "시스템 처리량이 향상됨에 따라 더 많은 토큰을 생성할 수 있으나, 실제 사용자에게 전달되는 성능 향상 폭은 사용 환경에 따라 다를 수 있습니다.",
+      "evidence": [
+        "E0",
+        "E7"
+      ]
+    },
+    "checks": [
+      {
+        "text": "Dynamo는 gRPC 계약을 따르며, vLLM의 vllm-proto, SGLang의 sglang-api-types, TensorRT-LLM의 openengine 등을 통해 프로토콜을 게시하고 있습니다.",
+        "evidence": [
+          "E11"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 내 기술 지원 및 제공 여부",
+      "구체적인 라이선스 비용 및 사용 요금제"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "근거에 나타난 20% 성능 향상 수치는 특정 벤치마크 조건(AgentX, GB200 NVL72) 내의 결과임을 명시했습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 754,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [],
+  "approvable": true,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2607,
+      "outputTokens": 861,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-19T01:17:06.488Z",
+    "evidenceHash": "8f22d2641ddd"
+  }
+}
