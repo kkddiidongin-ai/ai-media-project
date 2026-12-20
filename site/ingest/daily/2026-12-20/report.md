@@ -6,7 +6,7 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 119 | 167 | 0 | 4 | 8 | 0 | 131 | 48 | 4 |
+| 112 | 161 | 0 | 4 | 7 | 0 | 130 | 42 | 4 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
@@ -27,7 +27,7 @@
 
 ### ⛔ 구글 워크스페이스, 새로운 모델 'Gemini Helium' 도입
 - 후보 `a06bb67e4996` · 원문 [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html) · 발표 2026-12-18 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 695자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2595/698 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2595/698 · $0.0000
 - 수정 필요 사항: 
   - [FACT/FAIL] products의 'Google Sheets'가 근거에 없음
   - [FACT/FAIL] products의 'Google Slides'가 근거에 없음
@@ -59,7 +59,7 @@
 
 ### ⛔ OpenAI, 풀 듀플렉스 비디오 지원하는 GPT-Live-1.2 발표
 - 후보 `3aeade938fba` · 원문 [OpenAI](https://openai.com/index/introducing-gpt-live-1-2) · 발표 2026-12-18 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 823자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2655/793 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2655/793 · $0.0000
 - 수정 필요 사항: 
   - [FACT/FAIL] products의 'GPT-Live-1.2 Quip'가 근거에 없음
 
@@ -92,7 +92,7 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 
 ### ⛔ OpenAI, 2026년 글로벌 선거 기간 투표 정보 지원 결과 발표
 - 후보 `7379159793ef` · 원문 [OpenAI](https://openai.com/index/global-post-election-report) · 발표 2026-12-17 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 800자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2683/882 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2683/882 · $0.0000
 - 수정 필요 사항: 
   - [FACT/FAIL] 근거에 없는 수치 '6' — "… 장치가 포함되었으며, 해당 주간에 6억 4,600만 건 이상의 전 세계 관련 …" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[1])
   - [FACT/FAIL] 근거에 없는 수치 '4600' — "미국 선거일 직전 주간에 진행된 정치 관련 대화에는 응답이 편향되지 않도록 돕는…" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[1])
@@ -129,7 +129,7 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 
 ### ⛔ 애플, 음성 전용 언어 모델을 위한 신경 스케일링 법칙 연구 발표
 - 후보 `d0dae09765d6` · 원문 [Apple Machine Learning Research](https://machinelearning.apple.com/research/scaling-laws-speech-models) · 발표 2026-12-18 · 유형 SHORT (근거 기준 최대 SHORT) · 본문 406자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2624/525 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2624/525 · $0.0000
 - 수정 필요 사항: 
   - [FACT/FAIL] 근거에 없는 수치 '18' — "해당 내용은 2026년 12월 18일 공개된 연구 논문으로, 실제 서비스 적용 …" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (checks[0])
 
@@ -157,7 +157,7 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 
 </details>
 
-## 보류 (131)
+## 보류 (130)
 
 - **Introducing Gemini Helium in Google Workspace** (Google Workspace Updates, 2026-12-18) — 사건 신호 MODEL·PRODUCT_LAUNCH·CONSUMER (우선순위 10) · 근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD) · 초안 QA FAIL: products의 'Google Sheets'가 근거에 없음 · products의 'Google Slides'가 근거에 없음 · 확인 필요: 없음
 - **Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027** (Samsung Newsroom, 2026-12-17) — 근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
@@ -173,11 +173,9 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 - **AI Scan adds alerts for weak and classical cryptography** (GitHub Changelog, 2026-12-18) — 사건 신호 PRODUCT_LAUNCH (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **From better models to faster inference with Etched** (OpenAI, 2026-12-18) — 사건 신호 INFRA (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Expanding our safeguards on AI research** (Anthropic, 2026-12-18) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
-- **Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch** (Hugging Face Blog, 2026-12-17) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Where to split large models across GPU nodes, Part 1: Training** (AWS Machine Learning Blog, 2026-12-17) — 사건 신호 INFRA (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - **Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX** (NVIDIA Technical Blog, 2026-12-17) — 사건 신호 INFRA (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future (Meta Newsroom, 2026-12-18) — 2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
-- Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face Blog, 2026-12-17) — 중복 불확실: 기존 기사와 같은 제품(Molmo 3) — 같은 사안인지 사람이 판단
 - Introducing GLM 5.4 on Amazon Bedrock (AWS Machine Learning Blog, 2026-12-18) — 2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Separate policy for Copilot in GitHub Mobile (GitHub Changelog, 2026-12-18) — 2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - GitHub Copilot app versions now available in the usage metrics API (GitHub Changelog, 2026-12-18) — 2026-12-18 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
@@ -185,6 +183,8 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 - GitHub Copilot is now generally available in Xcode (GitHub Changelog, 2026-12-17) — 중복 불확실: 원문 제목이 기존 기사와 비슷함 (0.57)
 - More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook (Google Workspace Updates, 2026-12-18) — 중복 불확실: 원문 제목이 기존 기사와 비슷함 (0.50)
 - Run Any Inference Engine in Its Own Container with a More Modular Dynamo (NVIDIA Technical Blog, 2026-12-18) — 2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
+- 미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 "여객기 충돌 위험" (AI타임스, 2026-12-20) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
+- 앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발 (AI타임스, 2026-12-20) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축 (AI타임스, 2026-12-19) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY)
 - 머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시 (AI타임스, 2026-12-19) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - 엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재 (AI타임스, 2026-12-19) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
@@ -195,20 +195,19 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 - "중국 키미·GLM, 이전 버전보다 클로드 더 닮아"...증류 정황 포착 (AI타임스, 2026-12-19) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·MODEL_MENTION)
 - 앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로 (AI타임스, 2026-12-19) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 ACQ_INVEST)
 - 오픈AI "연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해" (AI타임스, 2026-12-19) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- 메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어 (AI타임스, 2026-12-19) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - … 외 94건 (run.json)
 
-## 제외 (48)
+## 제외 (42)
 
 - 중복 1건: Where to split large models across GPU nodes, Part
-- 가치 낮음 47건: Staying in the loop: Measuring human oversight of  · Qodo reviews code 1.5x as fast with 50% fewer toke · PerfectTed is making AI everyone’s advantage · Into the Omniverse: How Developers Turn Ideas Into · How GitHub Copilot Fusion picks a model, and other · Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Wh · The finest Qwen4 harness adapters: a single LoRA a · Mapping the AI Evaluation Ecosystem: Expertise, Ac …
+- 가치 낮음 41건: Staying in the loop: Measuring human oversight of  · Qodo reviews code 1.5x as fast with 50% fewer toke · PerfectTed is making AI everyone’s advantage · Into the Omniverse: How Developers Turn Ideas Into · How GitHub Copilot Fusion picks a model, and other · Mistral 5. Nano and Flash · Set numeric targets in Amazon SageMaker AI inferen · Build and refine dashboards through conversation i …
 
 ## 소스 상태 (정상 19, 그중 기간 안 새 글 0건 5 · 경고 7 · 저하 3 · 실패 2 · 비활성 9)
 
 | 소스 | 상태 | HTTP | 글 주소(형식 일치/전체) | 기간 안 | 연속 0건 | 최근 정상 수집 | 이유 |
 |---|---|---|---|---|---|---|---|
+| Hugging Face Blog | **FAILED** | 429 | -/- | 0 | 0 | 2026-12-20 | 요청 실패 (blocked, HTTP 429) |
 | Kakao Tech | **FAILED** | - | -/- | 0 | 0 | 2026-12-19 | 요청 실패 (failed) |
-| 전자신문 | **FAILED** | - | -/- | 0 | 0 | 2026-12-19 | 요청 실패 (failed) |
 | Anthropic (모델 발표 페이지) | **DEGRADED** | 200 | 0/211 | 0 | 65 | 2026-12-18 | HTTP 200인데 글 주소 0개 (전체 211개 중 형식 일치 0 · 3회 연속) — 구조 변경 의심 |
 | Microsoft 365 Blog | **DEGRADED** | 200 ↪ | 10/10 | 0 | 51 | 2026-12-20 | 리다이렉트 → https://www.microsoft.com/en-us/copilot/blog/feed/ · 기간 안 새 글 0건 51회 연속 (마지막 수집 2026-10-30) |
 | NVIDIA Newsroom (Press Releases) | **DEGRADED** | 200 | 20/20 | 0 | 15 | 2026-12-20 | 기간 안 새 글 0건 15회 연속 (마지막 수집 2026-12-05) |
@@ -224,12 +223,13 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 17건 · 원고 작성 4건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 1건 · 원고 작성 0건
 - 지난 실행에서 넘어온 일: 근거 확인 60건 · 원고 작성 0건
 - 남은 일 (다음 실행으로 이월): 근거 확인 대기 **60**건 · 원고 작성 대기 **0**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 2곳
-- 수집 범위가 기간 전체를 덮지 못한 소스 2곳 (놓쳤을 수 있음):
+- 수집 범위가 기간 전체를 덮지 못한 소스 3곳 (놓쳤을 수 있음):
   - AI타임스: 피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
-  - 지디넷코리아: 피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - 지디넷코리아: 피드의 가장 오래된 항목(2026-12-19)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
+  - 전자신문: 피드의 가장 오래된 항목(2026-12-19)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음
 
 ## 선정 진단 (Selection Diagnostics)
 
@@ -245,7 +245,7 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 - 9 · 소식 · KOREA — Samsung To Showcase New Kitchen Lineup Aimed at Easing Ever… → **HOLD**
 - 9 · 소식 · PRODUCT_LAUNCH·REGULATION·MODEL_MENTION — "중국 키미·GLM, 이전 버전보다 클로드 더 닮아"...증류 정황 포착 → **HOLD**
 
-**근거 확인 명단 17건** (원문 요청 상한 40, 최종 추천 상한 0)
+**근거 확인 명단 16건** (원문 요청 상한 40, 최종 추천 상한 0)
 - Introducing Gemini Helium in Google Workspace — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - Samsung To Showcase New Kitchen Lineup Aimed at Easing Ever… — 원문 TIMEOUT · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
 - Introducing GPT-Live-1.2 with full-duplex video — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
@@ -260,7 +260,6 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 - AI Scan adds alerts for weak and classical cryptography — 원문 OK · 확인 사실 9 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - From better models to faster inference with Etched — 원문 OK · 확인 사실 8 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 - Expanding our safeguards on AI research — 원문 OK · 확인 사실 12 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
-- Granite Switch 4.1.2: Augmenting Frontier Models with Grani… — 원문 OK · 확인 사실 12 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 - Where to split large models across GPU nodes, Part 1: Train… — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 - Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT… — 원문 OK · 확인 사실 9 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 
@@ -272,13 +271,13 @@ ChatGPT 유료 사용자는 모바일 환경에서 카메라로 주변 상황을
 **DEEP 판단**
 - Introducing Gemini Helium in Google Workspace → STANDARD (DEEP 아님: 중요도 4+, 배경 설명 필요, STANDARD로는 맥락 누락)
 
-**보류 이유 (131건)**: N-N-N DAILY에서 이미 추천함 65 · 언론 보도 45 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 12 · 중복 불확실: 원문 제목이 기존 기사와 비슷함 3 · 초안 QA FAIL: 근거에 없는 수치 'N' 2 · 초안 QA FAIL: products의 'GPT-Live-N.N Quip'가 근거에 없음 1 · 중복 불확실: 기존 기사와 같은 제품 1 · 초안 QA FAIL: products의 'Google Sheets'가 근거에 없음 · pr 1 · 근거 부족 1
+**보류 이유 (130건)**: N-N-N DAILY에서 이미 추천함 65 · 언론 보도 46 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 11 · 중복 불확실: 원문 제목이 기존 기사와 비슷함 3 · 초안 QA FAIL: 근거에 없는 수치 'N' 2 · 초안 QA FAIL: products의 'GPT-Live-N.N Quip'가 근거에 없음 1 · 초안 QA FAIL: products의 'Google Sheets'가 근거에 없음 · pr 1 · 근거 부족 1
 
 ## 비용
 
-원고 생성 gemini (gemini-3.1-flash-lite) · 호출 4/12 · 입력 10557 · 출력 2898 토큰 · 예상 비용 $0.0000 / 상한 $0.5
+원고 생성 gemini (gemini-3.1-flash-lite) · 호출 0/12 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-12-19T15:28:26.532Z → 2026-12-19T15:31:52.035Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-12-20T00:49:26.564Z → 2026-12-20T00:51:21.759Z · 상세: run.json, candidates/*.json</sub>
 
 ## 편집 승인 대기 원고
 

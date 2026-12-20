@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "mode": "draft",
-  "startedAt": "2026-12-19T15:28:26.532Z",
+  "startedAt": "2026-12-20T00:49:26.564Z",
   "status": "INCOMPLETE",
   "limits": {
     "windowDays": 3,
@@ -132,15 +132,15 @@
       "id": "claude-blog",
       "name": "Claude (claude.com articles)",
       "status": "success",
-      "requests": 3,
+      "requests": 4,
       "http": {
         "status": 200,
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 331,
-      "matched": 20,
-      "found": 2,
+      "parsed": 343,
+      "matched": 22,
+      "found": 3,
       "inWindow": 0,
       "kept": 0,
       "since": "2026-12-17",
@@ -343,25 +343,30 @@
     {
       "id": "huggingface",
       "name": "Hugging Face Blog",
-      "status": "success",
-      "requests": 1,
+      "status": "blocked",
+      "requests": 0,
       "http": {
-        "status": 200,
+        "status": 429,
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 100,
-      "matched": 100,
-      "found": 100,
-      "inWindow": 6,
-      "kept": 6,
+      "parsed": null,
+      "matched": null,
+      "found": 0,
+      "inWindow": 0,
+      "kept": 0,
       "since": "2026-12-17",
       "coverage": {
         "complete": true
       },
       "undated": 0,
-      "health": "OK",
-      "healthReasons": [],
+      "errors": [
+        "HTTP 429: https://huggingface.co/blog/feed.xml"
+      ],
+      "health": "FAILED",
+      "healthReasons": [
+        "요청 실패 (blocked, HTTP 429)"
+      ],
       "lastOkDate": "2026-12-20",
       "lastItemDate": "2026-12-20",
       "zeroStreak": 0
@@ -953,13 +958,13 @@
       "parsed": 30,
       "matched": 30,
       "found": 30,
-      "inWindow": 13,
-      "kept": 13,
+      "inWindow": 11,
+      "kept": 11,
       "since": "2026-12-17",
       "coverage": {
         "complete": false,
-        "reason": "피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
-        "oldest": "2026-12-18"
+        "reason": "피드의 가장 오래된 항목(2026-12-19)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-19"
       },
       "undated": 0,
       "health": "OK",
@@ -971,28 +976,29 @@
     {
       "id": "etnews",
       "name": "전자신문",
-      "status": "failed",
-      "requests": 0,
-      "http": {},
-      "parsed": null,
-      "matched": null,
-      "found": 0,
-      "inWindow": 0,
-      "kept": 0,
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 27,
+      "matched": 27,
+      "found": 27,
+      "inWindow": 1,
+      "kept": 1,
       "since": "2026-12-17",
       "coverage": {
-        "complete": true
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-19)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-19"
       },
       "undated": 0,
-      "errors": [
-        "fetch failed"
-      ],
-      "health": "FAILED",
-      "healthReasons": [
-        "요청 실패 (failed)"
-      ],
-      "lastOkDate": "2026-12-19",
-      "lastItemDate": "2026-12-19",
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-20",
+      "lastItemDate": "2026-12-20",
       "zeroStreak": 0
     },
     {
@@ -1032,17 +1038,17 @@
     "SKIPPED": 9
   },
   "counts": {
-    "collected": 119,
+    "collected": 112,
     "carriedFromQueue": 60,
-    "NEW": 167,
+    "NEW": 161,
     "UPDATE_EXISTING": 0,
     "DUPLICATE": 4,
-    "UNCERTAIN": 8,
+    "UNCERTAIN": 7,
     "PUBLISH": 0,
-    "HOLD": 131,
-    "EXCLUDE": 48,
-    "shortlisted": 17,
-    "evidenceChecked": 17,
+    "HOLD": 130,
+    "EXCLUDE": 42,
+    "shortlisted": 16,
+    "evidenceChecked": 16,
     "drafts": 4,
     "draftQa": {
       "PASS": 0,
@@ -1055,16 +1061,16 @@
   "llm": {
     "provider": "gemini",
     "model": "gemini-3.1-flash-lite",
-    "calls": 4,
-    "inputTokens": 10557,
-    "outputTokens": 2898,
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
     "estimatedCostUsd": 0,
     "generation": {
-      "attempted": 4,
-      "ok": 4,
+      "attempted": 0,
+      "ok": 0,
       "failed": 0,
       "skipped": 0,
-      "successRate": 1,
+      "successRate": null,
       "quotaHit": false
     },
     "maxCalls": 12,
@@ -1084,8 +1090,8 @@
     },
     "resolvedFromQueue": 0,
     "processed": {
-      "evidenceFetches": 17,
-      "drafted": 4
+      "evidenceFetches": 1,
+      "drafted": 0
     },
     "coverageGaps": [
       {
@@ -1096,7 +1102,12 @@
       {
         "id": "zdnet-korea",
         "name": "지디넷코리아",
-        "reason": "피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+        "reason": "피드의 가장 오래된 항목(2026-12-19)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "etnews",
+        "name": "전자신문",
+        "reason": "피드의 가장 오래된 항목(2026-12-19)이 시작일(2026-12-17)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
       }
     ],
     "timeBudgetExceeded": false,
@@ -1461,141 +1472,6 @@
       "typePenalty": 0,
       "signals": [],
       "company": "GitHub",
-      "stage": "metadata"
-    },
-    {
-      "id": "e86c773126ef",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-18T05:00:13.000Z",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "Hugging Face",
-      "stage": "metadata"
-    },
-    {
-      "id": "2bce7c1a0227",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "Hugging Face",
-      "stage": "metadata"
-    },
-    {
-      "id": "826ff95d406e",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T19:24:18.000Z",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "duplicate": "UNCERTAIN",
-      "matchSlug": "molmo-3-bringing-3d-understanding-grounding-open",
-      "decision": "HOLD",
-      "reasons": [
-        "중복 불확실: 기존 기사와 같은 제품(Molmo 3) — 같은 사안인지 사람이 판단"
-      ],
-      "score": 2,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "MODEL_MENTION"
-      ],
-      "company": "Hugging Face",
-      "stage": "metadata"
-    },
-    {
-      "id": "f4110be563fa",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "사건 신호 MODEL_MENTION (우선순위 4)",
-        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "MODEL_MENTION"
-      ],
-      "company": "Hugging Face",
-      "stage": "evidence",
-      "evidenceStatus": "OK",
-      "distinctFacts": 12,
-      "sufficiency": "SUFFICIENT_STANDARD",
-      "deepMissing": [
-        "importance",
-        "userImpact",
-        "contextNeed",
-        "standardWouldOmit"
-      ],
-      "suggestedDepth": "SHORT"
-    },
-    {
-      "id": "2521eacaea28",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "Hugging Face",
-      "stage": "metadata"
-    },
-    {
-      "id": "824bc9422260",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "Hugging Face",
       "stage": "metadata"
     },
     {
@@ -2488,6 +2364,51 @@
         "standardWouldOmit"
       ],
       "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "32b52c07aeca",
+      "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T07:52:22.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "eccb7d8d53fe",
+      "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T07:28:20.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
     },
     {
       "id": "92bedc6888ff",
@@ -3544,49 +3465,6 @@
       "stage": "metadata"
     },
     {
-      "id": "219a290b1459",
-      "title": "구글, 외부 AI 에이전트 과금에 장기 기억도 제한...데이터 통제 강화",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-18T12:37:45.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218589",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "AI타임스",
-      "stage": "metadata"
-    },
-    {
-      "id": "d7eca42a86e2",
-      "title": "AI가 반도체 발열 예측하고 설계까지…호남권 첨단 패키징 기술 개발 추진",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-18T12:15:07.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218583",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·INFRA)"
-      ],
-      "score": 7,
-      "importance": 2,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH",
-        "INFRA"
-      ],
-      "company": "AI타임스",
-      "stage": "metadata"
-    },
-    {
       "id": "4d2eb6b9ce81",
       "title": "이글루, '자율형 SOC' 구현 에이전틱 AI 플랫폼 시제품 개발",
       "source": "지디넷코리아",
@@ -3823,46 +3701,25 @@
       "stage": "metadata"
     },
     {
-      "id": "7e2fbf51ff41",
-      "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-18T23:21:27.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261218170458",
+      "id": "c87946e5a74c",
+      "title": "AI가 키운 '디지털 출처 증명' 시장…2033년 22조원으로 커진다",
+      "source": "전자신문",
+      "publishedAt": "2026-12-19T07:34:41.000Z",
+      "url": "https://www.etnews.com/20261219000057",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·INFRA)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY)"
       ],
-      "score": 7,
-      "importance": 2,
+      "score": 4,
+      "importance": 1,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "PRODUCT_LAUNCH",
-        "INFRA"
+        "SECURITY"
       ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "9128fe534b4e",
-      "title": "[카드뉴스] 더 좋은 AI가 나올때까지 기다려도 될까",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-18T14:39:29.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261218102114",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
+      "company": "전자신문",
       "stage": "metadata"
     },
     {
@@ -5373,5 +5230,5 @@
       "fromQueue": "evidence"
     }
   ],
-  "finishedAt": "2026-12-19T15:31:52.035Z"
+  "finishedAt": "2026-12-20T00:51:21.759Z"
 }
