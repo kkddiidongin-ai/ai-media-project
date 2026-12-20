@@ -1,0 +1,5128 @@
+{
+  "date": "2026-12-21",
+  "mode": "draft",
+  "startedAt": "2026-12-20T15:40:25.224Z",
+  "status": "INCOMPLETE",
+  "limits": {
+    "windowDays": 3,
+    "maxItemsPerSource": 60,
+    "maxPublishPerDay": 0,
+    "maxEvidenceFetches": 40,
+    "draftMaxAgeDays": 4,
+    "maxLlmCalls": 12,
+    "timeBudgetMs": 2400000,
+    "maxOutputTokens": 3000,
+    "llmTimeoutMs": 60000,
+    "llmRetries": 1,
+    "maxCostUsd": 0.5
+  },
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "window": {
+    "since": "2026-12-18",
+    "until": "2026-12-21",
+    "reason": "기본 창 (마지막 실행 2026-12-20)"
+  },
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 1481,
+      "matched": 1481,
+      "found": 1481,
+      "inWindow": 7,
+      "kept": 7,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "status": "success",
+      "requests": 9,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 642,
+      "matched": 289,
+      "found": 8,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 8,
+      "undatedItems": [
+        {
+          "title": "Announcements",
+          "url": "https://www.anthropic.com/news/announcements"
+        },
+        {
+          "title": "Features",
+          "url": "https://www.anthropic.com/news/features"
+        },
+        {
+          "title": "Models",
+          "url": "https://www.anthropic.com/news/models"
+        },
+        {
+          "title": "Partnerships",
+          "url": "https://www.anthropic.com/news/partnerships"
+        },
+        {
+          "title": "Policy",
+          "url": "https://www.anthropic.com/news/policy"
+        }
+      ],
+      "health": "WARNING",
+      "healthReasons": [
+        "발행일을 확인하지 못한 글 8건 (후보에서 제외)"
+      ],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-20",
+      "zeroStreak": 1
+    },
+    {
+      "id": "anthropic-launch",
+      "name": "Anthropic (모델 발표 페이지)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 211,
+      "matched": 0,
+      "found": 0,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "DEGRADED",
+      "healthReasons": [
+        "HTTP 200인데 글 주소 0개 (전체 211개 중 형식 일치 0 · 4회 연속) — 구조 변경 의심"
+      ],
+      "lastOkDate": "2026-12-18",
+      "lastItemDate": null,
+      "zeroStreak": 66
+    },
+    {
+      "id": "claude-blog",
+      "name": "Claude (claude.com articles)",
+      "status": "success",
+      "requests": 3,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 331,
+      "matched": 20,
+      "found": 2,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-19",
+      "zeroStreak": 2
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-19",
+      "zeroStreak": 2
+    },
+    {
+      "id": "google-ai",
+      "name": "Google (The Keyword · AI)",
+      "status": "success",
+      "requests": 12,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 12032,
+      "matched": 1735,
+      "found": 11,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 11,
+      "undatedItems": [
+        {
+          "title": "Gemini App",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/"
+        },
+        {
+          "title": "Gemini Notebook",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/"
+        },
+        {
+          "title": "Gemini Models",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/"
+        },
+        {
+          "title": "Google Research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/"
+        },
+        {
+          "title": "Google Labs",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/"
+        }
+      ],
+      "health": "WARNING",
+      "healthReasons": [
+        "발행일을 확인하지 못한 글 11건 (후보에서 제외)"
+      ],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-19",
+      "zeroStreak": 2
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft (Official Blog)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "DEGRADED",
+      "healthReasons": [
+        "기간 안 새 글 0건 10회 연속 (마지막 수집 2026-12-11)"
+      ],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-11",
+      "zeroStreak": 10
+    },
+    {
+      "id": "meta",
+      "name": "Meta Newsroom",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 1,
+      "kept": 1,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 18,
+      "matched": 18,
+      "found": 18,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-20",
+      "zeroStreak": 1
+    },
+    {
+      "id": "github",
+      "name": "GitHub Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://blog.github.com/feed/"
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "WARNING",
+      "healthReasons": [
+        "리다이렉트 → https://blog.github.com/feed/"
+      ],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-20",
+      "zeroStreak": 1
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 6,
+      "kept": 6,
+      "since": "2026-12-17",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-20",
+      "zeroStreak": 1
+    },
+    {
+      "id": "aws-ml",
+      "name": "AWS Machine Learning Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 3,
+      "kept": 3,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "xai-docs",
+      "name": "xAI API Release Notes (docs.x.ai)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://docs.grok.com/developers/release-notes"
+      },
+      "parsed": 61,
+      "matched": 61,
+      "found": 61,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "WARNING",
+      "healthReasons": [
+        "리다이렉트 → https://docs.grok.com/developers/release-notes"
+      ],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-17",
+      "zeroStreak": 4
+    },
+    {
+      "id": "github-changelog",
+      "name": "GitHub Changelog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://blog.github.com/changelog/feed/"
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 6,
+      "kept": 6,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "WARNING",
+      "healthReasons": [
+        "리다이렉트 → https://blog.github.com/changelog/feed/"
+      ],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "google-workspace-updates",
+      "name": "Google Workspace Updates",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 150,
+      "matched": 150,
+      "found": 150,
+      "inWindow": 5,
+      "kept": 5,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "microsoft-365",
+      "name": "Microsoft 365 Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/feed/"
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "DEGRADED",
+      "healthReasons": [
+        "리다이렉트 → https://www.microsoft.com/en-us/copilot/blog/feed/",
+        "기간 안 새 글 0건 52회 연속 (마지막 수집 2026-10-30)"
+      ],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-10-30",
+      "zeroStreak": 52
+    },
+    {
+      "id": "samsung-newsroom",
+      "name": "Samsung Newsroom",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 50,
+      "matched": 50,
+      "found": 50,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-20",
+      "zeroStreak": 1
+    },
+    {
+      "id": "nvidia-newsroom",
+      "name": "NVIDIA Newsroom (Press Releases)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "DEGRADED",
+      "healthReasons": [
+        "기간 안 새 글 0건 16회 연속 (마지막 수집 2026-12-05)"
+      ],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-05",
+      "zeroStreak": 16
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "apple-ml",
+      "name": "Apple Machine Learning Research",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 1,
+      "kept": 1,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "wired-ai",
+      "name": "WIRED (AI)",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 1,
+      "kept": 1,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "mit-tr",
+      "name": "MIT Technology Review",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "ap",
+      "name": "AP",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "bloomberg-ft",
+      "name": "Bloomberg / Financial Times",
+      "status": "skipped",
+      "reason": "비활성",
+      "health": "SKIPPED",
+      "healthReasons": [
+        "비활성"
+      ],
+      "lastOkDate": null,
+      "lastItemDate": null,
+      "zeroStreak": null
+    },
+    {
+      "id": "google-research",
+      "name": "Google Research Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 3,
+      "kept": 3,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-17",
+      "zeroStreak": 4
+    },
+    {
+      "id": "aws-news",
+      "name": "AWS News Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-17",
+      "zeroStreak": 4
+    },
+    {
+      "id": "nvidia-developer",
+      "name": "NVIDIA Technical Blog",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 100,
+      "matched": 100,
+      "found": 100,
+      "inWindow": 1,
+      "kept": 1,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "naver-d2",
+      "name": "NAVER D2",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 20,
+      "matched": 20,
+      "found": 20,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "healthNote": "NO_NEW",
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-18",
+      "zeroStreak": 3
+    },
+    {
+      "id": "kakao-tech",
+      "name": "Kakao Tech",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": true,
+        "finalUrl": "https://tech.kakao.com/feed"
+      },
+      "parsed": 10,
+      "matched": 10,
+      "found": 10,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-17",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "WARNING",
+      "healthReasons": [
+        "리다이렉트 → https://tech.kakao.com/feed"
+      ],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-19",
+      "zeroStreak": 1
+    },
+    {
+      "id": "aitimes",
+      "name": "AI타임스",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 50,
+      "matched": 50,
+      "found": 50,
+      "inWindow": 50,
+      "kept": 50,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-18)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-18"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "zdnet-korea",
+      "name": "지디넷코리아",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 30,
+      "matched": 30,
+      "found": 30,
+      "inWindow": 15,
+      "kept": 15,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-20)이 시작일(2026-12-18)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-20"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "etnews",
+      "name": "전자신문",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 30,
+      "matched": 30,
+      "found": 30,
+      "inWindow": 9,
+      "kept": 9,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-20)이 시작일(2026-12-18)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-20"
+      },
+      "undated": 0,
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-21",
+      "lastItemDate": "2026-12-21",
+      "zeroStreak": 0
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv cs.AI (신규 논문)",
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 0,
+      "matched": 0,
+      "found": 0,
+      "inWindow": 0,
+      "kept": 0,
+      "since": "2026-12-18",
+      "coverage": {
+        "complete": true
+      },
+      "undated": 0,
+      "health": "DEGRADED",
+      "healthReasons": [
+        "HTTP 200인데 글 주소 0개 (전체 0개 중 형식 일치 0 · 2회 연속) — 구조 변경 의심"
+      ],
+      "lastOkDate": "2026-12-19",
+      "lastItemDate": "2026-12-19",
+      "zeroStreak": 2
+    }
+  ],
+  "sourceHealth": {
+    "OK": 20,
+    "WARNING": 6,
+    "DEGRADED": 5,
+    "FAILED": 0,
+    "SKIPPED": 9
+  },
+  "counts": {
+    "collected": 108,
+    "carriedFromQueue": 60,
+    "NEW": 159,
+    "UPDATE_EXISTING": 0,
+    "DUPLICATE": 3,
+    "UNCERTAIN": 6,
+    "PUBLISH": 0,
+    "HOLD": 140,
+    "EXCLUDE": 28,
+    "shortlisted": 11,
+    "evidenceChecked": 11,
+    "drafts": 2,
+    "draftQa": {
+      "PASS": 0,
+      "REVIEW": 0,
+      "FAIL": 2
+    },
+    "validationFailures": 0,
+    "generationSkippedOrFailed": 0
+  },
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "calls": 2,
+    "inputTokens": 5279,
+    "outputTokens": 1359,
+    "estimatedCostUsd": 0,
+    "generation": {
+      "attempted": 2,
+      "ok": 2,
+      "failed": 0,
+      "skipped": 0,
+      "successRate": 1,
+      "quotaHit": false
+    },
+    "maxCalls": 12,
+    "maxCostUsd": 0.5
+  },
+  "pipeline": {
+    "complete": false,
+    "pending": {
+      "evidence": 60,
+      "draft": 0,
+      "meta": 0,
+      "retrySources": 0
+    },
+    "carriedIn": {
+      "evidence": 60,
+      "draft": 0
+    },
+    "resolvedFromQueue": 0,
+    "processed": {
+      "evidenceFetches": 11,
+      "drafted": 2
+    },
+    "coverageGaps": [
+      {
+        "id": "aitimes",
+        "name": "AI타임스",
+        "reason": "피드의 가장 오래된 항목(2026-12-18)이 시작일(2026-12-18)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "zdnet-korea",
+        "name": "지디넷코리아",
+        "reason": "피드의 가장 오래된 항목(2026-12-20)이 시작일(2026-12-18)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "etnews",
+        "name": "전자신문",
+        "reason": "피드의 가장 오래된 항목(2026-12-20)이 시작일(2026-12-18)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      }
+    ],
+    "timeBudgetExceeded": false,
+    "queueFile": "pipeline-queue.json"
+  },
+  "items": [
+    {
+      "id": "7937d54a3be5",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "d7e1ba763c15",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 CONSUMER (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "3aeade938fba",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH·API_PLATFORM·CONSUMER (우선순위 8)",
+        "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)",
+        "초안 QA FAIL: 모델·버전 'GPT-Live 1' — 근거에는 GPT-Live 1.2 brings, GPT-Live 1.2 with · products의 'GPT-Live-1.2 Quip'가 근거에 없음"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM",
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "82e2ef08ecd1",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 CONSUMER (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 10,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "d0c14dbf5a76",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "OpenAI",
+      "stage": "metadata"
+    },
+    {
+      "id": "73dd2a7b8870",
+      "title": "Market beyond your means",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 CONSUMER (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "CONSUMER"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "d89c0cd582d7",
+      "title": "From better models to faster inference with Etched",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 INFRA (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "OpenAI",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 8,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "2d45cb422814",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "source": "Meta Newsroom",
+      "publishedAt": "2026-12-18T20:00:47.000Z",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "duplicate": "DUPLICATE",
+      "matchSlug": "meta-s-2026-highlights-muse-ai-glasses",
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 5,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "Meta",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-19"
+    },
+    {
+      "id": "e86c773126ef",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "2bce7c1a0227",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "826ff95d406e",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "molmo-3-bringing-3d-understanding-grounding-open",
+      "decision": "HOLD",
+      "reasons": [
+        "중복 불확실: 기존 기사와 같은 제품(Molmo 3) — 같은 사안인지 사람이 판단"
+      ],
+      "score": 2,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION"
+      ],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "f4110be563fa",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 MODEL_MENTION (우선순위 4)",
+        "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION"
+      ],
+      "company": "Hugging Face",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "2521eacaea28",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "824bc9422260",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Hugging Face",
+      "stage": "metadata"
+    },
+    {
+      "id": "e8a3a402c6ac",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 13,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-19"
+    },
+    {
+      "id": "f297deb1ca68",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Amazon",
+      "stage": "metadata"
+    },
+    {
+      "id": "892b55076662",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-18T18:17:12.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 API_PLATFORM (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "75a9bf7d0639",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-18T19:18:01.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "5fcd222e1512",
+      "title": "Gemini Helium in GitHub Copilot",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-18T18:58:43.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 AVAILABILITY (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY"
+      ],
+      "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 11,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "5cd848dde971",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-18T13:37:18.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 PRODUCT_LAUNCH (우선순위 5)",
+        "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "GitHub",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 9,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "STANDARD"
+    },
+    {
+      "id": "dbcf50ad338d",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-18T13:32:36.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "duplicate": "DUPLICATE",
+      "matchSlug": "separate-policy-copilot-github-mobile",
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-19"
+    },
+    {
+      "id": "1938c173d879",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-18T00:58:37.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 DOCS_ONLY — 강한 사건 신호 없음"
+      ],
+      "score": 0,
+      "importance": 0,
+      "contentType": "DOCS_ONLY",
+      "typePenalty": -2,
+      "signals": [],
+      "company": "GitHub",
+      "stage": "metadata"
+    },
+    {
+      "id": "6ec8930205f5",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-18T00:46:43.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "duplicate": "DUPLICATE",
+      "matchSlug": "github-copilot-app-versions-available-usage-metrics",
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-18 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 3,
+      "contentType": "DOCS_ONLY",
+      "typePenalty": -2,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY",
+        "API_PLATFORM",
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-18"
+    },
+    {
+      "id": "b02f22995d4e",
+      "title": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T22:14:01.686Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "make-learning-more-engaging-immersive-audio-overviews",
+      "decision": "HOLD",
+      "reasons": [
+        "중복 불확실: 원문 제목이 기존 기사와 비슷함 (0.50)"
+      ],
+      "score": 2,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PREVIEW"
+      ],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "0c4d92c63b30",
+      "title": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T21:07:37.097Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "9d3b7f29b69e",
+      "title": "Choose from 200+ regional voices for voiceovers in Google Vids",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T18:54:16.004Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "a06bb67e4996",
+      "title": "Introducing Gemini Helium in Google Workspace",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T16:41:46.842Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "근거 부족 (원문 HTTP_429, 확인 사실 0개) — 발행하지 않음"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "Google",
+      "stage": "evidence",
+      "evidenceStatus": "HTTP_429",
+      "distinctFacts": 0,
+      "sufficiency": "INSUFFICIENT",
+      "deepMissing": [
+        "importance",
+        "contextNeed",
+        "distinctFacts",
+        "evidenceQuality",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": null
+    },
+    {
+      "id": "c6d970791a67",
+      "title": "Find and organize your AI agents in the new Agents section in Google Chat",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-12-18T16:18:56.232Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "d0dae09765d6",
+      "title": "Scaling Laws for Speech-Only Language Models",
+      "source": "Apple Machine Learning Research",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "사건 신호 REGULATION (우선순위 6)",
+        "근거 확인 통과 (확인 사실 12개, SUFFICIENT_STANDARD)",
+        "초안 QA FAIL: 근거에 없는 수치 '700' — \"애플은 700만 시간 분량의 음성 데이터를 사용하여 음성 전용 언어 모델의 성능…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) · 근거에 없는 수치 '70' — \"최대 70억 파라미터 규모의 컴퓨트 최적화 모델을 학습하여 손실값을 0.25% …\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) · 근거에 없는 수치 '18' — \"본 내용은 2026년 12월 18일 공개된 연구 논문으로, 실제 서비스 적용 여…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "Apple",
+      "stage": "evidence",
+      "evidenceStatus": "OK",
+      "distinctFacts": 12,
+      "sufficiency": "SUFFICIENT_STANDARD",
+      "deepMissing": [
+        "importance",
+        "userImpact",
+        "contextNeed",
+        "standardWouldOmit"
+      ],
+      "suggestedDepth": "SHORT"
+    },
+    {
+      "id": "d1cc674af69d",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-18T22:55:08.000Z",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Ars Technica",
+      "stage": "metadata"
+    },
+    {
+      "id": "d78bbcf7d262",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "글 유형 THOUGHT_LEADERSHIP — 강한 사건 신호 없음"
+      ],
+      "score": 0,
+      "importance": 0,
+      "contentType": "THOUGHT_LEADERSHIP",
+      "typePenalty": -2,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "31f53144efef",
+      "title": "Mathematical proof discovery with Gemini",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "8f6c1dc47e7f",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "source": "Google Research Blog",
+      "publishedAt": "2026-12-18T16:53:57.000Z",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "Google",
+      "stage": "metadata"
+    },
+    {
+      "id": "d956c71f85e9",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "MODEL_MENTION"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-19"
+    },
+    {
+      "id": "4172aa6912d2",
+      "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T19:57:17.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "e975d79c8634",
+      "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T19:36:04.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "a7e84bda1e19",
+      "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T19:33:17.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·SECURITY)"
+      ],
+      "score": 11,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "REGULATION",
+        "SECURITY"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "ce01f0524e3f",
+      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T18:40:38.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "3e817d264e4c",
+      "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T18:16:44.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·REGULATION·MODEL_MENTION)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP",
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "21d55af776aa",
+      "title": "[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T17:51:56.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·PARTNERSHIP·MODEL_MENTION)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PARTNERSHIP",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "5159563e1994",
+      "title": "클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T16:57:37.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "ae215c2a4b13",
+      "title": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T12:55:06.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "SECURITY"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "44443dce450d",
+      "title": "앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T12:35:59.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218658",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "73d0c7042b49",
+      "title": "오픈AI \"기존 답변 형식이 AI 활용에 걸림돌\"...UI 생성 기술 공개",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T12:00:49.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "836db96e032d",
+      "title": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T11:36:25.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "0c8e88ea0b25",
+      "title": "AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T10:58:06.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218656",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "547a5dce8e4e",
+      "title": "구글, 스마트폰서 의료 영상·진료 기록 검색하는 '임베딩젬마' 출시",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T10:37:52.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218655",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "3305e4b99737",
+      "title": "메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T10:28:42.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "b7a62127649c",
+      "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T09:56:07.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "SECURITY"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "4e89bff61e92",
+      "title": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T09:25:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "fff3332eb0ca",
+      "title": "일본, 폐태양광 패널 재활용 실증 비용 최대 50% 지원",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T09:15:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218595",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "32b52c07aeca",
+      "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T07:52:22.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "eccb7d8d53fe",
+      "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-20T07:28:20.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "92bedc6888ff",
+      "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T20:22:01.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "750087299f61",
+      "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T20:05:35.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "d18f93a8502c",
+      "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T19:25:56.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "7955147ebc21",
+      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T19:20:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "8d4a4c1939e8",
+      "title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T19:02:40.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "ffd32fddae68",
+      "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T18:31:38.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "17ee0733ba3d",
+      "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T17:51:30.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "fe636778b782",
+      "title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T17:34:39.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218631",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·MODEL_MENTION)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "b57eed0dae20",
+      "title": "FT, 앤트로픽 창업자 아모데이 남매 '올해의 인물' 선정",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T17:16:46.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218641",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "d429b8107b24",
+      "title": "엔비디아 이사회 \"젠슨 황 복귀, 회사와 주주 위한 결정\"...트럼프 개입엔 침묵",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T16:58:18.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218640",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "c05899d32470",
+      "title": "앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T16:29:29.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218639",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 ACQ_INVEST)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "ACQ_INVEST"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "e5e8a6e370fc",
+      "title": "오픈AI \"연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해\"",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T16:12:47.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218630",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "5cc185031716",
+      "title": "AI로 3000년 전 서사시 복원...수호신이 조국 파괴 명령한 구절 발견",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T15:13:27.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218636",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "b70f82230dfe",
+      "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T12:10:06.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218638",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "fe78d53486ef",
+      "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T11:46:13.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218637",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "abfac5e8eea6",
+      "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T11:26:14.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "8b2b60b0ae74",
+      "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T10:51:57.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·MODEL_MENTION)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "c26dea1889c1",
+      "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T10:40:23.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "73d33b5ee13d",
+      "title": "[내면 지도 그리기] 47 Inner Mapping: 나를 찾는 지도",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218628",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "80f0e0cdc471",
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 은행해킹에 대처하기",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218627",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "4a55a1b6d3f3",
+      "title": "AI 데이터센터 전력 수요 대응…켄텍, 송전선 증설 없이 100MW급 용량 확보 추진",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T09:10:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218584",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "7adc8c80f15e",
+      "title": "영국 3분기 태양광 발전량 20% 증가…재생에너지 발전 비중 역대 최고",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T09:05:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218598",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "0c07f09df78a",
+      "title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T07:00:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218592",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "21d40864197c",
+      "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-19T06:07:52.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "700f9afe07cd",
+      "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-18T16:56:50.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "ab29fc8c70ef",
+      "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-18T16:47:10.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "aa99cb97b723",
+      "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 분석 수분 만에",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-18T16:38:31.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "f5b8cffb2bbc",
+      "title": "싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-18T16:31:32.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "b9113d9b7bae",
+      "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-18T16:22:43.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "6660e37e0d73",
+      "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-18T15:59:49.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRICING)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "PRICING"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "a143b8672f11",
+      "title": "앤트로픽 다니엘라 아모데이, 미국 자수성가 여성 부호 1위...재산 43조원",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-18T15:54:25.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218624",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "c707dd702a59",
+      "title": "[안광섭 AI 진테제] AI시대 '게 바구니'...부끄러운 자화상",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T13:17:38.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220221738",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "ef27fc6abed8",
+      "title": "CCK솔루션 \"국가지원 GPU로 기술개발해 국고보조금 지켜\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T12:58:20.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220215820",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·REGULATION·MODEL_MENTION)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "591bb2119a97",
+      "title": "고려대 산단 \"시도조차 못했던 연구 할 수 있어 좋아\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T11:21:27.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220202127",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·REGULATION·MODEL_MENTION)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "d108a7d43ca9",
+      "title": "슈퍼브에이아이 \"실시간 동작 파운데이션 모델 확보 성과\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T10:02:35.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220190235",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·REGULATION·MODEL_MENTION)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "70608a94056e",
+      "title": "\"국가 AI데이터센터, 기업성장에 큰 도움\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T09:13:26.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220181326",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·REGULATION·MODEL_MENTION)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "7637d5587fbd",
+      "title": "아르토에이아이 \"음성 대화로 항공기 정비...모델 학습 5개월 단축\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T07:34:21.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220163421",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·REGULATION·MODEL_MENTION)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "6465aeeb0285",
+      "title": "1분 동안 말하면 충분…AI로 치매 위험 신호 찾아낸다",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T06:10:01.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261219224921",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "d593d699400b",
+      "title": "불량 잡던 AI, 이젠 공장 운영까지…제조업 '자율운영' 시대 온다",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T05:20:01.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261218193721",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "0a04057b9b8f",
+      "title": "공공 AX 해법, 실무자들이 직접 찾는다…'2026 공공AX 언컨퍼런스' 개최",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T04:52:48.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220135238",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "f3c47ba8cb97",
+      "title": "항공권 일찍 사면 싸다더니…AI가 가격 공식 바꾼다",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T04:30:01.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261218201152",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "79db0b1f1df8",
+      "title": "[ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T03:38:34.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220122833",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·INFRA)"
+      ],
+      "score": 11,
+      "importance": 4,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "REGULATION",
+        "INFRA"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "ca291c69aacb",
+      "title": "황정아 의원 \"화이트해커 취약점 점검시 접근권한 인정 추진\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T03:28:55.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220121818",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·SECURITY)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "SECURITY"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "ff7f26f58ed8",
+      "title": "LG전자, 990g 초경량 16인치 'LG 그램 프로' CES서 공개",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T03:08:56.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220112849",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "480aa32c0fbe",
+      "title": "삼성전자, CES서 '2027년형 비스포크 AI 콤보' 공개…스페셜 케어 코스 탑재",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T03:05:13.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220112305",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "e53a958732a3",
+      "title": "LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T03:01:44.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261220093941",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "999149335c7b",
+      "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T10:18:50.000Z",
+      "url": "https://www.etnews.com/20261220000108",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "6513cc85e68e",
+      "title": "[국산 NPU 기반 AI CCTV 전환]김성혜 리벨리온 B2G 리드 “국산 NPU, 성능 넘어 장기 운영 역량 입증해야”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "url": "https://www.etnews.com/20261220000007",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "INFRA"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "94c2130c6f2f",
+      "title": "앤드류 쿵 SAS 아태 총괄 “제조 AI 다음 과제는 확산…데이터 거버넌스 필수”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T07:00:00.000Z",
+      "url": "https://www.etnews.com/20261218000364",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "dc8cafd6a9f9",
+      "title": "[전자신문 독자위원회]AI 기술 이면 짚은 심층보도 돋보여…“후속 보도 기대”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T07:00:00.000Z",
+      "url": "https://www.etnews.com/20261218000265",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "fc134193329a",
+      "title": "AI안전연구소, 英 243명·日 100명 체제로…“韓도 인력·예산 확충해야”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T06:00:00.000Z",
+      "url": "https://www.etnews.com/20261218000399",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·MODEL_MENTION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "72774bdb6ad4",
+      "title": "[에이전틱 AI 커넥트] 상품 검색부터 결제까지 AI가…내년 55억원 규모 커머스 실증 추진",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T03:00:00.000Z",
+      "url": "https://www.etnews.com/20261220000034",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "9ffd7379f008",
+      "title": "[에이전틱 AI 커넥트] K-AI 에이전트 판 깔았다…335개사 결집 에이전틱 AI 생태계 구축",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T03:00:00.000Z",
+      "url": "https://www.etnews.com/20261220000032",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·MODEL_MENTION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "MODEL_MENTION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "04808893c17a",
+      "title": "[6G 비전 페스트 결산]6G 산업 주도권, 표준화·규제개선 서둘러야",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T01:30:00.000Z",
+      "url": "https://www.etnews.com/20261218000316",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "REGULATION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "8c3b38ce0695",
+      "title": "삼성전자, CES서 고급·기능성 의류 관리하는 '비스포크 AI 콤보' 공개",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T01:00:00.000Z",
+      "url": "https://www.etnews.com/20261220000026",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "116eea760bcf",
+      "title": "HydraFusion updates and new Max option",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-10-14T20:01:35.000Z",
+      "url": "https://github.blog/changelog/2026-10-14-hydrafusion-updates-and-new-max-option",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-17 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-17",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "e612dc941250",
+      "title": "The Design Space of Tri-Modal Masked Diffusion Models",
+      "source": "Apple Machine Learning Research",
+      "publishedAt": "2026-10-14T00:00:00.000Z",
+      "url": "https://machinelearning.apple.com/research/tri-modal-masked-diffusion",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-17 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL"
+      ],
+      "company": "Apple",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-17",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "e242a37f6e45",
+      "title": "Push-based KV transfer to improve TTFT and TPOT for disaggregated inference in vLLM",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-10-19T16:05:17.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/push-based-kv-transfer-to-improve-ttft-and-tpot-for-disaggregated-inference-in-vllm/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-20 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-20",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "24f0298eed38",
+      "title": "NVIDIA Advances Agentic Security for Media, From European Public Service Broadcasting to Global Content Production",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-10-19T15:00:31.000Z",
+      "url": "https://blogs.nvidia.com/blog/media-agentic-security-european-public-service-broadcasting-global-content-production/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-20 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP",
+        "SECURITY_MENTION"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-20",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "753fc98bb47c",
+      "title": "Access OpenAI GPT models on Amazon Bedrock from Canada with cross-Region inference",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-10-20T16:42:53.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/access-openai-gpt-models-on-amazon-bedrock-from-canada-with-cross-region-inference/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-21 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-21",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "3df8ce2aed7d",
+      "title": "NVIDIA Cloud Partners Scale Across Europe — Sovereign, Open and Built for Safe AI Agents",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-10-21T10:30:41.000Z",
+      "url": "https://blogs.nvidia.com/blog/cloud-partners-europe-sovereign-safety-open-agents/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-22 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION",
+        "SECURITY_MENTION",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-22",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "5e2a27f6f1a3",
+      "title": "Healthcare and Life Sciences Leaders Build on NVIDIA to Advance Drug Discovery and Expand Patient Care",
+      "source": "NVIDIA Newsroom (Press Releases)",
+      "publishedAt": "2026-10-21T10:13:00.000Z",
+      "url": "https://nvidianews.nvidia.com/news/healthcare-and-life-sciences-leaders-build-on-nvidia-to-advance-drug-discovery-and-expand-patient-care",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-22 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-22",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "99c8819be3a7",
+      "title": "NVIDIA Unveils Minerva to Bring End-to-End Observability for AI Factories",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-10-22T15:00:02.000Z",
+      "url": "https://blogs.nvidia.com/blog/minerva-platform-infrastructure/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-23 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-23",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "5346e68360b4",
+      "title": "NVIDIA Open Models Power a New Wave of European Public Sector Projects",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-10-22T05:00:02.000Z",
+      "url": "https://blogs.nvidia.com/blog/european-public-sector-open-models/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-23 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-23",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "251516e27a00",
+      "title": "Stop guessing auto scaling targets for TTS on Amazon SageMaker AI",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-10-22T16:30:06.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/stop-guessing-auto-scaling-targets-for-tts-on-amazon-sagemaker-ai/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-23 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-23",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "e12302cd4e2c",
+      "title": "Leading European Financial Services Organizations Embrace Open Models to Build Proprietary Intelligence",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-10-22T05:00:56.000Z",
+      "url": "https://blogs.nvidia.com/blog/european-financial-services-organizations-open-models-proprietary-intelligence/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-23 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-23",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "203e26b4e028",
+      "title": "How Google Beam connects military families globally",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-10-26T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/research/google-beam-uso-docuseries-service-members/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-27 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-27",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "4a299d1e9f3d",
+      "title": "How AI Is Changing the Pace of Discovery for Millions Living With Dementia",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-10-27T15:00:20.000Z",
+      "url": "https://blogs.nvidia.com/blog/open-source-ai-tools-cbrain-dementia/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-28 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-28",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "b7dc23ae3cdc",
+      "title": "We’re announcing Genie 4, our new world model for real-time interactive simulation.",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-10-27T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "deepmind-genie-4-world-model",
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-28 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 4,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-28",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "e2324f34bfee",
+      "title": "Fine-Tuning NVIDIA Nemotron to Know Local Rules, Not Just Local Languages",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-10-27T16:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-28 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-28",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "adf1996fc970",
+      "title": "Security extension for the GitHub Copilot app",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-10-28T15:45:00.000Z",
+      "url": "https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-29 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW",
+        "SECURITY_MENTION",
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-29",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "36eb3dda48d9",
+      "title": "Thin, Light and Built for Everything: NVIDIA RTX Spark Windows Laptops Gain New Models, Agent Tools and Games",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-10-28T15:00:46.000Z",
+      "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-29 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-29",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "c54e1656c97a",
+      "title": "Code scanning for AI applications in public preview",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-10-28T15:30:00.000Z",
+      "url": "https://github.blog/changelog/2026-10-28-code-scanning-for-ai-applications-in-public-preview",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-29 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW",
+        "SECURITY"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-29",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "c07c1c081e78",
+      "title": "Dive into new topics with immersive explorations in the Gemini app.",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-10-28T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub/",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "immersive-explorations-available-gemini-app",
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-29 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-29",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "85d975255b4f",
+      "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-10-29T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/anydecisionmodel",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-30 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Hugging Face",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-30",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "eb9069225e78",
+      "title": "Repository plugin defaults and enterprise plugin controls generally available",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-10-28T15:33:00.000Z",
+      "url": "https://github.blog/changelog/2026-10-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-30 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY",
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-30",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "d72bb5f34f04",
+      "title": "The Future Is for Everyone: Meta and CNIB Partner to Support Canadians Who Are Blind, Deafblind or Have Low Vision",
+      "source": "Meta Newsroom",
+      "publishedAt": "2026-10-29T17:00:36.000Z",
+      "url": "https://about.fb.com/news/2026/10/the-future-is-for-everyone-meta-and-cnib-partner-to-support-canadians-who-are-blind-deafblind-or-have-low-vision/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-10-30 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PARTNERSHIP",
+        "CONSUMER"
+      ],
+      "company": "Meta",
+      "stage": "metadata",
+      "carriedFrom": "2026-10-30",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "3df4d68063a5",
+      "title": "More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-05T16:00:00.000Z",
+      "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-06 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-06",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "d28d7745dd02",
+      "title": "Copilot code review: API management and review overview updates",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-07T00:27:19.000Z",
+      "url": "https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-07 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-07",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "d3f0566a5e10",
+      "title": "Introducing the Multimodal Knowledge Agent benchmark",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-11 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "RESEARCH_RESULT"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-11",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "0fe8b882dbb9",
+      "title": "Gemini 4 Carbon in GitHub Copilot",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-10T19:26:51.000Z",
+      "url": "https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "gemini-4-carbon-frontier-model",
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-11 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 5,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY",
+        "SECURITY_MENTION"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-11",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "3bb3af59874a",
+      "title": "Introducing usage-based pricing for Amazon SageMaker AI bidirectional streaming",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-11T15:10:23.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-usage-based-pricing-for-amazon-sagemaker-ai-bidirectional-streaming/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-12 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PRICING"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-12",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "0566809c6575",
+      "title": "OpenAI Codex on Amazon Bedrock",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-11T23:35:47.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-12 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "SECURITY_MENTION",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-12",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "cce714811b51",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-11T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-12 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "RESEARCH_RESULT",
+        "API_PLATFORM"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-12",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "85bacafff424",
+      "title": "Run agents securely and efficiently with the next generation AgentCore runtime",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-12T17:59:59.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/run-agents-securely-and-efficiently-with-the-next-generation-agentcore-runtime/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-13 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING",
+        "SECURITY_MENTION",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-13",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "8f2daa11c505",
+      "title": "When One GPU Isn’t Enough: Serving GLM-5.3 Across Two NVIDIA DGX Stations with vLLM",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-11-13T17:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-14 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "MODEL_MENTION"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-14",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "18a36c2817e7",
+      "title": "GitHub Enterprise Server support in the GitHub Copilot app",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-13T18:27:13.000Z",
+      "url": "https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-14 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "CONSUMER"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-14",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "17e30fb78274",
+      "title": "Claim your Google Cloud Credits in Google AI Studio",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-13T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-cloud-credits-gdp-ai-studio/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-14 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-14",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "94d8e8d36570",
+      "title": "Route coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-13T22:30:12.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-14 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 3,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "PRICING",
+        "API_PLATFORM",
+        "MODEL_MENTION"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-14",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "41b9d660ec27",
+      "title": "OpenFold3 on Amazon SageMaker JumpStart: Predict biomolecular structures",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-13T21:53:40.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-14 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PREVIEW",
+        "INFRA"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-14",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "8f0be0dad7c5",
+      "title": "Publish a Sheets canvas as a standalone link",
+      "source": "Google Workspace Updates",
+      "publishedAt": "2026-11-11T21:58:56.335Z",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-12 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 3,
+      "contentType": "CUSTOMER_STORY",
+      "typePenalty": -3,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-12",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "cfc794051fa7",
+      "title": "Finding the Perfect TV: A Guide to Samsung TVs",
+      "source": "Samsung Newsroom",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "url": "https://news.samsung.com/global/finding-the-perfect-tv-a-guide-to-samsung-tvs",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-12 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "Samsung",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-12",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "2799af16e9a0",
+      "title": "Bulk start AI Scan for repositories",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-16T15:50:22.000Z",
+      "url": "https://github.blog/changelog/2026-11-16-bulk-start-ai-scan-for-repositories",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-17 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY",
+        "SECURITY_MENTION"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-17",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "dec08682255b",
+      "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-11-17T14:00:10.000Z",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-18 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-18",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "1e308b5aafc0",
+      "title": "Getting AI out of the demo and into businesses globally",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-17T19:05:22.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/getting-ai-out-of-the-demo-and-into-businesses-globally/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-18 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-18",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "73cbb6e1d85f",
+      "title": "if(kakao)26 현장 스케치",
+      "source": "Kakao Tech",
+      "publishedAt": "2026-11-16T15:00:00.000Z",
+      "url": "https://tech.kakao.com/posts/849",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-17 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 9,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "KOREA"
+      ],
+      "company": "Kakao Tech",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-17",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "663fa60cff59",
+      "title": "Introducing the Amazon SageMaker JumpStart Model Leaderboard",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-18T22:31:04.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-19",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "eacbd26a911f",
+      "title": "Introducing workload recovery and expanded infrastructure checks on Amazon SageMaker HyperPod",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-18T23:03:29.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-workload-recovery-and-expanded-infrastructure-checks-on-amazon-sagemaker-hyperpod/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-19",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "7d178e69df61",
+      "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
+      "source": "NVIDIA Technical Blog",
+      "publishedAt": "2026-11-19T17:00:00.000Z",
+      "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-20 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "ACQ_INVEST",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-20",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "58ab887d6a72",
+      "title": "PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-19T17:28:47.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/polyai-dialog-rsn-1-is-now-on-amazon-sagemaker-jumpstart/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-20 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL_MENTION",
+        "SECURITY_MENTION",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-20",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "1993e3871a44",
+      "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-20T18:24:06.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-20 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-20",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "2fc66815c5be",
+      "title": "Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-19T21:28:18.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-20 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "RESEARCH_RESULT",
+        "INFRA",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-20",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "211fbe8009a4",
+      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-21 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Hugging Face",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-21",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "668baa710142",
+      "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-20T23:07:03.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-21 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-21",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "5259c7996b79",
+      "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-20T22:35:24.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-21 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-21",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "26e2979e9c83",
+      "title": "Meta ads is now available in AWS Quick",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-22T01:59:13.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-22 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "AVAILABILITY"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-22",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "1fa47c423ba1",
+      "title": "Introducing file slicing controls in the Gemini API",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-24 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-24",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "541e4e5d4292",
+      "title": "Issue statuses and repository boards are in public preview",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-11-23T20:37:11.000Z",
+      "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-11-24 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "PREVIEW"
+      ],
+      "company": "GitHub",
+      "stage": "metadata",
+      "carriedFrom": "2026-11-24",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "ab032c4e5037",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-11-30T18:55:54.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-01 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 3,
+      "contentType": "HOW_TO",
+      "typePenalty": -3,
+      "signals": [
+        "REGULATION",
+        "API_PLATFORM",
+        "MODEL_MENTION"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-01",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "91fae2cb0a63",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-12-02T01:19:00.000Z",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-02 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION",
+        "SECURITY_MENTION",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-02",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "bc4d7480165c",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-12-01T22:12:59.000Z",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-02 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-02",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "abc56a89d57e",
+      "title": "AWS is making a higher standard of security possible",
+      "source": "AWS News Blog",
+      "publishedAt": "2026-12-01T16:32:44.000Z",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-02 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "SECURITY_MENTION"
+      ],
+      "company": "Amazon",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-02",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "24416d2f30db",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "source": "NVIDIA Blog",
+      "publishedAt": "2026-12-01T22:23:50.000Z",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-02 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "SECURITY_MENTION",
+        "INFRA"
+      ],
+      "company": "NVIDIA",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-02",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "36c7f1e7a273",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-04 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 10,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "PRODUCT_LAUNCH",
+        "API_PLATFORM"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-04",
+      "fromQueue": "evidence"
+    },
+    {
+      "id": "ade2913cb681",
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "source": "Google (The Keyword · AI)",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "duplicate": "UNCERTAIN",
+      "matchSlug": "medgemma-2-open-health-model",
+      "decision": "HOLD",
+      "reasons": [
+        "2026-12-04 DAILY에서 이미 추천함 — 그날 승인 대기열 확인"
+      ],
+      "score": 7,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "MODEL",
+        "MODEL_MENTION",
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "Google",
+      "stage": "metadata",
+      "carriedFrom": "2026-12-04",
+      "fromQueue": "evidence"
+    }
+  ],
+  "finishedAt": "2026-12-20T15:41:57.561Z"
+}

@@ -1,0 +1,212 @@
+{
+  "id": "f4110be563fa",
+  "date": "2026-12-21",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 12,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Hugging Face",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "name": "Hugging Face Blog",
+      "type": "official",
+      "publishedAt": "2026-12-17T17:52:43.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "f4110be563fa",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "canonicalUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "excerpt": "",
+    "publishedAt": "2026-12-17T17:52:43.000Z",
+    "sourceId": "huggingface",
+    "sourceName": "Hugging Face Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://huggingface.co/blog/feed.xml",
+    "fetchedAt": "2026-12-20T15:40:25.224Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 5278,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "In October, we released Granite Switch 4.1.0 and Granite Switch 4.1.1 , showing how decision, guardian, and speech capabilities can be combined and updated without retraining the base model.",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Our Granite Switch 4.1.2 release focuses on our improved Decision adapter's performance and how a small Switch model and closed frontier models can work together.",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Improved performance of our Granite Switch Decision adapter , with a look at how AskIBM used Granite Switch to make routing decisions faster than a frontier model",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Updated Decision Capabilities in Granite Switch 4.1.2",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "For Granite Switch 4.1.2, we retrained our Decision adapter for Granite 4.1 8B and 30B with a new training objective.",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "This latest version of Granite Switch can now leverage vLLM’s newly supported /v1/systemone endpoint: send a state and a few labelled questions, and get back a calibrated probability for every option, with no prompt engineering and no custom readout code.",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "The AskIBM team tested whether Granite Switch 4.1 8B could make the same decisions faster.",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Granite Switch as a Tool for Closed Frontier Models",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Granite Switch 4.1.2 now comes pre-loaded with adapters specifically designed to execute these agentic functions.",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "With Granite Switch, the agent improved on all three measures, with the largest gain on ambiguous questions: it asked a clarifying question in 67 of the 78 ambiguous conversations, compared with 31 on its own.",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "With 4.1.2, those skills aren't limited to Granite.",
+        "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-17T17:52:43.000Z",
+        "checkedAt": "2026-12-20T15:41:35.372Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 2,
+    "signals": [
+      "MODEL_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 MODEL_MENTION (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
