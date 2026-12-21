@@ -60,6 +60,6 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 - `E12` (body) They have been testing GPT‑Live‑1.2 to help users get real-time guidance about their surroundings and complete everyday tasks with confidence.
 
 ### 생성 정보
-- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4
+- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4 · 이전 생성 재사용(추가 호출 없음)
 - 토큰 입력 2655 · 출력 741 · 예상 비용 $0.0000 · 생성 2026-12-20T15:41:37.884Z
 - 승인: 불가 (QA FAIL)

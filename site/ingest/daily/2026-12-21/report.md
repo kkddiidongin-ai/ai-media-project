@@ -6,7 +6,7 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 108 | 159 | 0 | 3 | 6 | 0 | 140 | 28 | 2 |
+| 102 | 154 | 0 | 3 | 5 | 0 | 138 | 24 | 2 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
@@ -25,7 +25,7 @@
 
 ### ⛔ OpenAI, 실시간 영상 인식 가능한 'GPT-Live-1.2' 공개
 - 후보 `3aeade938fba` · 원문 [OpenAI](https://openai.com/index/introducing-gpt-live-1-2) · 발표 2026-12-18 · 유형 STANDARD (근거 기준 최대 STANDARD) · 본문 749자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2655/741 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2655/741 · $0.0000
 - 수정 필요 사항: 
   - [FACT/FAIL] 모델·버전 'GPT-Live 1' — 근거에는 GPT-Live 1.2 brings, GPT-Live 1.2 with
   - [FACT/FAIL] products의 'GPT-Live-1.2 Quip'가 근거에 없음
@@ -57,7 +57,7 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 
 ### ⛔ 애플, 음성 전용 언어 모델의 신경망 스케일링 법칙 연구 발표
 - 후보 `d0dae09765d6` · 원문 [Apple Machine Learning Research](https://machinelearning.apple.com/research/scaling-laws-speech-models) · 발표 2026-12-18 · 유형 SHORT (근거 기준 최대 SHORT) · 본문 509자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 2624/618 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 2624/618 · $0.0000
 - 수정 필요 사항: 
   - [STRUCTURE/REVIEW] 본문 509자 — SHORT 기준 약 150~350자 (정보 밀도 확인)
   - [FACT/FAIL] 근거에 없는 수치 '700' — "애플은 700만 시간 분량의 음성 데이터를 사용하여 음성 전용 언어 모델의 성능…" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[0])
@@ -88,7 +88,7 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 
 </details>
 
-## 보류 (140)
+## 보류 (138)
 
 - **Introducing Gemini Helium in Google Workspace** (Google Workspace Updates, 2026-12-18) — 근거 부족 (원문 HTTP_429, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
 - **Introducing GPT-Live-1.2 with full-duplex video** (OpenAI, 2026-12-18) — 사건 신호 PRODUCT_LAUNCH·API_PLATFORM·CONSUMER (우선순위 8) · 근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD) · 초안 QA FAIL: 모델·버전 'GPT-Live 1' — 근거에는 GPT-Live 1.2 brings, GPT-Live 1.2 with · products의 'GPT-Live-1.2 Quip'가 근거에 없음 · 확인 필요: 없음
@@ -100,14 +100,13 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 - **Gemini Helium in GitHub Copilot** (GitHub Changelog, 2026-12-18) — 사건 신호 AVAILABILITY (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **AI Scan adds alerts for weak and classical cryptography** (GitHub Changelog, 2026-12-18) — 사건 신호 PRODUCT_LAUNCH (우선순위 5) · 근거는 있으나 우선순위 5 < 발행 추천 기준 6 · 확인 필요: 없음
 - **From better models to faster inference with Etched** (OpenAI, 2026-12-18) — 사건 신호 INFRA (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
-- **Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch** (Hugging Face Blog, 2026-12-17) — 사건 신호 MODEL_MENTION (우선순위 4) · 근거는 있으나 우선순위 4 < 발행 추천 기준 6 · 확인 필요: 없음
 - Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future (Meta Newsroom, 2026-12-18) — 2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
-- Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face Blog, 2026-12-17) — 중복 불확실: 기존 기사와 같은 제품(Molmo 3) — 같은 사안인지 사람이 판단
 - Introducing GLM 5.4 on Amazon Bedrock (AWS Machine Learning Blog, 2026-12-18) — 2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Separate policy for Copilot in GitHub Mobile (GitHub Changelog, 2026-12-18) — 2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - GitHub Copilot app versions now available in the usage metrics API (GitHub Changelog, 2026-12-18) — 2026-12-18 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook (Google Workspace Updates, 2026-12-18) — 중복 불확실: 원문 제목이 기존 기사와 비슷함 (0.50)
 - Run Any Inference Engine in Its Own Container with a More Modular Dynamo (NVIDIA Technical Blog, 2026-12-18) — 2026-12-19 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
+- [AI리더의 서가] LLMOps에서 AgentOps로 (AI타임스, 2026-12-21) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)
 - AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐 (AI타임스, 2026-12-20) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
 - [AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제 (AI타임스, 2026-12-20) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION·SECURITY)
 - 오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등 (AI타임스, 2026-12-20) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY)
@@ -121,11 +120,11 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 - AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지 (AI타임스, 2026-12-20) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)
 - 구글, 스마트폰서 의료 영상·진료 기록 검색하는 '임베딩젬마' 출시 (AI타임스, 2026-12-20) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - 메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용 (AI타임스, 2026-12-20) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
-- … 외 109건 (run.json)
+- … 외 108건 (run.json)
 
-## 제외 (28)
+## 제외 (24)
 
-- 가치 낮음 28건: Staying in the loop: Measuring human oversight of  · Qodo reviews code 1.5x as fast with 50% fewer toke · Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Wh · The finest Qwen4 harness adapters: a single LoRA a · Mapping the AI Evaluation Ecosystem: Expertise, Ac · SmolSwarm: learning to collaborate through self-di · Set numeric targets in Amazon SageMaker AI inferen · GitHub Copilot models deprecated on December 18, 2 …
+- 가치 낮음 24건: Staying in the loop: Measuring human oversight of  · Qodo reviews code 1.5x as fast with 50% fewer toke · Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Wh · The finest Qwen4 harness adapters: a single LoRA a · Set numeric targets in Amazon SageMaker AI inferen · GitHub Copilot models deprecated on December 18, 2 · Corrected VS Code agent counts in Copilot usage me · New Workspace MCP and CLI updates and Workspace St …
 
 ## 소스 상태 (정상 20, 그중 기간 안 새 글 0건 8 · 경고 6 · 저하 5 · 실패 0 · 비활성 9)
 
@@ -147,7 +146,7 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 11건 · 원고 작성 2건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 1건 · 원고 작성 0건
 - 지난 실행에서 넘어온 일: 근거 확인 60건 · 원고 작성 0건
 - 남은 일 (다음 실행으로 이월): 근거 확인 대기 **60**건 · 원고 작성 대기 **0**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
 - 수집 범위가 기간 전체를 덮지 못한 소스 3곳 (놓쳤을 수 있음):
@@ -160,7 +159,6 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 **메타데이터 상위 10** (원문을 열기 전 점수 · 유형 · 사건 신호 → 결과)
 - 13 · 소식 · MODEL·PRODUCT_LAUNCH·AVAILABILITY·API_PLATFORM — Introducing GLM 5.4 on Amazon Bedrock → **HOLD**
 - 11 · 소식 · PRODUCT_LAUNCH·REGULATION·SECURITY — [AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제 → **HOLD**
-- 11 · 소식 · PRODUCT_LAUNCH·REGULATION·INFRA — [ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표 → **HOLD**
 - 10 · 소식 · MODEL·PRODUCT_LAUNCH·CONSUMER — Introducing Gemini Helium in Google Workspace → **HOLD**
 - 10 · 소식 · PRODUCT_LAUNCH·PRICING — Introducing usage-based pricing for Amazon SageMaker AI bid… → **HOLD**
 - 10 · 소식 · PRICING·SECURITY_MENTION·API_PLATFORM — Run agents securely and efficiently with the next generatio… → **HOLD**
@@ -168,8 +166,9 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 - 10 · 소식 · MODEL·PRODUCT_LAUNCH·API_PLATFORM — Introducing mid-conversation instructions in the Gemini API → **HOLD**
 - 9 · 소식 · PRODUCT_LAUNCH·PARTNERSHIP·MODEL_MENTION — [AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종 → **HOLD**
 - 9 · 소식 · PRODUCT_LAUNCH·REGULATION·MODEL_MENTION — "중국 키미·GLM, 이전 버전보다 클로드 더 닮아"...증류 정황 포착 → **HOLD**
+- 9 · 소식 · PRODUCT_LAUNCH·REGULATION·MODEL_MENTION — 일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서 → **HOLD**
 
-**근거 확인 명단 11건** (원문 요청 상한 40, 최종 추천 상한 0)
+**근거 확인 명단 10건** (원문 요청 상한 40, 최종 추천 상한 0)
 - Introducing Gemini Helium in Google Workspace — 원문 HTTP_429 · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
 - Introducing GPT-Live-1.2 with full-duplex video — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - Scaling Laws for Speech-Only Language Models — 원문 OK · 확인 사실 12 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
@@ -180,7 +179,6 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 - Gemini Helium in GitHub Copilot — 원문 OK · 확인 사실 11 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - AI Scan adds alerts for weak and classical cryptography — 원문 OK · 확인 사실 9 · SUFFICIENT_STANDARD · 깊이 STANDARD → **HOLD**
 - From better models to faster inference with Etched — 원문 OK · 확인 사실 8 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
-- Granite Switch 4.1.2: Augmenting Frontier Models with Grani… — 원문 OK · 확인 사실 12 · SUFFICIENT_STANDARD · 깊이 SHORT → **HOLD**
 
 **상한·다양성으로 빠진 후보 0건**
 - 없음
@@ -190,13 +188,13 @@ ChatGPT 내에서 영상을 공유하며 즉각적인 피드백을 받을 수 �
 **DEEP 판단**
 - 해당 없음
 
-**보류 이유 (140건)**: N-N-N DAILY에서 이미 추천함 65 · 언론 보도 62 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 8 · 초안 QA FAIL: 모델·버전 'GPT-Live N' 1 · 중복 불확실: 기존 기사와 같은 제품 1 · 중복 불확실: 원문 제목이 기존 기사와 비슷함 1 · 근거 부족 1 · 초안 QA FAIL: 근거에 없는 수치 'N' 1
+**보류 이유 (138건)**: N-N-N DAILY에서 이미 추천함 65 · 언론 보도 62 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 7 · 초안 QA FAIL: 모델·버전 'GPT-Live N' 1 · 중복 불확실: 원문 제목이 기존 기사와 비슷함 1 · 근거 부족 1 · 초안 QA FAIL: 근거에 없는 수치 'N' 1
 
 ## 비용
 
-원고 생성 gemini (gemini-3.1-flash-lite) · 호출 2/12 · 입력 5279 · 출력 1359 토큰 · 예상 비용 $0.0000 / 상한 $0.5
+원고 생성 gemini (gemini-3.1-flash-lite) · 호출 0/12 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-12-20T15:40:25.224Z → 2026-12-20T15:41:57.561Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-12-21T01:10:40.710Z → 2026-12-21T01:11:46.287Z · 상세: run.json, candidates/*.json</sub>
 
 ## 편집 승인 대기 원고
 
