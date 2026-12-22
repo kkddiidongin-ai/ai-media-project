@@ -1,0 +1,222 @@
+{
+  "id": "83d30b4ca2c0",
+  "date": "2026-12-23",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+  "depth": null,
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 11,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Amazon",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "name": "AWS Machine Learning Blog",
+      "type": "official",
+      "publishedAt": "2026-12-21T21:20:55.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "83d30b4ca2c0",
+    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+    "canonicalUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent chan",
+    "publishedAt": "2026-12-21T21:20:55.000Z",
+    "sourceId": "aws-ml",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "fetchedAt": "2026-12-22T17:31:53.861Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 20584,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent chan",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation | Artificial Intelligence",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "In November, we launched dataset generation in Amazon Bedrock AgentCore evaluation, now in public preview.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Dataset generation reads stored agent sessions and writes them as scenarios to an AgentCore dataset.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "The walkthrough uses a synthetic insurance claims assistant on AgentCore runtime, a capability of Amazon Bedrock AgentCore.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Figure 1: Calibrating an LLM judge with dataset generation in AgentCore evaluation",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "An AWS account with permissions for AgentCore evaluation, Amazon Bedrock model invocation, and Amazon CloudWatch Logs, in an AWS Region where dataset generation is available.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Python 3.12 or later, the AWS SDK for Python (Boto3), and the Amazon Bedrock AgentCore Python SDK.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Figure 2: A batch evaluation in the AgentCore console scores stored sessions with built-in evaluators",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "You can also start a generation from the dataset’s page on the console, as shown in Figure 3.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "It deletes the datasets that the sample created, the candidate evaluators, the AgentCore runtime agent, its IAM role and policy, and its deployment package in Amazon Simple Storage Service (Amazon S3).",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Read the AgentCore evaluation documentation , and follow the sample in the Amazon Bedrock AgentCore samples repository on GitHub .",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "checkedAt": "2026-12-22T17:34:39.160Z"
+      }
+    ],
+    "pageDate": "2026-12-21T21:20:55.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "API_PLATFORM",
+      "MODEL_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 5,
+    "total": 5
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 API_PLATFORM·MODEL_MENTION (우선순위 5)",
+    "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}

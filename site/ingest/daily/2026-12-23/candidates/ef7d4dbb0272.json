@@ -1,0 +1,408 @@
+{
+  "id": "ef7d4dbb0272",
+  "date": "2026-12-23",
+  "proposedSlug": "introducing-migrating-evaluators-agentcore-skill-automated-m",
+  "title": "AWS, 기존 사용자 평가 도구를 Amazon Bedrock AgentCore로 자동 전환하는 기능 발표",
+  "sourceTitle": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+  "depth": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 10,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": true,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Amazon",
+  "alsoAt": [],
+  "category": "AI_AGENT",
+  "summary": "Amazon Bedrock AgentCore에서 기존 커스텀 평가 도구를 활용할 수 있도록 지원하는 'migrating-evaluators-to-agentcore' 기술이 공개되었습니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "기존에 작성한 커스텀 평가 도구와 DeepEval, Phoenix, RAGAS, Strands Evals 기반 도구를 Amazon Bedrock AgentCore로 옮길 수 있는 'migrating-evaluators-to-agentcore' 기술이 추가되었습니다.",
+        "evidence": [
+          "E0",
+          "E8"
+        ]
+      },
+      {
+        "text": "이 기술은 평가 도구를 배포 경로에 매핑하고 핸들러를 생성하며, AWS CDK로 패키징한 뒤 기존 점수와 비교하여 마이그레이션 결과를 검증합니다.",
+        "evidence": [
+          "E0",
+          "E5"
+        ]
+      },
+      {
+        "text": "마이그레이션 과정에서 per-case 점수, 평균 점수, 소스 및 변환된 평가 도구 정보, 지표별 차이 등을 포함한 JSON 기록 파일을 생성합니다.",
+        "evidence": [
+          "E11"
+        ]
+      },
+      {
+        "text": "내부 실험 결과, 해당 기술을 활용한 코딩 에이전트는 기존 방식 대비 성공적인 마이그레이션 비용이 3배 저렴하며, absolute SSR 수치가 45~53% 개선된 것으로 나타났습니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "why": {
+      "text": "사용자는 기존 평가 환경을 그대로 유지하면서 Amazon Bedrock AgentCore의 평가 기능을 활용할 수 있게 되어, 평가 모델 이전 과정의 효율성과 정확성을 확보할 수 있습니다.",
+      "evidence": [
+        "E0",
+        "E5",
+        "E12"
+      ]
+    },
+    "change": {
+      "text": "기존에 수동으로 구축했던 복잡한 평가 스크립트를 자동화된 도구로 전환하여 유지보수 부담을 줄일 수 있을 것으로 보입니다.",
+      "evidence": [
+        "E0",
+        "E6"
+      ]
+    }
+  },
+  "topics": [
+    "amazon",
+    "ai-agent",
+    "ai-coding"
+  ],
+  "companies": [
+    "Amazon"
+  ],
+  "products": [
+    "Amazon Bedrock AgentCore",
+    "Agent Toolkit for AWS",
+    "DeepEval",
+    "Phoenix",
+    "RAGAS",
+    "Strands Evals"
+  ],
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "name": "AWS Machine Learning Blog",
+      "type": "official",
+      "publishedAt": "2026-12-22T16:48:34.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "ef7d4dbb0272",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+    "canonicalUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+    "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+    "excerpt": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+    "publishedAt": "2026-12-22T16:48:34.000Z",
+    "sourceId": "aws-ml",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "fetchedAt": "2026-12-22T17:31:53.861Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 18834,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore | Artificial Intelligence",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Amazon Bedrock AgentCore Evaluations , a capability of Amazon Bedrock AgentCore, supports four kinds of evaluators: built-in evaluators, managed third-party evaluators from open-source libraries such as DeepEval, custom LLM-as-a-Judge, and custom code-based evaluators.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "AgentCore Evaluations hosts these as custom LLM-as-a-Judge or custom code-based evaluators, and the AgentCore Python SDK and CLI provide the building blocks to create them.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "It works together with AgentCore Evaluations: AgentCore hosts and runs your evaluators, and the skill brings the ones you already have onto it with the AgentCore Python SDK and CLI, then verifies each migration against your original scores.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "In this post, you learn how to set up the migration skill and prepare your existing evaluation scripts, migrate evaluators to three AgentCore deployment paths ( built-in evaluators , custom LLM-as-a-Judge , and custom code-based evaluators ), validate migrated evaluators again…",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "AWS credentials with permissions to create AgentCore evaluators, AWS Lambda functions, AWS Identity and Access Management (IAM) roles, AWS CloudFormation stacks, and Amazon Simple Storage Service (Amazon S3) objects, and to invoke Amazon Bedrock model inference.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Built for custom evaluators – The skill migrates evaluators you wrote from scratch, as well as evaluators built on DeepEval, Phoenix , RAGAS, and Strands Evals, handling the library-specific quirks of each.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "We validated the skill on an internal benchmark, consisting of 47 migration tasks and 89 distinct custom metrics.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "The internal experiments demonstrated that coding agents using the migrating-evaluators-to-agentcore skill outperform no-skill baselines by +45–53 percent absolute SSR, plus 3× cheaper cost per successful migration.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "The skill also writes scores_before.json and scores_after.json with per-case and mean scores, a summary.json with the source evaluators, the AgentCore evaluators they became, and the per-metric divergence, and evaluation_requests.jsonl , a record of every evaluation request se…",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "The migrating-evaluators-to-agentcore skill is the last mile that brings the custom evaluators you already have into it, typically in one coding agent session per migration, with a check that each one still scores like the original.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-22T16:48:34.000Z",
+        "checkedAt": "2026-12-22T17:34:39.054Z"
+      }
+    ],
+    "pageDate": "2026-12-22T16:48:34.000Z"
+  },
+  "score": {
+    "importance": 2,
+    "practicalImpact": 2,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "PRODUCT_LAUNCH",
+      "API_PLATFORM"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 8,
+    "total": 8
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 PRODUCT_LAUNCH·API_PLATFORM (우선순위 8)",
+    "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2877,
+      "outputTokens": 717,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-22T17:35:06.884Z",
+    "evidenceHash": "c34c418c2af0"
+  },
+  "draft": {
+    "title": "AWS, 기존 사용자 평가 도구를 Amazon Bedrock AgentCore로 자동 전환하는 기능 발표",
+    "summary": "Amazon Bedrock AgentCore에서 기존 커스텀 평가 도구를 활용할 수 있도록 지원하는 'migrating-evaluators-to-agentcore' 기술이 공개되었습니다.",
+    "category": "AI_AGENT",
+    "topics": [
+      "amazon",
+      "ai-agent",
+      "ai-coding"
+    ],
+    "companies": [
+      "Amazon"
+    ],
+    "products": [
+      "Amazon Bedrock AgentCore",
+      "Agent Toolkit for AWS",
+      "DeepEval",
+      "Phoenix",
+      "RAGAS",
+      "Strands Evals"
+    ],
+    "facts": [
+      {
+        "text": "기존에 작성한 커스텀 평가 도구와 DeepEval, Phoenix, RAGAS, Strands Evals 기반 도구를 Amazon Bedrock AgentCore로 옮길 수 있는 'migrating-evaluators-to-agentcore' 기술이 추가되었습니다.",
+        "evidence": [
+          "E0",
+          "E8"
+        ]
+      },
+      {
+        "text": "이 기술은 평가 도구를 배포 경로에 매핑하고 핸들러를 생성하며, AWS CDK로 패키징한 뒤 기존 점수와 비교하여 마이그레이션 결과를 검증합니다.",
+        "evidence": [
+          "E0",
+          "E5"
+        ]
+      },
+      {
+        "text": "마이그레이션 과정에서 per-case 점수, 평균 점수, 소스 및 변환된 평가 도구 정보, 지표별 차이 등을 포함한 JSON 기록 파일을 생성합니다.",
+        "evidence": [
+          "E11"
+        ]
+      },
+      {
+        "text": "내부 실험 결과, 해당 기술을 활용한 코딩 에이전트는 기존 방식 대비 성공적인 마이그레이션 비용이 3배 저렴하며, absolute SSR 수치가 45~53% 개선된 것으로 나타났습니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "why": {
+      "text": "사용자는 기존 평가 환경을 그대로 유지하면서 Amazon Bedrock AgentCore의 평가 기능을 활용할 수 있게 되어, 평가 모델 이전 과정의 효율성과 정확성을 확보할 수 있습니다.",
+      "evidence": [
+        "E0",
+        "E5",
+        "E12"
+      ]
+    },
+    "change": {
+      "text": "기존에 수동으로 구축했던 복잡한 평가 스크립트를 자동화된 도구로 전환하여 유지보수 부담을 줄일 수 있을 것으로 보입니다.",
+      "evidence": [
+        "E0",
+        "E6"
+      ]
+    },
+    "checks": [
+      {
+        "text": "사용자는 AWS Lambda 함수, IAM 역할, AWS CloudFormation 스택 생성 및 Amazon Bedrock 모델 추론 호출 권한이 포함된 AWS 자격 증명이 필요합니다.",
+        "evidence": [
+          "E7"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 내 서비스 제공 여부와 구체적인 가격 정책은 공개되지 않았습니다."
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "2026년 12월 22일 발표된 내용을 바탕으로 작성했습니다."
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": []
+  },
+  "draftQa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [],
+    "stats": {
+      "bodyChars": 802,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": "drafts/ef7d4dbb0272.md",
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
