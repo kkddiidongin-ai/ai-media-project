@@ -885,5 +885,36 @@
     "prio": 3,
     "editorialDepth": "STANDARD",
     "eventDate": "2026-12-22"
+  },
+  {
+    "c": "8426a1b67f6d",
+    "slug": "zuora-closes-agent-optimization-loop-turning-production",
+    "title": "Zuora, Amazon Bedrock AgentCore와 SageMaker AI로 에이전트 성능 최적화",
+    "summary": "Zuora가 프로덕션 데이터를 활용해 에이전트 최적화 루프를 구축하고, 인시던트 분류 에이전트 모델을 교체하여 P2 인시던트 재현율을 높였습니다.",
+    "cat": "AI_AGENT",
+    "topics": [
+      "amazon",
+      "ai-agent"
+    ],
+    "companies": [
+      "Zuora",
+      "Amazon"
+    ],
+    "products": [
+      "Claude Sonnet 4.5",
+      "Qwen3.6-27B",
+      "Amazon Bedrock AgentCore",
+      "Amazon SageMaker AI"
+    ],
+    "facts": [
+      "Zuora는 인시던트 분류 에이전트 모델을 기존 Claude Sonnet 4.5에서 Qwen3.6-27B로 교체했습니다.",
+      "Amazon Bedrock AgentCore의 최적화 기능을 활용하여 별도의 학습 과정 없이 프로덕션 트레이스 기반으로 시스템 프롬프트를 개선했습니다.",
+      "Amazon SageMaker AI의 다중 턴 강화학습을 통해 Qwen3.6-27B 모델을 미세 조정하였으며, 실환경에서 P2 인시던트 재현율을 45.3%에서 93.3%로 개선했습니다."
+    ],
+    "why": "실제 서비스에서 발생하는 프로덕션 데이터를 기반으로 에이전트 모델을 지속적으로 최적화하는 루프를 구축함으로써, 인시던트 처리와 같은 복잡한 작업의 정확도를 실질적으로 향상할 수 있음을 보여줍니다.",
+    "change": "에이전트 모델 운영을 고려하는 기업은 프로덕션 트레이스를 활용한 모델 미세 조정과 셰도우 에이전트 테스트 방식을 통해 성능 개선의 방향성을 수립할 수 있습니다.",
+    "prio": 3,
+    "editorialDepth": "STANDARD",
+    "eventDate": "2026-12-22"
   }
 ]
