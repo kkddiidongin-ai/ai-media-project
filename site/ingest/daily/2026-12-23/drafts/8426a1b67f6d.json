@@ -1,0 +1,220 @@
+{
+  "candidateId": "8426a1b67f6d",
+  "date": "2026-12-23",
+  "status": "draft_for_editor_review",
+  "title": "Zuora, Amazon Bedrock AgentCore와 SageMaker AI로 에이전트 성능 최적화",
+  "source": {
+    "name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+    "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+    "publishedAt": "2026-12-22T23:26:22.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "PASS",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 11,
+    "checkedAt": "2026-12-23T02:12:19.009Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live sh"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI | Artificial Intelligence"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Zuora powered this agent with Claude Sonnet 4.5 in production."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "With AgentCore optimization recommendations (a capability of Amazon Bedrock AgentCore), we improved the agent’s system prompt from traces in AgentCore observability, without any training."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Finally, we fine-tuned the Qwen3.6-27B model with multi-turn reinforcement learning (RL) in Amazon SageMaker AI , a service to build, train, and deploy machine learning models."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Figure 1: Workflow of Zuora’s CRE agent on AgentCore runtime"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "To test the Qwen3.6-27B model safely, Zuora deployed a shadow agent on AgentCore runtime that received each production request alongside the production agent."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "We measure P2 recall rate : the fraction of the Sonnet 4.5 production agent’s P2 incidents that the shadow agent flags as P2, P3, or P4."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Figure 2: Solution architecture feeding production traces into the mock environment, prompt optimization, and multi-turn RL training"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "When we replayed about 6,000 production sessions with Sonnet 4.5, the mock environment preserved about 85% of the production agent’s P2 incident patterns."
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Figure 3: Multi-turn RL training loop across SageMaker AI and AgentCore runtime"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Finally, we fine-tuned Qwen3.6-27B with SageMaker AI multi-turn RL, using the mock agent on AgentCore runtime."
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "Zuora, Amazon Bedrock AgentCore와 SageMaker AI로 에이전트 성능 최적화",
+    "summary": "Zuora가 프로덕션 데이터를 활용해 에이전트 최적화 루프를 구축하고, 인시던트 분류 에이전트 모델을 교체하여 P2 인시던트 재현율을 높였습니다.",
+    "category": "AI_AGENT",
+    "topics": [
+      "amazon",
+      "ai-agent"
+    ],
+    "companies": [
+      "Zuora",
+      "Amazon"
+    ],
+    "products": [
+      "Claude Sonnet 4.5",
+      "Qwen3.6-27B",
+      "Amazon Bedrock AgentCore",
+      "Amazon SageMaker AI"
+    ],
+    "facts": [
+      {
+        "text": "Zuora는 인시던트 분류 에이전트 모델을 기존 Claude Sonnet 4.5에서 Qwen3.6-27B로 교체했습니다.",
+        "evidence": [
+          "E0",
+          "E3"
+        ]
+      },
+      {
+        "text": "Amazon Bedrock AgentCore의 최적화 기능을 활용하여 별도의 학습 과정 없이 프로덕션 트레이스 기반으로 시스템 프롬프트를 개선했습니다.",
+        "evidence": [
+          "E4"
+        ]
+      },
+      {
+        "text": "Amazon SageMaker AI의 다중 턴 강화학습을 통해 Qwen3.6-27B 모델을 미세 조정하였으며, 실환경에서 P2 인시던트 재현율을 45.3%에서 93.3%로 개선했습니다.",
+        "evidence": [
+          "E0",
+          "E5",
+          "E12"
+        ]
+      }
+    ],
+    "why": {
+      "text": "실제 서비스에서 발생하는 프로덕션 데이터를 기반으로 에이전트 모델을 지속적으로 최적화하는 루프를 구축함으로써, 인시던트 처리와 같은 복잡한 작업의 정확도를 실질적으로 향상할 수 있음을 보여줍니다.",
+      "evidence": [
+        "E0",
+        "E9"
+      ]
+    },
+    "change": {
+      "text": "에이전트 모델 운영을 고려하는 기업은 프로덕션 트레이스를 활용한 모델 미세 조정과 셰도우 에이전트 테스트 방식을 통해 성능 개선의 방향성을 수립할 수 있습니다.",
+      "evidence": [
+        "E7",
+        "E12"
+      ]
+    },
+    "checks": [
+      {
+        "text": "이번 최적화 과정은 Amazon Bedrock AgentCore와 Amazon SageMaker AI의 특정 기술 기능을 사용하였으며, 실제 도입 여부와 환경 구성은 해당 서비스를 사용하는 조직의 설정에 따라 다를 수 있습니다.",
+        "evidence": [
+          "E0",
+          "E5",
+          "E6"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 서비스 제공 여부",
+      "비용 및 요금제",
+      "서비스 적용 범위와 상세 기술 사양"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "근거에 기반하여 2026년 12월 22일 발표된 내용을 정리했습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 666,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [],
+  "approvable": true,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2722,
+      "outputTokens": 784,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-23T02:12:23.360Z",
+    "evidenceHash": "b1e3be3192bd"
+  }
+}

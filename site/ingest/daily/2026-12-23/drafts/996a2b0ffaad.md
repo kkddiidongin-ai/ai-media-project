@@ -68,6 +68,6 @@ Daybreak Red 고객은 Amazon Bedrock을 포함한 채널을 통해 GPT-6.2 Cybe
 - `E12` (body) And when asked to take over from GPT‑6 Cyber, which had made little progress overnight, GPT‑6.2 Cyber identified an authentication bypass on an internet-facing firewall in roughly two hours.
 
 ### 생성 정보
-- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4
+- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4 · 이전 생성 재사용(추가 호출 없음)
 - 토큰 입력 2661 · 출력 678 · 예상 비용 $0.0000 · 생성 2026-12-22T17:34:46.900Z
 - 승인: 불가 (QA FAIL)
