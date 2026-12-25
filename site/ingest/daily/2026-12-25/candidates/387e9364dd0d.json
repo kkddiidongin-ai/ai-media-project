@@ -1,0 +1,222 @@
+{
+  "id": "387e9364dd0d",
+  "date": "2026-12-25",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+  "depth": null,
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 11,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Amazon",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "name": "AWS Machine Learning Blog",
+      "type": "official",
+      "publishedAt": "2026-12-24T01:38:04.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "387e9364dd0d",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+    "canonicalUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+    "excerpt": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+    "publishedAt": "2026-12-24T01:38:04.000Z",
+    "sourceId": "aws-ml",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "fetchedAt": "2026-12-25T02:26:31.239Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 16720,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore | Artificial Intelligence",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "In June 2026, we announced support for Amazon Bedrock Guardrails in AgentCore policy, a capability of Amazon Bedrock AgentCore and pre-announced support for third-party guardrail providers .",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "At AWS re:Invent 2026, we announced the general availability of third-party guardrails in policy in Amazon Bedrock AgentCore .",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "At launch, you can use five providers: Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "AgentCore policy invokes the configured Amazon Bedrock Guardrails and third-party provider checks and evaluates the results against your Cedar policies.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Figure 1: How third-party guardrails fit into AgentCore policy",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "AgentCore policy evaluates results from Amazon Bedrock Guardrails, third-party providers, and other policy conditions to make one consistent allow or deny decision, with centralized visibility into the outcome.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "If you are new to AgentCore policy, see AgentCore policy in the Amazon Bedrock AgentCore Developer Guide before beginning the walkthrough.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Check Point AI Guardrails integrates with Amazon Bedrock AgentCore as a third-party guardrail, detecting jailbreak attempts, indirect prompt injection in tool responses, sensitive data exposure, and harmful content.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "With the integration between Amazon Bedrock AgentCore and Netskope AI Guardrails , joint customers can deploy and manage dual-gate (deterministic and semantic) agentic AI governance across the decision-to-execution path.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Rubrik Agent Cloud integrates with Amazon Bedrock AgentCore by adding intent-aware signals to customers’ Amazon Bedrock AgentCore policies , helping security teams approve agents for production alongside the controls they already use.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-24T01:38:04.000Z",
+        "checkedAt": "2026-12-24T17:15:04.049Z"
+      }
+    ],
+    "pageDate": "2026-12-24T01:38:04.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "SECURITY_MENTION",
+      "API_PLATFORM"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 5,
+    "total": 5
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 SECURITY_MENTION·API_PLATFORM (우선순위 5)",
+    "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
