@@ -6,7 +6,7 @@
 
 | 수집 | 신규 | 후속 | 중복 | 불확실 | 발행 추천 | 보류 | 제외 | 원고 |
 |---|---|---|---|---|---|---|---|---|
-| 546 | 599 | 0 | 2 | 5 | 1 | 363 | 242 | 1 |
+| 548 | 601 | 0 | 2 | 5 | 1 | 364 | 243 | 1 |
 
 > 자동으로 발행하지 않습니다. 아래 추천은 사람이 `npm run daily:approve -- <날짜> <id>`로 승인해야 기사 데이터에 들어갑니다. 뉴스레터도 만들거나 보내지 않습니다.
 
@@ -32,7 +32,7 @@
 
 ### ⚠️ 네이버 D2, 2026년 AI 에이전트 도입 및 개발 현장 사례 결산
 - 후보 `49eb4f4f79ab` · 원문 [NAVER D2](https://d2.naver.com/news/8635019) · 발표 2026-12-24 · 유형 SHORT (근거 기준 최대 SHORT) · 본문 576자
-- 생성: gemini · gemini-3.1-flash-lite · 토큰 3049/764 · $0.0000
+- 생성: gemini · gemini-3.1-flash-lite · 이전 초안 재사용(추가 호출 없음) · 토큰 3049/764 · $0.0000
 - 수정 필요 사항: 
   - [STRUCTURE/REVIEW] 본문 576자 — SHORT 기준 약 150~350자 (정보 밀도 확인)
 
@@ -59,7 +59,7 @@ AI 에이전트를 활용한 운영 효율화와 비개발자의 개발 환경 �
 
 </details>
 
-## 보류 (363)
+## 보류 (364)
 
 - **Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027** (Samsung Newsroom, 2026-12-22) — 근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
 - **[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television** (Samsung Newsroom, 2026-12-23) — 근거 부족 (원문 TIMEOUT, 확인 사실 0개) — 발행하지 않음 · 확인 필요: 원문을 읽지 못함, 근거 부족
@@ -76,6 +76,15 @@ AI 에이전트를 활용한 운영 효율화와 비개발자의 개발 환경 �
 - Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI (AWS Machine Learning Blog, 2026-12-22) — 2026-12-23 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore (AWS Machine Learning Blog, 2026-12-22) — 2026-12-23 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
 - Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J (Samsung Newsroom, 2026-12-22) — 2026-12-22 DAILY에서 이미 추천함 — 그날 승인 대기열 확인
+- EU AI 과학자문단 "AI의 재귀적 자기개선 막을 국제 협약 필요" (AI타임스, 2026-12-25) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·PARTNERSHIP·MODEL_MENTION)
+- 코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리 (AI타임스, 2026-12-25) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
+- 미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상 (AI타임스, 2026-12-25) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 ACQ_INVEST·REGULATION)
+- 오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지 (AI타임스, 2026-12-25) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
+- 오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁 (AI타임스, 2026-12-25) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
+- 달리는 열차에서 AI로 철도시설물 이상 탐지…투아이시스, 약 490억원 계약·수주 (AI타임스, 2026-12-25) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
+- 오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지 (AI타임스, 2026-12-25) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY·INFRA)
+- 메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유 (AI타임스, 2026-12-25) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·MODEL_MENTION)
+- 트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행 (AI타임스, 2026-12-25) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)
 - GPT-에이다, '편집 가능' 애니메이션·게임 공개..."제작 방식 바뀔 것" (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
 - 엔비디아, 휴머노이드 이동·조작 통합...GPT·스카이다이브로 제어 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)
 - 오픈AI '닷츠', 이제 회의도 듣는다...후속 업무 알아서 준비 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)
@@ -84,20 +93,11 @@ AI 에이전트를 활용한 운영 효율화와 비개발자의 개발 환경 �
 - 오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 CONSUMER·MODEL_MENTION)
 - 앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)
 - 클라우드플레어 "AI 해킹 급증에 12월 사고 대응 요청 3000% 증가" (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)
-- 테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY_MENTION·PRODUCT_LAUNCH)
-- [기고] AI시대, 5극 3특 체제가 성공하기 위한 조건 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
-- 셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY_MENTION·SECURITY)
-- Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세 (AI타임스, 2026-12-24) — 중복 불확실: 기존 기사와 같은 제품(GLM-5.4) — 같은 사안인지 사람이 판단
-- “공공데이터, 이제 AI 에이전트 위한 개방체계로 전환돼야"…NIA, 내년 1분기 가이드라인 개정안 발표 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
-- 중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·REGULATION)
-- 미중 무역 휴전 6개월 연장...AI 칩 수출 규제 법안이 첫 시험대 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)
-- 첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)
-- 알트먼 "오픈AI, AI 능력 개선 속도 상당히 늦춰"...미 정부 개입 재차 촉구 (AI타임스, 2026-12-24) — 언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·MODEL_MENTION)
-- … 외 331건 (run.json)
+- … 외 332건 (run.json)
 
-## 제외 (242)
+## 제외 (243)
 
-- 가치 낮음 242건: A Sonnet for Another Machine · Opening an OpenAI Office in Canada · What if your data analytics agent can learn in bet · Seattle’s inaugural AWS Quick User Group: smarter  · Centralize your dashboards in AWS Quick with agent · From keywords to intent: How Nice One built AI-pow · Build a self-correcting Text-to-SQL agent with sem · Author Dogwood policies in your coding agent for A …
+- 가치 낮음 243건: A Sonnet for Another Machine · Opening an OpenAI Office in Canada · What if your data analytics agent can learn in bet · Seattle’s inaugural AWS Quick User Group: smarter  · Centralize your dashboards in AWS Quick with agent · From keywords to intent: How Nice One built AI-pow · Build a self-correcting Text-to-SQL agent with sem · Author Dogwood policies in your coding agent for A …
 
 ## 소스 상태 (정상 19, 그중 기간 안 새 글 0건 7 · 경고 8 · 저하 4 · 실패 0 · 비활성 9)
 
@@ -111,7 +111,7 @@ AI 에이전트를 활용한 운영 효율화와 비개발자의 개발 환경 �
 | NVIDIA Blog | **WARNING** | 200 | 18/18 | 0 | 5 | 2026-12-25 | 기간 안 새 글 0건 5회 연속 (마지막 수집 2026-12-20) |
 | GitHub Blog | **WARNING** | 200 ↪ | 10/10 | 1 | 0 | 2026-12-25 | 리다이렉트 → https://blog.github.com/feed/ |
 | xAI API Release Notes (docs.x.ai) | **WARNING** | 200 ↪ | 61/61 | 0 | 8 | 2026-12-25 | 리다이렉트 → https://docs.grok.com/developers/release-notes · 기간 안 새 글 0건 8회 연속 (마지막 수집 2026-12-17) |
-| GitHub Changelog | **WARNING** | 200 ↪ | 10/10 | 0 | 1 | 2026-12-25 | 리다이렉트 → https://blog.github.com/changelog/feed/ |
+| GitHub Changelog | **WARNING** | 200 ↪ | 10/10 | 1 | 0 | 2026-12-25 | 리다이렉트 → https://blog.github.com/changelog/feed/ |
 | Microsoft Research Blog | **WARNING** | 200 | 10/10 | 0 | 8 | 2026-12-25 | 기간 안 새 글 0건 8회 연속 (마지막 수집 2026-12-17) |
 | AWS News Blog | **WARNING** | 200 | 20/20 | 0 | 8 | 2026-12-25 | 기간 안 새 글 0건 8회 연속 (마지막 수집 2026-12-17) |
 | Kakao Tech | **WARNING** | 200 ↪ | 10/10 | 0 | 5 | 2026-12-25 | 리다이렉트 → https://tech.kakao.com/feed · 기간 안 새 글 0건 5회 연속 (마지막 수집 2026-12-19) |
@@ -120,7 +120,7 @@ AI 에이전트를 활용한 운영 효율화와 비개발자의 개발 환경 �
 
 ## 처리 대기열 · 수집 범위
 
-- 진행 상태: **미완료** · 이번 실행 근거 확인 13건 · 원고 작성 1건
+- 진행 상태: **미완료** · 이번 실행 근거 확인 3건 · 원고 작성 0건
 - 지난 실행에서 넘어온 일: 근거 확인 60건 · 원고 작성 0건
 - 남은 일 (다음 실행으로 이월): 근거 확인 대기 **60**건 · 원고 작성 대기 **0**건 · 아직 열지 못한 글 주소 0개 · 재시도할 소스 0곳
 - 수집 범위가 기간 전체를 덮지 못한 소스 4곳 (놓쳤을 수 있음):
@@ -134,7 +134,6 @@ AI 에이전트를 활용한 운영 효율화와 비개발자의 개발 환경 �
 **메타데이터 상위 10** (원문을 열기 전 점수 · 유형 · 사건 신호 → 결과)
 - 14 · 소식 · MODEL·PRODUCT_LAUNCH·KOREA — Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led … → **HOLD**
 - 12 · 소식 · PRODUCT_LAUNCH·KOREA — Samsung To Unveil New Bespoke AI Appliances Designed To Mak… → **HOLD**
-- 12 · 소식 · PRODUCT_LAUNCH·PRICING·INFRA — SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입…서울 신사옥 건립 추진 → **HOLD**
 - 11 · 소식 · API_PLATFORM·PRODUCT_LAUNCH·PRICING — 구글 "제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가" → **HOLD**
 - 11 · 소식 · PRODUCT_LAUNCH·REGULATION·INFRA — 달걀 수거부터 화재진압까지…국산 AI 반도체 활용 로봇 실증 성과 공개 → **HOLD**
 - 11 · 소식 · MODEL·PRICING·MODEL_MENTION — Farsight: A Database-Native Framework for LLM-Backed Query … → **HOLD**
@@ -142,6 +141,7 @@ AI 에이전트를 활용한 운영 효율화와 비개발자의 개발 환경 �
 - 11 · 소식 · MODEL·MODEL_MENTION·PRICING — TAS-Prune: Improving the Chain-of-Thought Compressibility o… → **HOLD**
 - 10 · 소식 · PRODUCT_LAUNCH·PRICING — 문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세 → **HOLD**
 - 10 · 소식 · MODEL·ACQ_INVEST·MODEL_MENTION — When Should LLM Reasoning Consult Another Model? Uncertaint… → **HOLD**
+- 10 · 소식 · MODEL·AVAILABILITY — Assessing the operational reliability of a geospatial found… → **HOLD**
 
 **근거 확인 명단 13건** (원문 요청 상한 40, 최종 추천 상한 0)
 - Samsung To Unveil New Bespoke AI Appliances Designed To Mak… — 원문 TIMEOUT · 확인 사실 0 · INSUFFICIENT · 깊이 - → **HOLD**
@@ -161,18 +161,18 @@ AI 에이전트를 활용한 운영 효율화와 비개발자의 개발 환경 �
 **상한·다양성으로 빠진 후보 0건**
 - 없음
 
-**글 유형 감점 43건**: From keywords to intent: How Nice One b… (고객 사례, EXCLUDE) · Build a self-correcting Text-to-SQL age… (사용법, EXCLUDE) · Author Dogwood policies in your coding … (사용법, EXCLUDE) · Build agentic workflows for in-house le… (사용법, EXCLUDE) · Darwin-27B: A Model with Domain-Specifi… (논문, HOLD) · AdaMem: Adaptive Memory Selection and O… (논문, HOLD) · Trace Bilevel Skills: Learning Reusable… (논문, HOLD) · Coordinating Domain-Specialized LLM Age… (논문, EXCLUDE) · Fuzzy matrix analysis in Gaussian PDMF … (논문, EXCLUDE) · Multimodal Context Understanding for Sa… (논문, EXCLUDE) · Adaptive Test Selection and Refinement … (논문, EXCLUDE) · Cross-provider Refusal of AI Agents: Le… (의견·전망, EXCLUDE) …
+**글 유형 감점 44건**: From keywords to intent: How Nice One b… (고객 사례, EXCLUDE) · Build a self-correcting Text-to-SQL age… (사용법, EXCLUDE) · Author Dogwood policies in your coding … (사용법, EXCLUDE) · Build agentic workflows for in-house le… (사용법, EXCLUDE) · Automations cron trigger and more in Co… (사용법, EXCLUDE) · Darwin-27B: A Model with Domain-Specifi… (논문, HOLD) · AdaMem: Adaptive Memory Selection and O… (논문, HOLD) · Trace Bilevel Skills: Learning Reusable… (논문, HOLD) · Coordinating Domain-Specialized LLM Age… (논문, EXCLUDE) · Fuzzy matrix analysis in Gaussian PDMF … (논문, EXCLUDE) · Multimodal Context Understanding for Sa… (논문, EXCLUDE) · Adaptive Test Selection and Refinement … (논문, EXCLUDE) …
 
 **DEEP 판단**
 - 해당 없음
 
-**보류 이유 (363건)**: 언론 보도 287 · N-N-N DAILY에서 이미 추천함 63 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 9 · 근거 부족 3 · 중복 불확실: 기존 기사와 같은 제품 1
+**보류 이유 (364건)**: 언론 보도 288 · N-N-N DAILY에서 이미 추천함 63 · 근거는 있으나 우선순위 N < 발행 추천 기준 N 9 · 근거 부족 3 · 중복 불확실: 기존 기사와 같은 제품 1
 
 ## 비용
 
-원고 생성 gemini (gemini-3.1-flash-lite) · 호출 1/12 · 입력 3049 · 출력 764 토큰 · 예상 비용 $0.0000 / 상한 $0.5
+원고 생성 gemini (gemini-3.1-flash-lite) · 호출 0/12 · 입력 0 · 출력 0 토큰 · 예상 비용 $0.0000 / 상한 $0.5
 
-<sub>실행 2026-12-24T17:12:59.211Z → 2026-12-24T17:15:10.304Z · 상세: run.json, candidates/*.json</sub>
+<sub>실행 2026-12-25T02:26:31.238Z → 2026-12-25T02:28:33.789Z · 상세: run.json, candidates/*.json</sub>
 
 ## 편집 승인 대기 원고
 
