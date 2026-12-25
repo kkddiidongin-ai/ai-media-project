@@ -1,0 +1,406 @@
+{
+  "id": "bcd6e1aa500e",
+  "date": "2026-12-17",
+  "proposedSlug": "mcp-apps-github-copilot-app",
+  "title": "GitHub Copilot, 대화형 MCP 앱 퍼블릭 프리뷰 지원",
+  "sourceTitle": "MCP Apps in the GitHub Copilot app",
+  "depth": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 11,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": true,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": false,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "contextNeed",
+      "evidenceQuality",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "GitHub",
+  "alsoAt": [],
+  "category": "AI_CODING",
+  "summary": "GitHub Copilot 앱에서 대화형 Model Context Protocol(MCP) 앱을 직접 사용하거나 사이드 패널에서 확인할 수 있게 되었습니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "GitHub Copilot 앱에서 대화형 MCP 앱을 사용할 수 있는 퍼블릭 프리뷰가 시작되었습니다.",
+        "evidence": [
+          "E0",
+          "E3"
+        ]
+      },
+      {
+        "text": "연결된 서버에서 제공하는 MCP 앱을 통해 차트 탐색, 대시보드 검토, 양식 작성 등을 대화창 안에서 직접 수행할 수 있습니다.",
+        "evidence": [
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "text": "대화 흐름을 유지하기 위해 지원되는 뷰를 세션 사이드 패널에서 열어 상시 확인할 수 있습니다.",
+        "evidence": [
+          "E5"
+        ]
+      },
+      {
+        "text": "Datadog MCP 서버를 통한 지연 시간 차트 탐색이나 Excalidraw MCP 서버를 통한 아키텍처 다이어그램 확인 등이 가능합니다.",
+        "evidence": [
+          "E6"
+        ]
+      }
+    ],
+    "why": {
+      "text": "사용자가 외부 도구의 인터페이스를 대화창 내에서 직접 제어함으로써, 컨텍스트 전환 없이 더 효율적으로 데이터를 시각화하거나 작업 정보를 처리할 수 있게 됩니다.",
+      "evidence": [
+        "E4",
+        "E5",
+        "E6"
+      ]
+    },
+    "change": {
+      "text": "사용자는 도구를 사용하기 위해 별도의 애플리케이션으로 이동할 필요 없이, GitHub Copilot 대화 세션 내에서 시각적 정보와 상호작용할 수 있습니다.",
+      "evidence": [
+        "E5",
+        "E6"
+      ]
+    }
+  },
+  "topics": [
+    "copilot",
+    "ai-coding",
+    "ai-agent"
+  ],
+  "companies": [
+    "GitHub"
+  ],
+  "products": [
+    "GitHub Copilot",
+    "Datadog MCP server",
+    "Excalidraw MCP server"
+  ],
+  "sources": [
+    {
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "name": "GitHub Changelog",
+      "type": "official",
+      "publishedAt": "2026-12-16T16:50:08.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "bcd6e1aa500e",
+    "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+    "canonicalUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+    "title": "MCP Apps in the GitHub Copilot app",
+    "excerpt": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
+    "publishedAt": "2026-12-16T16:50:08.000Z",
+    "sourceId": "github-changelog",
+    "sourceName": "GitHub Changelog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss-paged",
+    "discoveredVia": "https://github.blog/changelog/feed/",
+    "fetchedAt": "2026-12-17T02:15:54.305Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 1285,
+    "grade": "LIMITED",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "MCP Apps in the GitHub Copilot app - GitHub Changelog • • • • • • • • • • • • • Back to changelog",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Release December 16, 2026 • 1 minute read",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "When a tool from a connected server returns an MCP App, you might use it to explore a chart, inspect a dashboard, or fill out a form.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "You can interact with the app directly in the conversation or open supported views in the session's side panel to keep them visible while you continue chatting.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "For example, connect the Datadog MCP server to explore an interactive latency chart, or the Excalidraw MCP server to open an interactive architecture diagram without leaving the conversation.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "To try the preview, connect an MCP server that offers an MCP App.",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "GitHub Copilot models deprecated on December 14, 2026",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "GitHub Copilot now supports computer use in cloud sessions",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Copilot Automations: easier sharing and new tools",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog",
+        "publishedAt": "2026-12-16T16:50:08.000Z",
+        "checkedAt": "2026-12-16T19:56:10.529Z"
+      }
+    ],
+    "pageDate": "2026-12-16T16:50:08.000Z"
+  },
+  "score": {
+    "importance": 2,
+    "practicalImpact": 2,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "PRODUCT_LAUNCH",
+      "PREVIEW",
+      "CONSUMER"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 8,
+    "total": 8
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 PRODUCT_LAUNCH·PREVIEW·CONSUMER (우선순위 8)",
+    "근거 확인 통과 (확인 사실 11개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2519,
+      "outputTokens": 629,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-16T19:58:51.557Z",
+    "evidenceHash": "5e8013c8822f",
+    "reused": true
+  },
+  "draft": {
+    "title": "GitHub Copilot, 대화형 MCP 앱 퍼블릭 프리뷰 지원",
+    "summary": "GitHub Copilot 앱에서 대화형 Model Context Protocol(MCP) 앱을 직접 사용하거나 사이드 패널에서 확인할 수 있게 되었습니다.",
+    "category": "AI_CODING",
+    "topics": [
+      "copilot",
+      "ai-coding",
+      "ai-agent"
+    ],
+    "companies": [
+      "GitHub"
+    ],
+    "products": [
+      "GitHub Copilot",
+      "Datadog MCP server",
+      "Excalidraw MCP server"
+    ],
+    "facts": [
+      {
+        "text": "GitHub Copilot 앱에서 대화형 MCP 앱을 사용할 수 있는 퍼블릭 프리뷰가 시작되었습니다.",
+        "evidence": [
+          "E0",
+          "E3"
+        ]
+      },
+      {
+        "text": "연결된 서버에서 제공하는 MCP 앱을 통해 차트 탐색, 대시보드 검토, 양식 작성 등을 대화창 안에서 직접 수행할 수 있습니다.",
+        "evidence": [
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "text": "대화 흐름을 유지하기 위해 지원되는 뷰를 세션 사이드 패널에서 열어 상시 확인할 수 있습니다.",
+        "evidence": [
+          "E5"
+        ]
+      },
+      {
+        "text": "Datadog MCP 서버를 통한 지연 시간 차트 탐색이나 Excalidraw MCP 서버를 통한 아키텍처 다이어그램 확인 등이 가능합니다.",
+        "evidence": [
+          "E6"
+        ]
+      }
+    ],
+    "why": {
+      "text": "사용자가 외부 도구의 인터페이스를 대화창 내에서 직접 제어함으로써, 컨텍스트 전환 없이 더 효율적으로 데이터를 시각화하거나 작업 정보를 처리할 수 있게 됩니다.",
+      "evidence": [
+        "E4",
+        "E5",
+        "E6"
+      ]
+    },
+    "change": {
+      "text": "사용자는 도구를 사용하기 위해 별도의 애플리케이션으로 이동할 필요 없이, GitHub Copilot 대화 세션 내에서 시각적 정보와 상호작용할 수 있습니다.",
+      "evidence": [
+        "E5",
+        "E6"
+      ]
+    },
+    "checks": [
+      {
+        "text": "이 기능을 사용하려면 사용자가 MCP 앱을 제공하는 MCP 서버를 직접 연결해야 합니다.",
+        "evidence": [
+          "E7"
+        ]
+      }
+    ],
+    "unknowns": [
+      "모든 국가 및 언어에 대한 출시 여부",
+      "개인 또는 기업용 요금제에 따른 기능 제한 여부"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "2026년 12월 16일 발표 기준이며, 프리뷰 단계의 기능입니다."
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": []
+  },
+  "draftQa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [],
+    "stats": {
+      "bodyChars": 576,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": "drafts/bcd6e1aa500e.md",
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
