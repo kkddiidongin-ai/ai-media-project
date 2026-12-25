@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-13T09:38:02.424Z",
+  "status": "draft_for_editor_review",
+  "source": "2026-12-13",
+  "drafts": [
+    {
+      "rank": 1,
+      "verdict": "REVIEW",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "decision-models-github-copilot",
+        "title": "GitHub Copilot, 의사 결정 모델 퍼블릭 프리뷰 공개",
+        "summary": "GitHub Copilot SDK와 모든 클라이언트에서 의사 결정 모델을 프로그래밍 방식으로 사용할 수 있게 되었습니다. 2026년 12월 12일부터 퍼블릭 프리뷰로 제공됩니다.",
+        "category": "AI_CODING",
+        "topics": [
+          "copilot",
+          "ai-coding",
+          "ai-work"
+        ],
+        "companies": [
+          "GitHub",
+          "Microsoft"
+        ],
+        "products": [
+          "GitHub Copilot",
+          "gpt-6-luna-decisions",
+          "microsoft-decision-1-1"
+        ],
+        "facts": [
+          "GitHub Copilot SDK와 모든 클라이언트에서 의사 결정 모델을 프로그래밍 방식으로 사용할 수 있는 퍼블릭 프리뷰가 시작되었습니다.",
+          "의사 결정 모델은 예·아니오, 객관식, 점수 매기기 질문에 대해 답변과 각 답변의 확률을 한 번에 도출할 수 있습니다.",
+          "Copilot SDK에서는 'decisions.ask'를 통해 최대 32개의 구조화된 질문을 할 수 있으며, 'models.list'로 사용 가능한 모델 목록을 확인할 수 있습니다.",
+          "모든 Copilot 클라이언트 및 워크플로우에서 '--decision' 옵션과 파이프된 표준 입력을 사용해 헤드리스 방식으로 모델을 호출할 수 있습니다."
+        ],
+        "whyItMatters": "개발자가 코딩 도구 내에서 의사 결정 과정을 자동화하고, 복잡한 질문에 대해 확률 기반의 구조화된 답변을 스크립트나 워크플로우에 통합할 수 있게 되었습니다.",
+        "whatChanges": "사용자는 기존의 텍스트 기반 대화를 넘어, 구조화된 데이터를 기반으로 하는 자동화된 의사 결정 로직을 코딩 워크플로우에 직접 도입할 수 있습니다.",
+        "priority": 3,
+        "secondarySources": [],
+        "editorialDepth": "standard",
+        "eventDate": "2026-12-12",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "GitHub Changelog",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+        "sourcePublishedAt": "2026-12-12T20:14:56.000Z",
+        "sourceTitle": "Decision models in GitHub Copilot",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "quote": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog . … You can now programmatically use decision models in public preview across the Copilot SDK and all clients."
+        },
+        {
+          "fact": 2,
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "quote": "Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass."
+        },
+        {
+          "fact": 3,
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "quote": "Copilot SDK: Use the decisions.ask RPC across any Copilot SDK to ask up to 32 structured questions over shared context in one request, and discover available decision models (including gpt-6-luna-decisions and microsoft-decision-1-1 ) with models.list ."
+        },
+        {
+          "fact": 4,
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "quote": "Any Copilot client or workflow: Invoke decision models headlessly through copilot -p using the --decision option (boolean or multiple-choice) with piped standard input as shared context, returning concise text or JSONL output for scripts, skills, and workflows."
+        },
+        {
+          "fact": "why",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "quote": "Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass. … Any Copilot client or workflow: Invoke decision models headlessly through copilot -p using the --decision option (boolean or multiple-choice) with piped standard input as shared context, returning concise text or JSONL output for scripts, skills, and workflows."
+        },
+        {
+          "fact": "change",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "quote": "Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass. … Any Copilot client or workflow: Invoke decision models headlessly through copilot -p using the --decision option (boolean or multiple-choice) with piped standard input as shared context, returning concise text or JSONL output for scripts, skills, and workflows."
+        }
+      ],
+      "unverified": [
+        "한국 내 정식 서비스 제공 여부",
+        "추후 요금제 변경 가능성"
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-13T02:00:26.303Z"
+      },
+      "draftQa": "PASS",
+      "reviewReasons": [
+        "원고 점검 FAIL: 편집 품질 FAIL: 요약·사실이 제목 반복 수준"
+      ]
+    }
+  ]
+}
