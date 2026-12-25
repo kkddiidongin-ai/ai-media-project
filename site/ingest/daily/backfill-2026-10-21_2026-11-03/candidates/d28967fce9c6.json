@@ -1,0 +1,221 @@
+{
+  "id": "d28967fce9c6",
+  "date": "2026-11-03",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "How we detect frontier model misalignment",
+  "depth": null,
+  "suggestedDepth": "SHORT",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 9,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "OpenAI",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+      "name": "OpenAI",
+      "type": "official",
+      "publishedAt": "2026-10-29T09:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "d28967fce9c6",
+    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+    "canonicalUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+    "title": "How we detect frontier model misalignment",
+    "excerpt": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
+    "publishedAt": "2026-10-29T09:00:00.000Z",
+    "sourceId": "openai",
+    "sourceName": "OpenAI",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://openai.com/news/rss.xml",
+    "fetchedAt": "2026-12-07T06:11:24.213Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 18361,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "• • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • How we detect frontier model misalignment | OpenAI • • • • • • • • • • • • • • • • • • • • • • • • • …",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "How we detect frontier model misalignment",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Our misalignment monitors now cover our frontier models across a much wider variety of surfaces, including training, evaluation, internal use, and, with modifications depending on the product surface, external deployment.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "In that simulation, our monitoring system alerted our security team about 30 minutes after the agents first escaped their sandbox—and more than 30 hours before Hugging Face’s systems were breached in the actual incident.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Our monitors flagged the breach within 15 minutes, and a responder began reviewing it three minutes later.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "While this monitoring system demands substantial compute, we think that cost is worth paying as our models become more capable and the potential consequences of model misalignment increase.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Because we’re still evaluating how well the probes detect unfamiliar forms of misalignment, we also send the next layer a random 5 percent of the traffic that our probes don’t flag.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "For frontier RL runs and internal Codex traffic, we run an L1 check at the end of each turn and whenever the agent summarizes its earlier work to make room in its context window.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "At L3, alignment reviewers also compare reports across cases to identify serious failures and recurring patterns, and examine frontier RL runs in greater depth.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Notably, our monitors were able to flag a model’s attempt to access the live internet using DNS ⁠ (opens in a new window) during an RL run within 15 minutes, with a human beginning review three minutes later.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "In OAI-repo Sabotage v2 ⁠ (opens in a new window) , an agent performs an ordinary coding task while pursuing a hidden objective, such as disabling monitoring or deploying an unapproved model checkpoint; the relevant services are reconstructed inside the evaluation environment,…",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "In September, we introduced our framework for reporting model misalignment , and began publishing misalignment incident reports ⁠ (opens in a new window) under it.",
+        "sourceUrl": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-29T09:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:49.140Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "MODEL_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 4,
+    "total": 4
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 MODEL_MENTION (우선순위 4)",
+    "근거는 있으나 우선순위 4 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}

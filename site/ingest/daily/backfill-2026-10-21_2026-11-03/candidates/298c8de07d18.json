@@ -1,0 +1,221 @@
+{
+  "id": "298c8de07d18",
+  "date": "2026-11-03",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+  "depth": null,
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 10,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "OpenAI",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+      "name": "OpenAI",
+      "type": "official",
+      "publishedAt": "2026-10-23T17:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "298c8de07d18",
+    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+    "canonicalUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+    "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+    "excerpt": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
+    "publishedAt": "2026-10-23T17:00:00.000Z",
+    "sourceId": "openai",
+    "sourceName": "OpenAI",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://openai.com/news/rss.xml",
+    "fetchedAt": "2026-12-07T06:11:24.213Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 22139,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "• • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II) | OpenAI…",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "It has to respond in milliseconds to over 1 billion users across 40 geographic regions.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "This two-part series explains how we developed Habitat from a simple client library and database into a globally distributed storage platform serving over 500 petabytes of data.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "In this post, Part II, we walk through how we scaled the underlying storage component: Azure Cosmos DB.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "1K RU/s during load testing → 1M RU/s at launch",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "By assigning the requests for these workloads a lower priority, they are throttled first, preventing throttling on higher priority, interactive requests that serve end users.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "However, there was a major downside: it scaled based on storage usage only and limited RU usage to 5K RU/s per physical partition.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "A new improved serverless mode Azure Cosmos DB team built for us allowed every physical partition to scale up to 10K RU/s and introduced RU-usage-based splits in addition to storage-usage-based splits allowed us to stop monitoring and scaling up containers manually.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "As the system stabilized in 2025 and OpenAI expanded globally, latency became the next constraint for users and product teams.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Some accounts replicate to all 40 Azure regions where we serve traffic; others replicate to at least one region per continent.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "In order to scale Habitat and conversation storage for the next billion users, we need to address the difficulty of replicating our data across our infrastructure, on an even larger scale.",
+        "sourceUrl": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "OpenAI",
+        "publishedAt": "2026-10-23T17:00:00.000Z",
+        "checkedAt": "2026-12-07T06:13:41.652Z"
+      }
+    ],
+    "pageDate": null
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "CONSUMER"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 5,
+    "total": 5
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 CONSUMER (우선순위 5)",
+    "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
