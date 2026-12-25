@@ -1,0 +1,216 @@
+{
+  "candidateId": "4474ad40f155",
+  "date": "2026-12-16",
+  "status": "draft_for_editor_review",
+  "title": "OpenAI, NGINX 취약점 실증 '동적 기이한 기계 프로그래밍' 공개",
+  "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "PASS",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 8,
+    "checkedAt": "2026-12-16T04:46:33.825Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "• • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • Dynamic Weird Machine Programming | OpenAI • • • • •"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents."
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "In our tests against an NGINX HTTP/2 vulnerability, GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "That question became concrete when Ikotas Labs ⁠ (opens in a new window) , a Japanese security research firm, shared an NGINX HTTP/2 vulnerability they discovered using Codex, along with a working remote code execution exploit and proposed fixes."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "As anyone who has tried to use their 100% reliable-in-the-lab exploit on a real-world busy server knows, the heap constantly changes as other clients make requests and objects are allocated and freed."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "The HTTP/2 bug gave the exploit a live memory reader, which it used to identify its own objects in the server’s heap and recover the details it needed from the running binary."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "In About Exploits Writing ⁠ (opens in a new window) , gera described this process in 2002 as “Turning bugs into primitives” and “Turning primitives into exploits.” The following year, jp’s work on heap exploitation ⁠ (opens in a new window) showed how a constrained write could…"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Rather than relying entirely on a set grooming plan and exploit logic, we let GPT‑6 Cyber decide what to inspect, interpret the results, and choose the next action."
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "We call this approach “ dynamic weird machine programming .”"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": ":nth-child(2),>[data-dotcom-chart-group]>:nth-child(2)]:[--dotcom-chart-edge-gutter:0px] [&_[data-dotcom-chart-logical-container][style*='width:_min-content']]:[--dotcom-chart-edge-gutter:0px] [--dotcom-chart-edge-gutter:var(--container-inline-gutter,0px)] md:[--dotcom-chart-e…"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "As we learn more about limiting the impact of dynamic weird machine programming, we plan to share guidance and may release open-source skills or test harnesses."
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "OpenAI, NGINX 취약점 실증 '동적 기이한 기계 프로그래밍' 공개",
+    "summary": "OpenAI가 GPT-6 Cyber 모델을 활용해 대상에 따라 페이로드를 실시간으로 변경하는 새로운 취약점 분석 기법을 발표했습니다.",
+    "category": "SECURITY",
+    "topics": [
+      "openai",
+      "ai-security",
+      "ai-research"
+    ],
+    "companies": [
+      "OpenAI",
+      "Ikotas Labs"
+    ],
+    "products": [
+      "GPT-6 Cyber",
+      "NGINX",
+      "Codex"
+    ],
+    "facts": [
+      {
+        "text": "OpenAI는 GPT-6 Cyber와 동적 기이한 기계 프로그래밍 기술을 활용해 NGINX HTTP/2 취약점을 평가했습니다.",
+        "evidence": [
+          "E0"
+        ]
+      },
+      {
+        "text": "기존의 고정된 익스플로잇 로직과 달리, GPT-6 Cyber가 직접 검사 대상과 해석 결과에 따라 다음 동작을 결정하는 방식으로 변경되었습니다.",
+        "evidence": [
+          "E9",
+          "E10"
+        ]
+      },
+      {
+        "text": "실험 결과, 기존 방식의 익스플로잇이 실패하는 조건에서도 GPT-6 Cyber는 매번 코드 실행에 성공했습니다.",
+        "evidence": [
+          "E3"
+        ]
+      }
+    ],
+    "why": {
+      "text": "기존 취약점 분석은 실시간으로 변화하는 서버 환경에 대응하기 어려웠으나, AI가 실시간으로 메모리 상태를 파악해 익스플로잇을 조정함으로써 분석의 신뢰성을 높일 수 있음을 시사합니다.",
+      "evidence": [
+        "E6",
+        "E7",
+        "E9"
+      ]
+    },
+    "change": {
+      "text": "공격자가 모든 설정 환경에 대응하는 단일 익스플로잇을 미리 생성할 필요 없이, 대상 환경에 맞춰 실시간으로 공격 기법을 최적화할 수 있게 되었습니다.",
+      "evidence": [
+        "E2",
+        "E4"
+      ]
+    },
+    "checks": [
+      {
+        "text": "현재 이 기술에 대한 영향력 제한 방안을 연구 중이며, 추후 관련 지침 제공이나 오픈소스 도구 배포 계획이 있습니다.",
+        "evidence": [
+          "E12"
+        ]
+      }
+    ],
+    "unknowns": [
+      "일반 사용자의 접근 권한 및 사용 가능 여부",
+      "서비스 제공 범위 및 구체적인 공개 일정"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "기술적 실증 사례 발표로, 일반적인 제품 출시나 업데이트와는 구분됩니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 541,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [],
+  "approvable": true,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2792,
+      "outputTokens": 690,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": true,
+    "generatedAt": "2026-12-16T04:47:51.702Z",
+    "evidenceHash": "6fbf0d5db599"
+  }
+}
