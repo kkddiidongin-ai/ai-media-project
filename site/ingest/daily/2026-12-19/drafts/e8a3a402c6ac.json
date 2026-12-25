@@ -1,0 +1,224 @@
+{
+  "candidateId": "e8a3a402c6ac",
+  "date": "2026-12-19",
+  "status": "draft_for_editor_review",
+  "title": "Amazon Bedrock에 Z.ai의 GLM 5.4 모델 추가",
+  "source": {
+    "name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+    "title": "Introducing GLM 5.4 on Amazon Bedrock",
+    "publishedAt": "2026-12-18T19:10:24.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "PASS",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 12,
+    "checkedAt": "2026-12-19T01:14:05.609Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding."
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Introducing GLM 5.4 on Amazon Bedrock | Artificial Intelligence"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock ."
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "In this post, we show you how to try out GLM 5.4 on the Amazon Bedrock console, invoke it through APIs from Python, and connect it to OpenCode for AI-assisted coding."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "GLM 5.4 also accepts image and video inputs, which GLM 5.3 did not support."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Get started with GLM 5.4 on Amazon Bedrock"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "On Amazon Bedrock, GLM 5.4 inference stays entirely within the AWS data boundary."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Figure 1: A conversation with GLM 5.4 on the Amazon Bedrock console playground"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "An AWS account with access to GLM 5.4 on Amazon Bedrock through one of the supported source AWS Regions."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "For additional tools to help prevent your AI agents themselves from taking unexpected or high-risk actions, explore Amazon Bedrock Guardrails , Policy in Amazon Bedrock AgentCore , and AWS Greenlight (currently in preview)."
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "With correct setup, OpenCode should successfully connect to GLM 5.4 on Amazon Bedrock and can tackle even complex coding tasks:"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "GLM 5.4 is available on Amazon Bedrock through Global and US inference profiles at launch."
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Try GLM 5.4 on the Amazon Bedrock console , call it from your application, or connect it to your coding agent."
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "Amazon Bedrock에 Z.ai의 GLM 5.4 모델 추가",
+    "summary": "Z.ai의 최신 모델 GLM 5.4가 Amazon Bedrock에 도입되었습니다. 이번 버전은 이미지와 비디오 입력 기능을 새롭게 지원합니다.",
+    "category": "MODEL_RELEASE",
+    "topics": [
+      "amazon",
+      "open-models"
+    ],
+    "companies": [
+      "Z.ai",
+      "Amazon"
+    ],
+    "products": [
+      "GLM 5.4",
+      "Amazon Bedrock",
+      "OpenCode",
+      "Amazon Bedrock Guardrails",
+      "Policy in Amazon Bedrock AgentCore",
+      "AWS Greenlight"
+    ],
+    "facts": [
+      {
+        "text": "Z.ai의 최신 플래그십 모델인 GLM 5.4를 Amazon Bedrock에서 사용할 수 있게 되었습니다.",
+        "evidence": [
+          "E0",
+          "E2"
+        ]
+      },
+      {
+        "text": "GLM 5.4는 이미지와 비디오 입력을 지원하며, 이는 이전 모델인 GLM 5.3에서는 지원하지 않았던 기능입니다.",
+        "evidence": [
+          "E4"
+        ]
+      },
+      {
+        "text": "Amazon Bedrock에서 GLM 5.4 추론 시 데이터는 AWS 데이터 경계 내에 유지됩니다.",
+        "evidence": [
+          "E6"
+        ]
+      },
+      {
+        "text": "GLM 5.4는 출시 시점부터 Global 및 US 추론 프로필을 통해 이용할 수 있습니다.",
+        "evidence": [
+          "E11"
+        ]
+      }
+    ],
+    "why": {
+      "text": "사용자는 Amazon Bedrock 콘솔, Python API, OpenCode 연결을 통해 모델을 활용할 수 있으며, 기존 AWS 데이터 보안 체계 내에서 멀티모달 추론이 가능해졌습니다.",
+      "evidence": [
+        "E3",
+        "E6",
+        "E10"
+      ]
+    },
+    "change": {
+      "text": "이전 모델인 GLM 5.3을 사용하던 이용자는 GLM 5.4로 전환하여 이미지와 비디오 처리 기능을 추가로 활용할 수 있게 되었습니다.",
+      "evidence": [
+        "E4"
+      ]
+    },
+    "checks": [
+      {
+        "text": "GLM 5.4 사용을 위해서는 지원되는 AWS 리전의 Amazon Bedrock에 접근 가능한 AWS 계정이 필요합니다.",
+        "evidence": [
+          "E8"
+        ]
+      }
+    ],
+    "unknowns": [
+      "GLM 5.4의 구체적인 이용 가격",
+      "한국 내 서비스 제공 여부",
+      "AWS Greenlight의 정식 출시 일정"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "2026-12-18 발표 내용을 바탕으로 작성했습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 562,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [],
+  "approvable": true,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2602,
+      "outputTokens": 640,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-19T01:14:45.900Z",
+    "evidenceHash": "090c4f9c227a"
+  }
+}

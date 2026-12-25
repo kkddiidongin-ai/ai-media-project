@@ -1,0 +1,406 @@
+{
+  "id": "d956c71f85e9",
+  "date": "2026-12-19",
+  "proposedSlug": "run-any-inference-engine-own-container-more",
+  "title": "NVIDIA Dynamo 1.8.0, 사이드카 배포 옵션 추가",
+  "sourceTitle": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+  "depth": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 10,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": true,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": true
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact"
+    ]
+  },
+  "company": "NVIDIA",
+  "alsoAt": [],
+  "category": "CHIPS_INFRA",
+  "summary": "NVIDIA Dynamo 1.8.0이 추론 엔진을 독립된 컨테이너에서 수정 없이 실행할 수 있는 사이드카 배포 옵션을 새롭게 도입했습니다.",
+  "body": {
+    "facts": [
+      {
+        "text": "NVIDIA Dynamo 1.8.0은 기존의 인프로세스(in-process) 백엔드 외에 쿠버네티스 파드에서 추론 엔진과 함께 실행되는 사이드카 배포 옵션을 추가했습니다.",
+        "evidence": [
+          "E3",
+          "E5"
+        ]
+      },
+      {
+        "text": "이 방식을 사용하면 추론 엔진을 별도의 컨테이너에서 수정 없이 그대로 실행할 수 있으며, 기존의 엔진 실행 및 서비스 워크플로우를 유지하면서 Dynamo 사이드카를 추가할 수 있습니다.",
+        "evidence": [
+          "E6",
+          "E9"
+        ]
+      },
+      {
+        "text": "NVIDIA GB200 NVL72 환경에서 수행한 AgentX 벤치마크 결과, 사이드카 배포 방식이 인프로세스 방식 대비 높은 동시성에서 20% 더 많은 토큰을 처리했습니다.",
+        "evidence": [
+          "E7"
+        ]
+      },
+      {
+        "text": "Dynamo 워커와 추론 엔진의 로그 및 상태 확인 기능이 분리되어 오류 발생 시 책임 컴포넌트를 파악하고 디버깅하는 과정을 개선했습니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "why": {
+      "text": "기존 워크플로우 변경 없이 Dynamo를 도입할 수 있게 되어, 운영자는 추론 엔진과 Dynamo를 독립적으로 관리하고 문제가 발생한 지점을 명확히 분리해 디버깅 효율을 높일 수 있습니다.",
+      "evidence": [
+        "E9",
+        "E10"
+      ]
+    },
+    "change": {
+      "text": "시스템 처리량이 향상됨에 따라 더 많은 토큰을 생성할 수 있으나, 실제 사용자에게 전달되는 성능 향상 폭은 사용 환경에 따라 다를 수 있습니다.",
+      "evidence": [
+        "E0",
+        "E7"
+      ]
+    }
+  },
+  "topics": [
+    "nvidia",
+    "ai-chip"
+  ],
+  "companies": [
+    "NVIDIA"
+  ],
+  "products": [
+    "NVIDIA Dynamo 1.8.0",
+    "vLLM",
+    "SGLang",
+    "NVIDIA TensorRT-LLM",
+    "NVIDIA GB200 NVL72",
+    "AgentX",
+    "Kubernetes"
+  ],
+  "sources": [
+    {
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "name": "NVIDIA Technical Blog",
+      "type": "official",
+      "publishedAt": "2026-12-18T17:00:00.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "d956c71f85e9",
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+    "canonicalUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "excerpt": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+    "publishedAt": "2026-12-18T17:00:00.000Z",
+    "sourceId": "nvidia-developer",
+    "sourceName": "NVIDIA Technical Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://developer.nvidia.com/blog/feed",
+    "fetchedAt": "2026-12-19T01:12:52.012Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 14211,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo | NVIDIA Technical Blog",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "NVIDIA Dynamo 1.8.0 introduces a sidecar deployment option that runs alongside unmodified inference engine containers in Kubernetes pods.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "NVIDIA Dynamo 1.8.0, available now, introduces Dynamo as a sidecar.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "It’s a new deployment option alongside the existing in-process backend, where the inference engine now runs unmodified in its own container.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "With a Dynamo sidecar, the inference engine runs unmodified in the main container.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "In an AgentX benchmark, the sidecar helped deliver 20% more tokens than the in-process Dynamo at high concurrencies on NVIDIA GB200 NVL72.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "As a result, Dynamo now depends on a published contract and the engine can run unmodified in its own container.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Teams can keep their existing engine launch and serving workflows and add the Dynamo sidecar, without adopting a Dynamo-specific engine entry point.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "Separate logs and health checks for the Dynamo worker and the inference engine help operators trace a failure to the component responsible and focus debugging on Dynamo or the underlying inference framework.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "The gRPC contract defines what Dynamo can ask an engine to do and what the engine returns. vLLM publishes its protocol through vllm-proto , SGLang uses sglang-api-types , and TensorRT-LLM exposes openengine , all available on crates.io.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "Streaming responses are processed across as many cores as are available, and both sides scale: Give the Dynamo components and the engine’s frontend more cores, and throughput rises with them.",
+        "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "source": "NVIDIA Technical Blog",
+        "publishedAt": "2026-12-18T17:00:00.000Z",
+        "checkedAt": "2026-12-19T01:14:39.395Z"
+      }
+    ],
+    "pageDate": "2026-12-18T17:00:00.000Z"
+  },
+  "score": {
+    "importance": 2,
+    "practicalImpact": 0,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "INFRA",
+      "MODEL_MENTION"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 6,
+    "total": 6
+  },
+  "decision": "PUBLISH",
+  "reasons": [
+    "사건 신호 INFRA·MODEL_MENTION (우선순위 6)",
+    "근거 확인 통과 (확인 사실 10개, SUFFICIENT_STANDARD)"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "status": "ok",
+    "usage": {
+      "inputTokens": 2607,
+      "outputTokens": 861,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "promptVersion": "draft-v4",
+    "at": "2026-12-19T01:17:06.488Z",
+    "evidenceHash": "8f22d2641ddd"
+  },
+  "draft": {
+    "title": "NVIDIA Dynamo 1.8.0, 사이드카 배포 옵션 추가",
+    "summary": "NVIDIA Dynamo 1.8.0이 추론 엔진을 독립된 컨테이너에서 수정 없이 실행할 수 있는 사이드카 배포 옵션을 새롭게 도입했습니다.",
+    "category": "CHIPS_INFRA",
+    "topics": [
+      "nvidia",
+      "ai-chip"
+    ],
+    "companies": [
+      "NVIDIA"
+    ],
+    "products": [
+      "NVIDIA Dynamo 1.8.0",
+      "vLLM",
+      "SGLang",
+      "NVIDIA TensorRT-LLM",
+      "NVIDIA GB200 NVL72",
+      "AgentX",
+      "Kubernetes"
+    ],
+    "facts": [
+      {
+        "text": "NVIDIA Dynamo 1.8.0은 기존의 인프로세스(in-process) 백엔드 외에 쿠버네티스 파드에서 추론 엔진과 함께 실행되는 사이드카 배포 옵션을 추가했습니다.",
+        "evidence": [
+          "E3",
+          "E5"
+        ]
+      },
+      {
+        "text": "이 방식을 사용하면 추론 엔진을 별도의 컨테이너에서 수정 없이 그대로 실행할 수 있으며, 기존의 엔진 실행 및 서비스 워크플로우를 유지하면서 Dynamo 사이드카를 추가할 수 있습니다.",
+        "evidence": [
+          "E6",
+          "E9"
+        ]
+      },
+      {
+        "text": "NVIDIA GB200 NVL72 환경에서 수행한 AgentX 벤치마크 결과, 사이드카 배포 방식이 인프로세스 방식 대비 높은 동시성에서 20% 더 많은 토큰을 처리했습니다.",
+        "evidence": [
+          "E7"
+        ]
+      },
+      {
+        "text": "Dynamo 워커와 추론 엔진의 로그 및 상태 확인 기능이 분리되어 오류 발생 시 책임 컴포넌트를 파악하고 디버깅하는 과정을 개선했습니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "why": {
+      "text": "기존 워크플로우 변경 없이 Dynamo를 도입할 수 있게 되어, 운영자는 추론 엔진과 Dynamo를 독립적으로 관리하고 문제가 발생한 지점을 명확히 분리해 디버깅 효율을 높일 수 있습니다.",
+      "evidence": [
+        "E9",
+        "E10"
+      ]
+    },
+    "change": {
+      "text": "시스템 처리량이 향상됨에 따라 더 많은 토큰을 생성할 수 있으나, 실제 사용자에게 전달되는 성능 향상 폭은 사용 환경에 따라 다를 수 있습니다.",
+      "evidence": [
+        "E0",
+        "E7"
+      ]
+    },
+    "checks": [
+      {
+        "text": "Dynamo는 gRPC 계약을 따르며, vLLM의 vllm-proto, SGLang의 sglang-api-types, TensorRT-LLM의 openengine 등을 통해 프로토콜을 게시하고 있습니다.",
+        "evidence": [
+          "E11"
+        ]
+      }
+    ],
+    "unknowns": [
+      "한국 내 기술 지원 및 제공 여부",
+      "구체적인 라이선스 비용 및 사용 요금제"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "근거에 나타난 20% 성능 향상 수치는 특정 벤치마크 조건(AgentX, GB200 NVL72) 내의 결과임을 명시했습니다."
+  },
+  "validation": {
+    "errors": [],
+    "needsReview": []
+  },
+  "draftQa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "fixes": [],
+    "stats": {
+      "bodyChars": 754,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "draftGate": {
+    "ok": true,
+    "reasons": []
+  },
+  "draftFile": "drafts/d956c71f85e9.md",
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
