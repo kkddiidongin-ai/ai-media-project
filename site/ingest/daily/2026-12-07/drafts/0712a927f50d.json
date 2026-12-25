@@ -1,0 +1,222 @@
+{
+  "candidateId": "0712a927f50d",
+  "date": "2026-12-07",
+  "status": "draft_for_editor_review",
+  "title": "NVIDIA, GPU 연산 효율성 측정 지표 ‘Tensor Flop Utilization’ 공개",
+  "source": {
+    "name": "NVIDIA Technical Blog",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "publishedAt": "2026-12-04T16:00:00.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "PASS",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 11,
+    "checkedAt": "2026-12-06T18:43:22.152Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at..."
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization | NVIDIA Technical Blog"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "Instant GPU Efficiency Visibility at Fleet Scale introduces Tensor Flop Utilization (TFU), a proxy for Model FLOPs Utilization (MFU) derived from GPU telemetry instead of workload-specific FLOPs formulas."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Collect Tensor Core activity and SM clock fields via DCGM Exporter, then compute TFU for your own workloads using the reference clocks in Table 2."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "This post introduces Tensor Flop Utilization (TFU), a proxy for MFU that comes from GPU telemetry instead of a FLOPs formula, so it can be collected across large fleets of NVIDIA GPUs."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "To address these problems, we introduce Tensor Flop Utilization (TFU) , a proxy for MFU that comes from GPU telemetry instead of a FLOPs formula."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "As Figure 1 shows, above, CUDA cores deliver far fewer FLOP/s than Tensor Cores, so we can assume a GPU reaches its peak FLOP/s at a given precision when its Tensor Cores are busy on every cycle and the SM clock is at its max reference clock, the clock behind the GPU’s publish…"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Max reference clock is the clock used for the GPU’s published peak Tensor Core FLOP/s (1,830 MHz on H100)."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Compute TFU for each sample: Tensor Core activity × SM clock ÷ reference clock, using the reference clock for the GPU model from Table 2, below (for a GPU that isn’t listed, use its max SM clock)."
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "To get started, read the full method and validation results in our paper, Instant GPU Efficiency Visibility at Fleet Scale (Note: the metric Tensor Flops Utilization (TFU) replaces the initial term Overall Flops Utilization (OFU) coined in the paper)."
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "He co-developed Tensor Flops Utilization and other methods for measuring GPU efficiency and idle waste, which are used across NVIDIA’s fleet of more than 100,000 GPUs."
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "He architected NVIDIA Recovery, which is integrated into NVIDIA Mission Control and DGX Cloud and used across NVIDIA’s fleet of more than 100,000 GPUs."
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "NVIDIA, GPU 연산 효율성 측정 지표 ‘Tensor Flop Utilization’ 공개",
+    "summary": "NVIDIA가 GPU 원격 측정 데이터를 활용해 대규모 환경에서 GPU 연산 효율을 측정할 수 있는 새로운 지표인 'Tensor Flop Utilization(TFU)'을 도입했습니다.",
+    "category": "CHIPS_INFRA",
+    "topics": [
+      "nvidia",
+      "ai-research"
+    ],
+    "companies": [
+      "NVIDIA"
+    ],
+    "products": [
+      "Tensor Flop Utilization",
+      "DCGM Exporter",
+      "NVIDIA Mission Control",
+      "DGX Cloud"
+    ],
+    "facts": [
+      {
+        "text": "NVIDIA는 기존의 작업별 FLOPs 공식 대신 GPU 원격 측정 데이터를 활용해 모델 FLOPs 활용도(MFU)를 추정하는 지표인 TFU(Tensor Flop Utilization)를 새롭게 도입했습니다.",
+        "evidence": [
+          "E3",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "text": "TFU는 DCGM Exporter를 통해 수집된 텐서 코어 활동 데이터와 SM 클록 정보를 활용하며, H100 GPU의 경우 1,830MHz의 최대 기준 클록을 적용하여 산출합니다.",
+        "evidence": [
+          "E4",
+          "E8",
+          "E9"
+        ]
+      },
+      {
+        "text": "해당 지표는 기존 논문에서 언급된 OFU(Overall Flops Utilization) 명칭을 대체하며, NVIDIA가 운영하는 10만 대 이상의 GPU 환경에서 효율성 측정 등에 사용됩니다.",
+        "evidence": [
+          "E10",
+          "E11"
+        ]
+      }
+    ],
+    "why": {
+      "text": "복잡한 작업별 FLOPs 수식을 매번 적용하지 않고도 GPU 원격 측정 데이터만으로 대규모 클러스터의 실제 효율성을 간편하게 추정할 수 있게 되었습니다.",
+      "evidence": [
+        "E3",
+        "E5"
+      ]
+    },
+    "change": {
+      "text": "대규모 GPU 인프라를 운영하는 기업 및 엔지니어는 시스템의 연산 효율을 정기적으로 모니터링하고 최적화하는 데 도움을 받을 수 있습니다.",
+      "evidence": [
+        "E5",
+        "E11"
+      ]
+    },
+    "checks": [
+      {
+        "text": "TFU 계산을 위해 DCGM Exporter를 설치하고, 사용하는 GPU 모델에 맞는 기준 클록 정보를 확보해야 합니다.",
+        "evidence": [
+          "E4",
+          "E9"
+        ]
+      }
+    ],
+    "unknowns": [
+      "본 지표의 기술적 적용이 일반 고객이나 특정 하드웨어 환경에서 어떤 방식으로 지원되는지 여부"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "기술적 상세 내용은 NVIDIA Technical Blog 게시물과 관련 논문을 통해 확인할 수 있습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "FAIL",
+    "checks": {
+      "FACT": {
+        "result": "FAIL",
+        "issues": [
+          "근거에 없는 수치 '10' — \"… 대체하며, NVIDIA가 운영하는 10만 대 이상의 GPU 환경에서 효율성 측…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[2])"
+        ]
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 662,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [
+    "[FACT/FAIL] 근거에 없는 수치 '10' — \"… 대체하며, NVIDIA가 운영하는 10만 대 이상의 GPU 환경에서 효율성 측…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[2])"
+  ],
+  "approvable": false,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2723,
+      "outputTokens": 657,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": true,
+    "generatedAt": "2026-12-06T18:43:26.766Z",
+    "evidenceHash": "27566a402151"
+  }
+}
