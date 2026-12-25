@@ -1,0 +1,215 @@
+{
+  "candidateId": "c5536f6e1237",
+  "date": "2026-12-06",
+  "status": "draft_for_editor_review",
+  "title": "NVIDIA, 한국 주요 오픈 모델 위한 다이나모 배포 레시피 공개",
+  "source": {
+    "name": "NVIDIA Blog",
+    "url": "https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models/",
+    "title": "NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production",
+    "publishedAt": "2026-11-09T05:00:00.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "LIMITED",
+    "sentences": 12,
+    "bodySentences": 11,
+    "distinctFacts": 10,
+    "checkedAt": "2026-12-06T07:53:37.842Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom, K-EXAONE 2.0 from LG AI Research, Solar Open 2 from Upstage and Motif-3 from Motif Technologies. As models grow beyond the capacity of a single GPU, they must be split across multiple GPU"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production | NVIDIA Blog"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom , K-EXAONE 2.0 from LG AI Research , Solar Open 2 from Upstage and Motif-3 from Motif Technologies ."
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "As models grow beyond the capacity of a single GPU, they must be split across multiple GPUs, requiring careful coordination of request routing and communication to maintain performance."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "NVIDIA Dynamo is an open source, distributed inference-serving framework built to deploy models in multi-node environments at data center scale."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "It handles this routing and communication to maximize inference performance."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "Optimized for NVIDIA B200 GPUs, these recipes take the guesswork out of deployment, delivering up to 2x performance out of the box."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "They help developers bring Korea’s open models into production faster and turn them into broadly accessible AI for All services."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "NVIDIA, 한국 주요 오픈 모델 위한 다이나모 배포 레시피 공개",
+    "summary": "NVIDIA가 한국의 주요 오픈 모델들을 위한 다이나모(Dynamo) 최적화 배포 레시피를 발표했습니다. 이 레시피는 NVIDIA B200 GPU 환경에서 모델 성능을 높이고 프로덕션 도입 속도를 향상하도록 돕습니다.",
+    "category": "CHIPS_INFRA",
+    "topics": [
+      "nvidia",
+      "open-models"
+    ],
+    "companies": [
+      "NVIDIA",
+      "SK Telecom",
+      "LG AI Research",
+      "Upstage",
+      "Motif Technologies"
+    ],
+    "products": [
+      "Dynamo",
+      "A.X K2",
+      "K-EXAONE 2.0",
+      "Solar Open 2",
+      "Motif-3",
+      "NVIDIA B200"
+    ],
+    "facts": [
+      {
+        "text": "NVIDIA가 SK텔레콤의 A.X K2, LG AI 연구원의 K-EXAONE 2.0, 업스테이지의 Solar Open 2, 모티프 테크놀로지의 Motif-3를 위한 다이나모 최적화 배포 레시피를 공개했습니다.",
+        "evidence": [
+          "E0",
+          "E2"
+        ]
+      },
+      {
+        "text": "다이나모는 멀티 노드 환경에서 모델을 배포하도록 설계된 오픈 소스 분산 추론 서빙 프레임워크입니다.",
+        "evidence": [
+          "E4"
+        ]
+      },
+      {
+        "text": "NVIDIA B200 GPU에 최적화된 해당 레시피는 추론 성능을 최대 2배까지 향상할 수 있다고 밝혔습니다.",
+        "evidence": [
+          "E6"
+        ]
+      }
+    ],
+    "why": {
+      "text": "모델 규모가 커지면서 단일 GPU 용량을 넘어서는 경우, 다중 GPU를 활용한 요청 라우팅과 통신 최적화가 중요해졌기 때문입니다.",
+      "evidence": [
+        "E0",
+        "E3",
+        "E5"
+      ]
+    },
+    "change": {
+      "text": "개발자들은 한국의 주요 오픈 모델을 프로덕션 환경에 더 빠르게 도입하고, 이를 폭넓은 접근이 가능한 AI 서비스로 전환하는 데 도움을 받을 수 있습니다.",
+      "evidence": [
+        "E7"
+      ]
+    },
+    "checks": [
+      {
+        "text": "해당 배포 레시피는 NVIDIA B200 GPU 환경에서 사용할 수 있도록 최적화되었습니다.",
+        "evidence": [
+          "E6"
+        ]
+      }
+    ],
+    "unknowns": [
+      "구체적인 서비스 제공 시점",
+      "이용 가능한 국가 및 지역 범위"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "발표일은 2026년 11월 9일입니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 567,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [],
+  "approvable": true,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v3",
+    "usage": {
+      "inputTokens": 2479,
+      "outputTokens": 661,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-06T07:54:50.470Z",
+    "evidenceHash": "202d0f49ceb8"
+  }
+}
