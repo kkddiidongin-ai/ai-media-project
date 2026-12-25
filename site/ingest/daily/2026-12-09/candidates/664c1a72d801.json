@@ -1,0 +1,221 @@
+{
+  "id": "664c1a72d801",
+  "date": "2026-12-09",
+  "proposedSlug": null,
+  "title": null,
+  "sourceTitle": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+  "depth": null,
+  "suggestedDepth": "STANDARD",
+  "depthAssessment": {
+    "sufficiency": "SUFFICIENT_STANDARD",
+    "distinctFacts": 11,
+    "deepChecks": {
+      "importance": false,
+      "novelty": true,
+      "userImpact": false,
+      "contextNeed": false,
+      "distinctFacts": true,
+      "evidenceQuality": true,
+      "standardWouldOmit": false
+    },
+    "deepMissing": [
+      "importance",
+      "userImpact",
+      "contextNeed",
+      "standardWouldOmit"
+    ]
+  },
+  "company": "Amazon",
+  "alsoAt": [],
+  "category": null,
+  "summary": null,
+  "body": null,
+  "topics": [],
+  "companies": [],
+  "products": [],
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "name": "AWS Machine Learning Blog",
+      "type": "official",
+      "publishedAt": "2026-12-07T17:08:31.000Z"
+    }
+  ],
+  "candidate": {
+    "id": "664c1a72d801",
+    "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+    "canonicalUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
+    "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+    "excerpt": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-",
+    "publishedAt": "2026-12-07T17:08:31.000Z",
+    "sourceId": "aws-ml",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceType": "official",
+    "tier": 1,
+    "fetchMode": "rss",
+    "discoveredVia": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "fetchedAt": "2026-12-09T06:39:28.651Z"
+  },
+  "evidence": {
+    "status": "OK",
+    "chars": 12488,
+    "grade": "PASS",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache | Artificial Intelligence",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "This post walks through a multi-tiered cache architecture built on Amazon Bedrock AgentCore, a platform to build, connect, and optimize agents at scale, with any framework or model and Amazon ElastiCache that alleviates that repeated work.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "In our internal tests, follow-up response times dropped from 3–12 seconds to under 1 millisecond, a targeted question used about one-ninth of the image payload, and sub-millisecond cache reads replaced a 5–6 second vision call, with cost per turn falling as the conversation we…",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "For enterprise users running 5–20 question sessions over the same document, four operations repeat on every single question:",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "File re-download — raw document fetched from Amazon Simple Storage Service (Amazon S3) on each turn.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "The agent runs on AgentCore runtime, a capability of Amazon Bedrock AgentCore.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "The agent caches each tier of extracted work in Amazon ElastiCache, using the document content hash as the key.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Figure 1: Multi-tiered cache architecture",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "An AWS account with appropriate IAM permissions to create and manage Amazon Bedrock, Amazon ElastiCache, Amazon S3, Amazon Elastic Container Registry (Amazon ECR), and VPC resources.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "A VPC with private subnets pinned to Availability Zones supported by AgentCore runtime, plus VPC endpoints: a gateway endpoint for Amazon S3, and interface endpoints for Amazon Bedrock, AgentCore, Amazon CloudWatch Logs, and Amazon ECR.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "The multi-tiered cache pattern we built on Amazon Bedrock AgentCore runtime and Amazon ElastiCache addresses the hard ceiling that limits conventional document agents.",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-07T17:08:31.000Z",
+        "checkedAt": "2026-12-08T21:57:21.003Z"
+      }
+    ],
+    "pageDate": "2026-12-07T17:08:31.000Z"
+  },
+  "score": {
+    "importance": 1,
+    "practicalImpact": 1,
+    "koreanRelevance": 0,
+    "novelty": 2,
+    "sourceQuality": 3,
+    "verificationConfidence": 3,
+    "signals": [
+      "API_PLATFORM"
+    ],
+    "strongSignal": false,
+    "contentType": "NEWS",
+    "typePenalty": 0,
+    "priority": 5,
+    "total": 5
+  },
+  "decision": "HOLD",
+  "reasons": [
+    "사건 신호 API_PLATFORM (우선순위 5)",
+    "근거는 있으나 우선순위 5 < 발행 추천 기준 6"
+  ],
+  "needsReview": [],
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음"
+  },
+  "generation": null,
+  "draft": null,
+  "validation": null,
+  "draftQa": null,
+  "draftGate": null,
+  "draftFile": null,
+  "newsletterCandidate": false,
+  "capStage": null,
+  "approval": {
+    "status": "pending"
+  }
+}
