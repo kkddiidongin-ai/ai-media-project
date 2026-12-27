@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "mode": "draft",
-  "startedAt": "2026-12-26T16:17:22.023Z",
+  "startedAt": "2026-12-27T01:24:07.624Z",
   "status": "INCOMPLETE",
   "limits": {
     "windowDays": 3,
@@ -141,15 +141,15 @@
       "id": "claude-blog",
       "name": "Claude (claude.com articles)",
       "status": "success",
-      "requests": 4,
+      "requests": 3,
       "http": {
         "status": 200,
         "redirected": false,
         "finalUrl": null
       },
-      "parsed": 340,
-      "matched": 21,
-      "found": 3,
+      "parsed": 333,
+      "matched": 19,
+      "found": 2,
       "inWindow": 0,
       "kept": 0,
       "since": "2026-12-24",
@@ -961,8 +961,8 @@
       "since": "2026-12-24",
       "coverage": {
         "complete": false,
-        "reason": "피드의 가장 오래된 항목(2026-12-25)이 시작일(2026-12-24)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
-        "oldest": "2026-12-25"
+        "reason": "피드의 가장 오래된 항목(2026-12-26)이 시작일(2026-12-24)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-26"
       },
       "undated": 0,
       "health": "OK",
@@ -974,28 +974,29 @@
     {
       "id": "etnews",
       "name": "전자신문",
-      "status": "failed",
-      "requests": 0,
-      "http": {},
-      "parsed": null,
-      "matched": null,
-      "found": 0,
-      "inWindow": 0,
-      "kept": 0,
+      "status": "success",
+      "requests": 1,
+      "http": {
+        "status": 200,
+        "redirected": false,
+        "finalUrl": null
+      },
+      "parsed": 21,
+      "matched": 21,
+      "found": 21,
+      "inWindow": 10,
+      "kept": 10,
       "since": "2026-12-24",
       "coverage": {
-        "complete": true
+        "complete": false,
+        "reason": "피드의 가장 오래된 항목(2026-12-26)이 시작일(2026-12-24)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음",
+        "oldest": "2026-12-26"
       },
       "undated": 0,
-      "errors": [
-        "fetch failed"
-      ],
-      "health": "FAILED",
-      "healthReasons": [
-        "요청 실패 (failed)"
-      ],
-      "lastOkDate": "2026-12-26",
-      "lastItemDate": "2026-12-26",
+      "health": "OK",
+      "healthReasons": [],
+      "lastOkDate": "2026-12-27",
+      "lastItemDate": "2026-12-27",
       "zeroStreak": 0
     },
     {
@@ -1028,22 +1029,22 @@
     }
   ],
   "sourceHealth": {
-    "OK": 13,
+    "OK": 14,
     "WARNING": 9,
     "DEGRADED": 7,
-    "FAILED": 2,
+    "FAILED": 1,
     "SKIPPED": 9
   },
   "counts": {
-    "collected": 68,
+    "collected": 78,
     "carriedFromQueue": 60,
-    "NEW": 124,
+    "NEW": 134,
     "UPDATE_EXISTING": 0,
     "DUPLICATE": 0,
     "UNCERTAIN": 4,
     "PUBLISH": 0,
-    "HOLD": 113,
-    "EXCLUDE": 15,
+    "HOLD": 124,
+    "EXCLUDE": 14,
     "shortlisted": 1,
     "evidenceChecked": 1,
     "drafts": 0,
@@ -1079,7 +1080,7 @@
       "evidence": 60,
       "draft": 0,
       "meta": 0,
-      "retrySources": 2
+      "retrySources": 1
     },
     "carriedIn": {
       "evidence": 60,
@@ -1087,7 +1088,7 @@
     },
     "resolvedFromQueue": 0,
     "processed": {
-      "evidenceFetches": 1,
+      "evidenceFetches": 0,
       "drafted": 0
     },
     "coverageGaps": [
@@ -1099,7 +1100,12 @@
       {
         "id": "zdnet-korea",
         "name": "지디넷코리아",
-        "reason": "피드의 가장 오래된 항목(2026-12-25)이 시작일(2026-12-24)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+        "reason": "피드의 가장 오래된 항목(2026-12-26)이 시작일(2026-12-24)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
+      },
+      {
+        "id": "etnews",
+        "name": "전자신문",
+        "reason": "피드의 가장 오래된 항목(2026-12-26)이 시작일(2026-12-24)보다 늦음 — 피드 길이 밖의 발표는 놓쳤을 수 있음"
       }
     ],
     "timeBudgetExceeded": false,
@@ -1182,6 +1188,53 @@
       "company": "NAVER D2",
       "stage": "metadata",
       "carriedFrom": "2026-12-25"
+    },
+    {
+      "id": "e1325f5b772c",
+      "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-27T09:55:02.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
+    },
+    {
+      "id": "8606736743e6",
+      "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-27T09:02:00.000Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·PRODUCT_LAUNCH·MODEL_MENTION)"
+      ],
+      "score": 9,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "PRODUCT_LAUNCH",
+        "MODEL_MENTION"
+      ],
+      "company": "AI타임스",
+      "stage": "metadata"
     },
     {
       "id": "6b87ba04b608",
@@ -2252,317 +2305,11 @@
       "stage": "metadata"
     },
     {
-      "id": "4c36c986d5ef",
-      "title": "클라우드플레어 \"AI 해킹 급증에 12월 사고 대응 요청 3000% 증가\"",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-24T16:01:32.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218849",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·SECURITY)"
-      ],
-      "score": 7,
-      "importance": 2,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "PRODUCT_LAUNCH",
-        "SECURITY"
-      ],
-      "company": "AI타임스",
-      "stage": "metadata"
-    },
-    {
-      "id": "cbd508268ad1",
-      "title": "테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원",
-      "source": "AI타임스",
-      "publishedAt": "2026-12-24T15:50:22.000Z",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218846",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY_MENTION·PRODUCT_LAUNCH)"
-      ],
-      "score": 7,
-      "importance": 2,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "SECURITY_MENTION",
-        "PRODUCT_LAUNCH"
-      ],
-      "company": "AI타임스",
-      "stage": "metadata"
-    },
-    {
-      "id": "568387203559",
-      "title": "[안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유",
+      "id": "5cc4c4571391",
+      "title": "SOOP, AI가 스트리머 방송 분석하고 기획까지…플랫폼 전면 개편",
       "source": "지디넷코리아",
-      "publishedAt": "2026-12-26T12:38:25.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261226213825",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 MODEL_MENTION)"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "MODEL_MENTION"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "db2671c84722",
-      "title": "미 국방부, 사이버 작전 전반에 AI 적용",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-26T12:00:21.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261226210021",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY_MENTION·PRODUCT_LAUNCH·REGULATION)"
-      ],
-      "score": 9,
-      "importance": 3,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "SECURITY_MENTION",
-        "PRODUCT_LAUNCH",
-        "REGULATION"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "1330fc9d04a4",
-      "title": "일본 정부, 해킹 대응 화이트해커 집단 'WISH' 창설",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-26T02:55:03.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261226111754",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 SECURITY_MENTION·REGULATION·SECURITY)"
-      ],
-      "score": 8,
-      "importance": 3,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "SECURITY_MENTION",
-        "REGULATION",
-        "SECURITY"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "57d4c8a576e7",
-      "title": "교육용 AI 챗봇, 오히려 공부 방해…\"10대 인지 능력 떨어뜨려\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-26T01:16:34.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261225163819",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "af731db56c0c",
-      "title": "박정석 해운협회장 \"AI·친환경 전환으로 해운산업 경쟁력 강화\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-26T00:00:02.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261226004358",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "f9e65b6c1130",
-      "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T09:51:14.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261225143351",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "890bb2cca983",
-      "title": "[2회 직스캐드 AX 경진대회] 최연우 학생 \"도전하길 잘했다는 생각 들어\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T08:45:44.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261225174544",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "fbc8be5f890f",
-      "title": "[2회 직스캐드 AX 경진대회] 박이정 학생 \"기계설계 이해 넓히고 큰 성취감\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T08:27:00.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261225172700",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "EXCLUDE",
-      "reasons": [
-        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
-      ],
-      "score": 2,
-      "importance": 0,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "939074a64212",
-      "title": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T03:32:27.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261225114854",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·REGULATION)"
-      ],
-      "score": 8,
-      "importance": 3,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "INFRA",
-        "REGULATION"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "c6edd9e98bb1",
-      "title": "韓 공무원이 만든 법령 검색·공문서 처리 도구, 챗GPT 공식 플러그인 등재",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T03:26:36.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261225114738",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·KOREA)"
-      ],
-      "score": 11,
-      "importance": 3,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "REGULATION",
-        "KOREA"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "3e1280b58f77",
-      "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T03:24:31.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261224223949",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "INFRA"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "ec036afeabdc",
-      "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T03:21:24.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261225113221",
-      "duplicate": "NEW",
-      "matchSlug": null,
-      "decision": "HOLD",
-      "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
-      ],
-      "score": 4,
-      "importance": 1,
-      "contentType": "NEWS",
-      "typePenalty": 0,
-      "signals": [
-        "INFRA"
-      ],
-      "company": "지디넷코리아",
-      "stage": "metadata"
-    },
-    {
-      "id": "470adca42531",
-      "title": "한국 AI안전연구소, 모델 42종 평가했지만…출시 전 점검 '0건'",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T03:14:09.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261225103413",
+      "publishedAt": "2026-12-27T00:53:22.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261227095126",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
@@ -2580,35 +2327,146 @@
       "stage": "metadata"
     },
     {
-      "id": "1bf8ca73d70a",
-      "title": "데스크인, 원격 데스크톱 솔루션 한국어 버전 출시",
+      "id": "1478ebb358c1",
+      "title": "메타 AI 안경 만드는 에실로룩소티카, 북미 안경업체 인수",
       "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T03:10:05.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261225121005",
+      "publishedAt": "2026-12-27T00:52:25.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261225112121",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "HOLD",
       "reasons": [
-        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·KOREA·PRICING)"
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PARTNERSHIP·ACQ_INVEST)"
       ],
-      "score": 15,
-      "importance": 4,
+      "score": 8,
+      "importance": 3,
       "contentType": "NEWS",
       "typePenalty": 0,
       "signals": [
-        "PRODUCT_LAUNCH",
-        "KOREA",
-        "PRICING"
+        "PARTNERSHIP",
+        "ACQ_INVEST"
       ],
       "company": "지디넷코리아",
       "stage": "metadata"
     },
     {
-      "id": "995b5051d1e7",
-      "title": "월스트리트 출신 데이터 과학자의 도전…AI로 빅테크 뛰어넘었다",
+      "id": "a57af9cf55f7",
+      "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
       "source": "지디넷코리아",
-      "publishedAt": "2026-12-25T00:30:52.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261224183943",
+      "publishedAt": "2026-12-27T00:41:02.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261224225112",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "INFRA"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "8ac2a0974311",
+      "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T00:31:58.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261226093239",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "e185ac6b8fb3",
+      "title": "[써보고서] 미루고 미룬 연말 사진 정리, AI에 맡겨보니",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T00:28:46.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261226094934",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "8a4706fe717d",
+      "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T00:19:33.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261224160524",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION·INFRA)"
+      ],
+      "score": 8,
+      "importance": 3,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION",
+        "INFRA"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "6dfa2d9003fd",
+      "title": "\"근처 CU에 머랭롤 있어\"…챗GPT로 재고 찾는다",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T00:10:32.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261227090900",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "d1a06f59d8d8",
+      "title": "\"기존 IDE는 사라지고 있다\"…젯브레인, 26년간 이어온 개발환경 전면 개편",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T00:09:42.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261226122144",
       "duplicate": "NEW",
       "matchSlug": null,
       "decision": "EXCLUDE",
@@ -2621,6 +2479,374 @@
       "typePenalty": 0,
       "signals": [],
       "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "da1f74e991f4",
+      "title": "AI와 딜러가 함께 바꾸는 자동차 구매 공식",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T00:09:40.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261227090940",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRICING)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRICING"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "13c296f7e427",
+      "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T00:06:13.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261226193224",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "931ee9cca251",
+      "title": "\"엔비디아 GPU 서버, 전자폐기물로 위장해 중국 반입\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T00:04:41.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261226204042",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "cf7c6a0729be",
+      "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T00:02:08.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261227085913",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "e9091ed3c055",
+      "title": "한컴유디엠, 광고 제작에 AI 전면 도입…자동화 컨설팅 사업 확대",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-26T23:42:58.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261227084156",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 AVAILABILITY)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "AVAILABILITY"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "797f17a3cebd",
+      "title": "세레브라스, AI칩 수명 과장 혐의로 피소…'더미 연산'·전력소모 논란",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-26T23:00:02.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261226153941",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH·INFRA)"
+      ],
+      "score": 7,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH",
+        "INFRA"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "b51636ca1ce1",
+      "title": "미국·유럽 시민 최대 80% \"AI 기업 못 믿겠다”",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-26T22:30:48.000Z",
+      "url": "https://zdnet.co.kr/view/?no=20261227073048",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "지디넷코리아",
+      "stage": "metadata"
+    },
+    {
+      "id": "0156ea2184db",
+      "title": "[딥테크 스케일업, KST가 뛴다] “AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준",
+      "source": "전자신문",
+      "publishedAt": "2026-12-27T01:00:00.000Z",
+      "url": "https://www.etnews.com/20261223000136",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "ec4646534d58",
+      "title": "SOOP, 내년 플랫폼 전면 개편…스트리머 지원 강화",
+      "source": "전자신문",
+      "publishedAt": "2026-12-27T00:50:17.000Z",
+      "url": "https://www.etnews.com/20261227000022",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "002f68518d68",
+      "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+      "source": "전자신문",
+      "publishedAt": "2026-12-26T23:43:16.000Z",
+      "url": "https://www.etnews.com/20261227000005",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "0791dfbf9454",
+      "title": "“슈퍼마이크로, 엔비디아 대중 AI칩 밀반출 통로 역할”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-26T08:00:30.000Z",
+      "url": "https://www.etnews.com/20261226000047",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "7f2adaa2e78b",
+      "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-26T07:43:31.000Z",
+      "url": "https://www.etnews.com/20261226000046",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA·MODEL_MENTION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA",
+        "MODEL_MENTION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "bd74aad11538",
+      "title": "엔비디아, 올해 AI 생태계에 93조원 투입했다…내년엔 '속도 조절' 전망",
+      "source": "전자신문",
+      "publishedAt": "2026-12-26T07:38:40.000Z",
+      "url": "https://www.etnews.com/20261226000045",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "f01314fe79ab",
+      "title": "[ET시선]피지컬 AI 원년에 부쳐",
+      "source": "전자신문",
+      "publishedAt": "2026-12-26T06:01:00.000Z",
+      "url": "https://www.etnews.com/20261224000014",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 REGULATION)"
+      ],
+      "score": 6,
+      "importance": 2,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "REGULATION"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "3aea1203cc02",
+      "title": "“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-26T03:28:51.000Z",
+      "url": "https://www.etnews.com/20261226000021",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 PRODUCT_LAUNCH)"
+      ],
+      "score": 5,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "PRODUCT_LAUNCH"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "9173b0ec7266",
+      "title": "산은, 생산적 금융 440조로 키운다…첨단산업에 9개월간 24.6조",
+      "source": "전자신문",
+      "publishedAt": "2026-12-26T03:00:00.000Z",
+      "url": "https://www.etnews.com/20261223000117",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "HOLD",
+      "reasons": [
+        "언론 보도(2차 출처) — 공식 발표로 확인되면 다시 검토 (사건 신호 INFRA)"
+      ],
+      "score": 4,
+      "importance": 1,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [
+        "INFRA"
+      ],
+      "company": "전자신문",
+      "stage": "metadata"
+    },
+    {
+      "id": "d3afb776ccd8",
+      "title": "李 대통령 “AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-26T01:53:28.000Z",
+      "url": "https://www.etnews.com/20261226000017",
+      "duplicate": "NEW",
+      "matchSlug": null,
+      "decision": "EXCLUDE",
+      "reasons": [
+        "사건 신호 없음 (독자에게 바뀌는 것이 보이지 않음)"
+      ],
+      "score": 2,
+      "importance": 0,
+      "contentType": "NEWS",
+      "typePenalty": 0,
+      "signals": [],
+      "company": "전자신문",
       "stage": "metadata"
     },
     {
@@ -4131,5 +4357,5 @@
       "fromQueue": "evidence"
     }
   ],
-  "finishedAt": "2026-12-26T16:19:01.018Z"
+  "finishedAt": "2026-12-27T01:25:25.677Z"
 }
