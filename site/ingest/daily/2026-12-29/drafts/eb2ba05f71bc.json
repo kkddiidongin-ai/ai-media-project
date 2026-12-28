@@ -1,0 +1,229 @@
+{
+  "candidateId": "eb2ba05f71bc",
+  "date": "2026-12-29",
+  "status": "draft_for_editor_review",
+  "title": "AWS, Amazon Bedrock Managed Agents for OpenAI 프리뷰 공개",
+  "source": {
+    "name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "publishedAt": "2026-12-28T17:08:11.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "PASS",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 11,
+    "checkedAt": "2026-12-28T20:47:37.387Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent i"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview) | Artificial Intelligence"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "BMA provides that loop as a managed offering, running OpenAI’s Codex harness on Amazon Bedrock."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "The API follows OpenAI’s Agents API, so teams that already build with OpenAI can bring their existing patterns."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "BMA runs the Codex harness, the agent loop behind OpenAI’s Codex products, as a managed capability on Amazon Bedrock."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "Your application signs a request to the regional Amazon Bedrock endpoint ( bedrock. .amazonaws.com/openai/v1 ) to create a session or submit a message."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "Python 3.12 or later, the AWS Command Line Interface (AWS CLI) version 2, and the openai[bedrock] and boto3 packages."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "To build one, see Get started with Amazon Bedrock Managed Agents on AgentCore runtime ."
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "See Amazon Bedrock pricing and Amazon Bedrock AgentCore pricing ."
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "With Amazon Bedrock Managed Agents for OpenAI, you can focus on what makes your agent yours."
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "To continue building, and for more details, see the Amazon Bedrock Managed Agents for OpenAI documentation and the sample repository ."
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "AWS, Amazon Bedrock Managed Agents for OpenAI 프리뷰 공개",
+    "summary": "AWS가 OpenAI 모델을 활용한 상태 유지 에이전트를 구축 및 실행할 수 있는 'Amazon Bedrock Managed Agents for OpenAI'를 프리뷰로 출시했습니다.",
+    "category": "AI_AGENT",
+    "topics": [
+      "amazon",
+      "ai-agent",
+      "openai"
+    ],
+    "companies": [
+      "AWS",
+      "OpenAI"
+    ],
+    "products": [
+      "Amazon Bedrock",
+      "Amazon Bedrock Managed Agents for OpenAI",
+      "Codex"
+    ],
+    "facts": [
+      {
+        "text": "AWS는 OpenAI의 Codex 에이전트 루프를 Amazon Bedrock의 관리형 기능으로 실행하는 Amazon Bedrock Managed Agents for OpenAI를 프리뷰로 발표했습니다.",
+        "evidence": [
+          "E0",
+          "E1",
+          "E6"
+        ]
+      },
+      {
+        "text": "이 서비스는 OpenAI의 에이전트 API를 따르므로 기존에 OpenAI 방식으로 에이전트를 개발하던 팀이 동일한 패턴을 적용할 수 있습니다.",
+        "evidence": [
+          "E5"
+        ]
+      },
+      {
+        "text": "사용자는 Amazon Bedrock에서 추론과 세션 상태를 유지하면서, 도구 실행은 직접 제어하는 컴퓨팅 환경에서 관리할 수 있습니다.",
+        "evidence": [
+          "E0"
+        ]
+      }
+    ],
+    "why": {
+      "text": "OpenAI의 Codex 에이전트 루프를 AWS가 직접 관리형 서비스로 제공함으로써, 개발자는 자체 에이전트 개발 과정에서 인프라 구성보다 에이전트 고유 기능 구현에 더 집중할 수 있게 되었습니다.",
+      "evidence": [
+        "E0",
+        "E11"
+      ]
+    },
+    "change": {
+      "text": "기존 OpenAI 에이전트 개발 패턴을 유지하면서 Amazon Bedrock 환경으로 확장하여 서비스 구축이 가능해졌으며, Python 3.12 이상과 AWS CLI 버전 2 등이 필요합니다.",
+      "evidence": [
+        "E5",
+        "E8"
+      ]
+    },
+    "checks": [
+      {
+        "text": "개발 환경에는 Python 3.12 이상, AWS CLI 버전 2, 그리고 openai[bedrock]와 boto3 패키지가 필요합니다.",
+        "evidence": [
+          "E8"
+        ]
+      },
+      {
+        "text": "세션 생성 및 메시지 제출은 리전별 Amazon Bedrock 엔드포인트(bedrock.<region>.amazonaws.com/openai/v1)를 통해 요청할 수 있습니다.",
+        "evidence": [
+          "E7"
+        ]
+      },
+      {
+        "text": "Amazon Bedrock 및 Amazon Bedrock AgentCore 가격 페이지에서 관련 비용을 확인할 수 있습니다.",
+        "evidence": [
+          "E10"
+        ]
+      }
+    ],
+    "unknowns": [
+      "서비스가 제공되는 구체적인 리전 정보",
+      "한국 내 정식 출시 여부",
+      "구체적인 요금 체계"
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "본 서비스는 현재 프리뷰 단계이며, 문서 및 샘플 저장소를 통해 세부 구현 방법을 확인할 수 있습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "PASS",
+    "checks": {
+      "FACT": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 836,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [],
+  "approvable": true,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2567,
+      "outputTokens": 719,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-28T20:47:39.863Z",
+    "evidenceHash": "87c932db75ed"
+  }
+}
