@@ -61,6 +61,6 @@ OpenAI의 Codex 에이전트 루프를 AWS가 직접 관리형 서비스로 제�
 - `E12` (body) To continue building, and for more details, see the Amazon Bedrock Managed Agents for OpenAI documentation and the sample repository .
 
 ### 생성 정보
-- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4
+- gemini · 모델 gemini-3.1-flash-lite · 프롬프트 draft-v4 · 이전 생성 재사용(추가 호출 없음)
 - 토큰 입력 2567 · 출력 719 · 예상 비용 $0.0000 · 생성 2026-12-28T20:47:39.863Z
 - 승인: 편집자가 확인 후 `npm run daily:approve`
