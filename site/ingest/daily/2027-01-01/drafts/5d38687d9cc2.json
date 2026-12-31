@@ -1,0 +1,222 @@
+{
+  "candidateId": "5d38687d9cc2",
+  "date": "2027-01-01",
+  "status": "draft_for_editor_review",
+  "title": "삼성전자, Amazon Bedrock AgentCore 기반 AIOps 운영 현황 공개",
+  "source": {
+    "name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+    "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+    "publishedAt": "2026-12-31T15:38:20.000Z",
+    "type": "official"
+  },
+  "evidenceSummary": {
+    "status": "OK",
+    "grade": "PASS",
+    "sentences": 13,
+    "bodySentences": 12,
+    "distinctFacts": 11,
+    "checkedAt": "2026-12-31T17:53:13.939Z",
+    "ledger": [
+      {
+        "id": "E0",
+        "kind": "feed",
+        "text": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for grea"
+      },
+      {
+        "id": "E1",
+        "kind": "body",
+        "text": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore | Artificial Intelligence"
+      },
+      {
+        "id": "E2",
+        "kind": "body",
+        "text": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore"
+      },
+      {
+        "id": "E3",
+        "kind": "body",
+        "text": "This post was co-written with Saerom So, Junghyun Kim, Jaeyoung Kim, Dongjun Lee, Songhee Choi, and Subeen Pyun from the Samsung Account SRE team at Samsung Electronics."
+      },
+      {
+        "id": "E4",
+        "kind": "body",
+        "text": "Samsung Account, which connects approximately 2.1 billion users worldwide to Samsung devices and services, runs a multiagent AIOps system built on Amazon Bedrock AgentCore ."
+      },
+      {
+        "id": "E5",
+        "kind": "body",
+        "text": "Part 1 describes the system architecture, the foundations that make it reliable, and the approach to gradually expanding autonomy."
+      },
+      {
+        "id": "E6",
+        "kind": "body",
+        "text": "The architecture and supporting capabilities described in Part 1 come together in the interfaces that operators use every day."
+      },
+      {
+        "id": "E7",
+        "kind": "body",
+        "text": "This workflow was used on the evening of May 26, when a spike in API errors involving Amazon DynamoDB triggered an alert."
+      },
+      {
+        "id": "E8",
+        "kind": "body",
+        "text": "In the autonomy maturity model introduced in Part 1, the system is at Level 2: agents plan the work, and execution follows human approval."
+      },
+      {
+        "id": "E9",
+        "kind": "body",
+        "text": "Moving to Level 3, conditional autonomy, and eventually Level 4, fully autonomous operations, requires a clear way to validate trust and decide which responsibilities to delegate first."
+      },
+      {
+        "id": "E10",
+        "kind": "body",
+        "text": "To begin a similar journey, use the Amazon Bedrock AgentCore Developer Guide to deploy an initial agent."
+      },
+      {
+        "id": "E11",
+        "kind": "body",
+        "text": "Then establish visibility and controls with Amazon Bedrock AgentCore observability and Amazon Bedrock Guardrails ."
+      },
+      {
+        "id": "E12",
+        "kind": "body",
+        "text": "The Samsung Account team found that read-only analysis was a practical starting point, with responsibilities expanding as the evidence justified them."
+      }
+    ]
+  },
+  "articleType": "STANDARD",
+  "suggestedDepth": "STANDARD",
+  "duplicate": {
+    "result": "NEW",
+    "reason": "기존 기사·후보와 겹치지 않음",
+    "matchSlug": null
+  },
+  "draft": {
+    "title": "삼성전자, Amazon Bedrock AgentCore 기반 AIOps 운영 현황 공개",
+    "summary": "삼성전자 SRE 팀이 약 21억 명의 사용자를 연결하는 삼성 계정 서비스 운영에 Amazon Bedrock AgentCore 기반의 멀티 에이전트 시스템을 도입했습니다.",
+    "category": "AI_AGENT",
+    "topics": [
+      "samsung",
+      "amazon",
+      "ai-agent",
+      "ai-work"
+    ],
+    "companies": [
+      "삼성전자",
+      "Amazon"
+    ],
+    "products": [
+      "Samsung Account",
+      "Amazon Bedrock AgentCore",
+      "Amazon DynamoDB",
+      "Amazon Bedrock Guardrails"
+    ],
+    "facts": [
+      {
+        "text": "삼성전자 SRE 팀은 약 21억 명의 사용자가 이용하는 삼성 계정 서비스를 운영하기 위해 Amazon Bedrock AgentCore 기반의 멀티 에이전트 AIOps 시스템을 운영하고 있습니다.",
+        "evidence": [
+          "E0",
+          "E4"
+        ]
+      },
+      {
+        "text": "현재 운영 중인 AIOps 시스템은 자율성 성숙도 모델 2단계로, 에이전트가 작업을 계획하고 인간의 승인 후 실행하는 방식을 채택했습니다.",
+        "evidence": [
+          "E8"
+        ]
+      },
+      {
+        "text": "삼성 계정 팀은 읽기 전용 분석을 시작으로 운영 책임을 단계적으로 확장하고 있으며, Amazon DynamoDB API 오류 발생 시 알림 기반 워크플로우에 해당 시스템을 활용했습니다.",
+        "evidence": [
+          "E7",
+          "E12"
+        ]
+      }
+    ],
+    "why": {
+      "text": "복잡한 대규모 서비스 운영에서 AI 에이전트가 수동 작업을 계획하고 보조하는 '에이전트 엔지니어링' 방식으로의 전환 사례를 제시합니다.",
+      "evidence": [
+        "E0"
+      ]
+    },
+    "change": {
+      "text": "삼성 계정 사용자는 대규모 서비스 인프라 운영에 적용된 AI 기반 자동화 시스템을 통해 보다 안정적인 서비스를 경험할 수 있을 것으로 기대됩니다.",
+      "evidence": [
+        "E4"
+      ]
+    },
+    "checks": [
+      {
+        "text": "Amazon Bedrock AgentCore를 활용한 에이전트 구축 및 관리는 Amazon Bedrock AgentCore 개발자 가이드, 관측성 도구, Amazon Bedrock Guardrails를 통해 수행할 수 있습니다.",
+        "evidence": [
+          "E10",
+          "E11"
+        ]
+      }
+    ],
+    "unknowns": [
+      "Amazon Bedrock AgentCore의 상세 비용 및 한국 지역 내 API 서비스 제공 여부는 근거에 명시되지 않았습니다."
+    ],
+    "editorialDepth": "STANDARD",
+    "insufficient": false,
+    "notes": "기사 작성 시 2026년 12월 31일 기준 AWS 블로그 내용을 반영하였습니다."
+  },
+  "handsOn": false,
+  "qa": {
+    "verdict": "FAIL",
+    "checks": {
+      "FACT": {
+        "result": "FAIL",
+        "issues": [
+          "근거에 없는 수치 '21' — \"삼성전자 SRE 팀이 약 21억 명의 사용자를 연결하는 삼성 계정 서비스 운영에…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (summary)",
+          "근거에 없는 수치 '21' — \"삼성전자 SRE 팀은 약 21억 명의 사용자가 이용하는 삼성 계정 서비스를 운영…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[0])"
+        ]
+      },
+      "EVIDENCE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "EDITORIAL": {
+        "result": "PASS",
+        "issues": []
+      },
+      "STRUCTURE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "DUPLICATE": {
+        "result": "PASS",
+        "issues": []
+      },
+      "SAFETY": {
+        "result": "PASS",
+        "issues": []
+      }
+    },
+    "stats": {
+      "bodyChars": 671,
+      "depth": "STANDARD",
+      "suggestedDepth": "STANDARD"
+    }
+  },
+  "fixes": [
+    "[FACT/FAIL] 근거에 없는 수치 '21' — \"삼성전자 SRE 팀이 약 21억 명의 사용자를 연결하는 삼성 계정 서비스 운영에…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (summary)",
+    "[FACT/FAIL] 근거에 없는 수치 '21' — \"삼성전자 SRE 팀은 약 21억 명의 사용자가 이용하는 삼성 계정 서비스를 운영…\" · 근거에 직접 나온 숫자만 씁니다 (이름을 세거나 계산해 만든 수인지 확인, 아니면 이름을 나열) (facts[0])"
+  ],
+  "approvable": false,
+  "generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptVersion": "draft-v4",
+    "usage": {
+      "inputTokens": 2657,
+      "outputTokens": 721,
+      "costUsd": 0,
+      "attempts": 1
+    },
+    "reused": false,
+    "generatedAt": "2026-12-31T17:53:50.421Z",
+    "evidenceHash": "b4758b2797a3"
+  }
+}
