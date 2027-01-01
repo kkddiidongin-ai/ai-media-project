@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "generatedAt": "2027-01-01T02:42:51.683Z",
+  "status": "draft_for_editor_review",
+  "source": "2027-01-01",
+  "drafts": [
+    {
+      "rank": 1,
+      "verdict": "REVIEW",
+      "handsOn": false,
+      "relatedStory": null,
+      "story": {
+        "slug": "amazon-sagemaker-optimized-generative-ai-inference-recommend",
+        "title": "아마존 세이지메이커 하이퍼팟에서 생성형 AI 추론 추천 기능 제공",
+        "summary": "아마존 세이지메이커 하이퍼팟 클러스터에서 모델 추론 설정을 벤치마킹하고 배포 가능한 쿠버네티스 매니페스트를 생성할 수 있게 되었습니다.",
+        "category": "PRODUCT_UPDATE",
+        "topics": [
+          "amazon",
+          "ai-work"
+        ],
+        "companies": [
+          "Amazon"
+        ],
+        "products": [
+          "Amazon SageMaker AI",
+          "Amazon SageMaker HyperPod",
+          "Amazon Elastic Kubernetes Service"
+        ],
+        "facts": [
+          "아마존 세이지메이커 하이퍼팟 클러스터에서 생성형 AI 추론 추천 기능을 사용할 수 있습니다.",
+          "이전에는 세이지메이커가 제공하는 인스턴스에서 벤치마킹을 실행하고 사용자가 직접 쿠버네티스 매니페스트를 작성해야 했으나, 이제 추천 작업이 클러스터 내 노드에서 직접 테스트를 수행하고 결과물을 자동 저장합니다.",
+          "사용자는 모델을 준비하고 트래픽을 기술한 뒤 처리량 극대화, 첫 토큰 응답 시간(TTFT) 최소화, 비용 절감 중 하나의 목표를 선택할 수 있습니다.",
+          "하이퍼팟 추론 연산자 애드온 1.4.0 버전 이상을 사용하는 클러스터는 추론 엔드포인트 설정을 포함한 YAML 파일을 생성합니다."
+        ],
+        "whyItMatters": "사용자가 자신의 트래픽을 기준으로 최적의 서빙 설정을 검증하고 배포 과정을 자동화함으로써 하이퍼팟 환경에서의 추론 도입 부담이 줄어들 것으로 보입니다.",
+        "whatChanges": "하이퍼팟을 활용하는 기업은 수동으로 매니페스트를 작성하던 과정을 생략하고, 시스템이 직접 클러스터 노드에서 측정한 데이터를 바탕으로 구성 파일을 확보할 수 있습니다.",
+        "priority": 3,
+        "secondarySources": [],
+        "editorialDepth": "standard",
+        "eventDate": "2026-12-30",
+        "publishedAt": null,
+        "sourceType": "official",
+        "sourceName": "AWS Machine Learning Blog",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+        "sourcePublishedAt": "2026-12-30T23:30:18.000Z",
+        "sourceTitle": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+        "contentType": "NEWS",
+        "status": "draft"
+      },
+      "evidence": [
+        {
+          "fact": 1,
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "quote": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one. … Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters | Artificial Intelligence … Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters"
+        },
+        {
+          "fact": 2,
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "quote": "Previously, every benchmark ran on instances that Amazon SageMaker AI provisioned, and HyperPod teams had to turn recommendations into Kubernetes manifests by hand. … Now a recommendation job tests each candidate on a node it temporarily adds to your HyperPod cluster, using a load generator inside your virtual private cloud (VPC), discards any measurement another workload disturbed, and saves the measured Kubernetes Deployment and Service (…"
+        },
+        {
+          "fact": 3,
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "quote": "Amazon SageMaker Optimized Generative AI inference recommendations runs this loop for you: you bring your model, describe your traffic and choose one goal (maximize throughput, minimize time to first token (TTFT), or lower cost)."
+        },
+        {
+          "fact": 4,
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "quote": "If your cluster runs the HyperPod inference operator as the Amazon EKS add-on at version 1.4.0 or later, the job also writes inference-endpoint-config.yaml in the same folder: an InferenceEndpointConfig translated from the measured Deployment."
+        },
+        {
+          "fact": "why",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "quote": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one. … Amazon SageMaker Optimized Generative AI inference recommendations runs this loop for you: you bring your model, describe your traffic and choose one goal (maximize throughput, minimize time to first token (TTFT), or lower cost). … Now a recommendation job tests each candidate on a node it temporarily adds to your HyperPod cluster, using a load generator inside your virtual private cloud (VPC), discards any measurement another workload disturbed, and saves the measured Kubernetes Deployment and Service (…"
+        },
+        {
+          "fact": "change",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "quote": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one. … Previously, every benchmark ran on instances that Amazon SageMaker AI provisioned, and HyperPod teams had to turn recommendations into Kubernetes manifests by hand. … Now a recommendation job tests each candidate on a node it temporarily adds to your HyperPod cluster, using a load generator inside your virtual private cloud (VPC), discards any measurement another workload disturbed, and saves the measured Kubernetes Deployment and Service (…"
+        }
+      ],
+      "unverified": [
+        "한국 리전 제공 여부는 본문에 명시되지 않아 별도 확인이 필요합니다."
+      ],
+      "generation": {
+        "provider": "gemini",
+        "model": "gemini-3.1-flash-lite",
+        "generatedAt": "2026-12-31T17:54:29.993Z"
+      },
+      "draftQa": "PASS",
+      "reviewReasons": [
+        "원고 점검 FAIL: 이미 있는 slug amazon-sagemaker-optimized-generative-ai-inference-recommend · 기존 기사와 중복: amazon-sagemaker-optimized-generative-ai-inference-recommend (같은 원문으로 쓴 기사가 있음)"
+      ]
+    }
+  ]
+}
